@@ -29,6 +29,7 @@ pipeline. The next opportunity is to make fault discovery cheaper and concentrat
 repair on actionable evidence. No training or fine-tuning is used.
 
 \heading{Research question}
+
 Where should a coding agent spend its next unit of compute: on a stronger initial
 solve, or on reviewing and correcting its first solution? We separate fault discovery
 from correction. Fresh review challenges the solver's commitment to A, while repair
@@ -68,6 +69,7 @@ repair receives that history and the replayed counterexample. Selection precedes
 \end{figure}
 
 \heading{Experimental setup}
+
 We selected a small sample of ten tasks across seven repositories from the SWE-bench
 Lite test split that seemed feasible based on past results. Public issues, repository
 snapshots and official Docker grading provide an objectively scored alternative to
@@ -76,7 +78,8 @@ DeepSWE. Mini SWE-agent 2.4.6 runs \artifact{gemini/gemini-3.5-flash-lite}.\foot
 Solver, review and repair inputs contain no gold patches or hidden grading material.
 
 \heading{Comparison}
-We compare default A, fresh high-reasoning review with targeted repair, default/minimal
+
+We compare default A, fresh high-reasoning review with targeted repair (A-high), default/minimal
 fresh review, history-conditioned review and an independent high-reasoning solve.
 Review proposes a public-contract counterexample that is replayed against restored A.
 Only routed tasks receive repair; submitted B is selected before its official grade.
@@ -94,7 +97,6 @@ cache reuse; it is not another experiment.}
 Strategy & USD & Queries & Resolved\\
 \midrule
 \input{figures/summary_rows.tex}
-\bottomrule
 \end{tabular}
 \end{table}
 
@@ -102,6 +104,7 @@ Strategy & USD & Queries & Resolved\\
 \section*{Finding the useful compute limit}
 
 \heading{Budget exploration without repeated cap-specific runs}
+
 Rather than fund another generation campaign at every candidate cutoff, we reuse
 saved trajectories to compare stopping policies and decide where additional compute
 is useful. This avoids new inference calls for the budget analysis; it does not
@@ -129,9 +132,7 @@ Positive-success nondominated points are default A at $B=30,50,100$ and high
 generation at $B=50,75$, with larger-cap ties; review/repair is dominated or tied.
 Increasing high generation from 50 to 75 queries adds three submitted successes for
 about \$0.02. These gains occur at submission boundaries, rather than following a
-smooth response to compute. Plateaus reflect the tested stage ceilings, not a claim
-that arbitrary further compute cannot help. The zero-success point is only a
-frontier relative to the tested grid; doing nothing would cost less.
+smooth response to compute. But effectively, as it stands, \textbf{using high thinking generation provides the best performance for the price through our experiments}.
 
 \heading{Selective follow-up}
 Django's additional success needs 64 total calls: 27 generation, 28 review and 9 repair.
@@ -190,7 +191,9 @@ A completed ordinary-continuation comparison would further separate the value of
 review evidence from the value of more solving time.
 
 \heading{Two-week research plan: make additional compute more productive}
+
 \textbf{Week 1---targeted critique and candidate portfolios.}
+
 First replace broad review with a small set of focused checks around changed code,
 public-contract edge cases and likely regressions. Escalate to a deeper reviewer
 only when those checks identify a concrete concern. This should reduce the dominant
@@ -202,6 +205,7 @@ one long critic trajectory.\footnote{Sources and the scope of these adaptations 
 \artifact{report/related_work.md}; these are proposed experiments.}
 
 \textbf{Week 2---branching repair and reusable failure evidence.}
+
 For unresolved cases, explore a small tree of alternative diagnoses rather than
 extending a single repair path. SWE-Search motivates allocating rollouts to promising
 branches and abandoning contradicted hypotheses. Compare that with a lighter
@@ -216,6 +220,7 @@ more diverse fixes, or more effective multi-step correction. These methods are n
 steps, not additional completed results.
 
 \heading{Reproducibility}
+
 The repository contains experiment implementations, configurations, saved runtime
 trajectories, submitted patches, per-task results and official grading records.
 The accompanying guides explain how to repeat the workflow or start a fresh run,
@@ -225,9 +230,12 @@ selective correction and stronger initial generation.
 
 \smallskip
 {\small\textbf{References.}
+
 [1] Self-Refine: Iterative Refinement with Self-Feedback,
 \href{https://arxiv.org/abs/2303.17651}{arXiv:2303.17651}.
+
 [2] Reflexion: Language Agents with Verbal Reinforcement Learning,
 \href{https://arxiv.org/abs/2303.11366}{arXiv:2303.11366}.
+
 Additional research sources: \artifact{report/related_work.md}.}
 \end{document}

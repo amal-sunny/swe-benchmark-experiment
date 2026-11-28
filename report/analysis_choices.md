@@ -1,6 +1,6 @@
 # Analysis choices: comparing compute-allocation policies
 
-This note explains the adjustments behind the research comparison. The experiments and findings are in [the main report](memo.tex); this document separates **recorded runs**, **retrospective stopping policies**, and **a hypothetical cache scenario**. It is a methodological rationale, not a data-extraction tutorial.
+This note explains the adjustments behind the research comparison. The experiments and findings are in [the main report](report.pdf); this document separates **recorded runs**, **retrospective stopping policies**, and **a hypothetical cache scenario**. It is a methodological rationale, not a data-extraction tutorial.
 
 ## 1. Why analyze stopping points after the run?
 

@@ -1,6 +1,6 @@
 # Supporting evidence and traceability
 
-The [research report](memo.tex) and [results](../results/per_task.csv) are the main account of the experiments. This appendix is for readers checking a particular outcome, source artifact or packaging decision. [Analysis choices](analysis_choices.md) explains why we clamp trajectories and normalize costs; this document explains where the supporting observations live.
+The [research report](report.pdf) and [results](../results/per_task.csv) are the main account of the experiments. This appendix is for readers checking a particular outcome, source artifact or packaging decision. [Analysis choices](analysis_choices.md) explains why we clamp trajectories and normalize costs; this document explains where the supporting observations live.
 
 `provenance/` records the source-to-export history: original/export file hashes, retained-material inventories, redactions and omissions. It is a traceability appendix, not another experiment or the study's contribution. Original source evidence is retained separately; the packaged copies and supporting analyses do not replace it.
 
@@ -47,7 +47,7 @@ The verbatim challenge is `challenge.md`.
 | Per-task outcomes, tokens, prices and calls | [Per-task results](../results/per_task.csv) and [accounting](accounting.md) | Latency analysis is omitted because severe provider limits, pacing, retries, tool execution and environment setup confound comparisons. The requirement was waived through verbal/private guidance |
 | Cost–performance Pareto curves | [Shared-budget prefix prices](../results/budget_recorded.svg), [cache sensitivity](../results/budget_cache.svg), [success versus cap](../results/budget_success_by_queries.svg); original aggregate plots retained | Seven total-query caps derived from existing traces. In the current LaTeX plots, dotted curves are visual guides between sampled points, not additional measurements, and review/repair uses filled diamonds. See [method/source runs](budgets.md) |
 | Broad $100 inference-budget guideline | [Recorded response-price ledger](operations.md): **$3.94** including controls/repeat; actual API cash charges **$0.00** under free access | Far below the broad guideline; [accounting](accounting.md) defines the analysis scope |
-| Memo, maximum three pages | [Current LaTeX source](memo.tex), [figure/build guide](LATEX.md); [previous text-only PDF](memo.pdf) retained | The source targets three pages; compilation and pagination remain to be checked with an existing TeX installation. The previous PDF is not a rendering of the current source |
+| Report, maximum three pages | [Current LaTeX source](report.tex), [report PDF](report.pdf) retained | The source targets three pages; compilation and pagination remain to be checked with an existing TeX installation. The previous PDF is not a rendering of the current source |
 | Relevant agent trajectories | Runtime solution/review/repair logs and associated patches/output | Linked by source manifests to submitted patches and outcomes |
 | Research limitation, cheapest falsification, next two weeks | Memo page 3 | Proposed experiments have not been run |
 

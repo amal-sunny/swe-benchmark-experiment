@@ -60,36 +60,6 @@ Inspect the reconstruction's source references and export manifests. Confirm the
 
 The plot titles/legends distinguish recorded response prices, retrospective normalization and hypothetical cache credit. Dotted curves guide the eye between sampled points without adding measurements; review/repair uses filled diamonds. Source trajectories, hashes, prices and grading outcomes remain unchanged.
 
-## A.1. Final report in LaTeX
-
-The preferred final source is [memo.tex](../report/memo.tex), with a result table, workflow schematic and two-panel vector plot. See [LaTeX build instructions](../report/LATEX.md) for packages, provenance and the compilation boundary.
-
-```bash
-# Read-only check of canonical CSVs and generated LaTeX fragments; not a PDF check.
-python3 -I -B tools/render_latex.py --check
-
-# Regenerate the two fixed figure/table fragments using stdlib only.
-python3 -I -B tools/render_latex.py
-
-# Only with an ALREADY installed pdflatex and the documented packages:
-python3 -I -B tools/render_latex.py --compile
-```
-
-No TeX compiler was available locally, so **LaTeX compilation/pagination remain unverified**. The source targets three A4 pages with 10-point body text. Compile mode invokes two bounded passes with shell escape disabled and publishes `report/memo-latex.pdf` only on success, at most three pages and no overfull boxes. It does not install/download packages or replace the previous text-only PDF. Visually inspect the resulting figures and page breaks before submission.
-
-## A.2. Previous text-only PDF (retained)
-
-```bash
-# Standard library only; writes the PREVIOUS report/memo.pdf from memo.md.
-python3 -I -B tools/render_memo.py
-
-# Read-only deterministic bytes plus layout checks for that previous PDF only.
-python3 -I -B tools/render_memo.py --check
-```
-
-The previous renderer maps the three Markdown sections to exactly three A4 pages, with 10-point Courier, 11.5-point leading and 36-point side margins. It rejects overflow and checks line widths, vertical bounds, page tree, PDF offsets and stream lengths. It is deterministic and remains available without TeX, but **does not render the new LaTeX report or its plots**.
-
-History-review prices/calls are available, but its repair B and final policy outcome remain unobserved (—); do not replace null with inherited A or a synthetic six. A structural-gate `keep_A` is pre-repair, not the final full-history policy. Result verification, budget-prefix reconstruction and PDF rendering are not new experiments. Shared-query-cap curves are now derived; prospective budget-aware behavior and matched-dollar experiments remain unmeasured.
 
 ## B. Fresh-host experiments: use the complete scoped recipe
 

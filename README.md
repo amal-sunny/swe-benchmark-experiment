@@ -4,7 +4,7 @@
 
 We study this question on a **small sample of 10 SWE-bench Lite tasks that seemed feasible based on past results**, using Mini SWE-agent 2.4.6 and `gemini/gemini-3.5-flash-lite`, without training or fine-tuning.
 
-[Research report — LaTeX](report/memo.tex) · [Cost–performance figure](results/budget_recorded.svg) · [Success versus budget](results/budget_success_by_queries.svg) · [Per-task results](results/per_task.csv) · [Analysis choices](report/analysis_choices.md)
+[Research report — LaTeX](report/report.pdf) · [Cost–performance figure](results/budget_recorded.svg) · [Success versus budget](results/budget_success_by_queries.svg) · [Per-task results](results/per_task.csv) · [Analysis choices](report/analysis_choices.md)
 
 ## The experiment
 
@@ -86,7 +86,7 @@ The [two-week plan in the report](report/memo.tex) develops these performance–
 
 - [Analysis choices and cost rationale](report/analysis_choices.md); [detailed accounting](report/accounting.md).
 - [Experiment reproduction](implementation/REPRODUCE.md); [fresh-host recipe](report/replication.md).
-- [LaTeX/figure instructions](report/LATEX.md). The included figure fragments can be compiled with the report; PDF generation and final layout are left to the author. The previous text-only `report/memo.pdf` is not a rendering of the LaTeX source.
+- [Research Report](report/report.pdf). 
 - [Original challenge](challenge.md); [operational timing and spend details](report/operations.md).
 
 Original evidence and recorded outcomes are retained; presentation changes do not rewrite them. Mini's [upstream license](implementation/mini-swe-agent/LICENSE.md) is included. The benchmark root license is unavailable in this export; check upstream terms before redistribution.

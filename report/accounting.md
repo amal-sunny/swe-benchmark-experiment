@@ -1,6 +1,6 @@
 # Accounting and interpretation
 
-This is the detailed accounting appendix. Start with [analysis choices](analysis_choices.md) for why we cap trajectories, route follow-up work and separate infrastructure normalization from cache sensitivity; the [research report](memo.tex) leads with the experiments and findings. USD values below are recorded response-price subtotals unless explicitly labeled normalized or hypothetical. Query totals count logical model queries, not physical dispatch attempts/retries.
+This is the detailed accounting appendix. Start with [analysis choices](analysis_choices.md) for why we cap trajectories, route follow-up work and separate infrastructure normalization from cache sensitivity; the [research report](report.pdf) leads with the experiments and findings. USD values below are recorded response-price subtotals unless explicitly labeled normalized or hypothetical. Query totals count logical model queries, not physical dispatch attempts/retries.
 
 ## 1. Recorded historical evidence
 
