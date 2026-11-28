@@ -1,0 +1,7 @@
+{
+  "model_overrides": {
+    "max_output_tokens": 16384,
+    "reasoning_effort": "high"
+  },
+  "query_limit": 30
+}

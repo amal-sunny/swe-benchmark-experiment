@@ -1,0 +1,631 @@
+{
+  "accounting_error": null,
+  "actual_eligibility": "unknown",
+  "actual_usage_priced_cost_usd": 0.05220589,
+  "assistant_responses": 19,
+  "billable_retries": null,
+  "billable_retries_reconciled": false,
+  "billing_cost_usd": null,
+  "cost_known": true,
+  "cost_usd": 0.05220589,
+  "dispatch_events": [
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 1,
+      "reservation": 10
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 1,
+      "reservation": 10
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 2,
+      "reservation": 11
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 2,
+      "reservation": 11
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 3,
+      "reservation": 12
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 3,
+      "reservation": 12
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 4,
+      "reservation": 13
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 4,
+      "reservation": 13
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 5,
+      "reservation": 14
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 5,
+      "reservation": 14
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 6,
+      "reservation": 15
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 6,
+      "reservation": 15
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 7,
+      "reservation": 16
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 7,
+      "reservation": 16
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 8,
+      "reservation": 17
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 8,
+      "reservation": 17
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 9,
+      "reservation": 18
+    },
+    {
+      "attempt_number": 1,
+      "error_type": "RateLimitError",
+      "event": "error",
+      "query_index": 9,
+      "reservation": 18
+    },
+    {
+      "attempt_number": 2,
+      "event": "reservation",
+      "query_index": 9,
+      "reservation": 19
+    },
+    {
+      "attempt_number": 2,
+      "error_type": "RateLimitError",
+      "event": "error",
+      "query_index": 9,
+      "reservation": 19
+    },
+    {
+      "attempt_number": 3,
+      "event": "reservation",
+      "query_index": 9,
+      "reservation": 20
+    },
+    {
+      "attempt_number": 3,
+      "error_type": "RateLimitError",
+      "event": "error",
+      "query_index": 9,
+      "reservation": 20
+    },
+    {
+      "attempt_number": 4,
+      "event": "reservation",
+      "query_index": 9,
+      "reservation": 21
+    },
+    {
+      "attempt_number": 4,
+      "event": "response",
+      "query_index": 9,
+      "reservation": 21
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 10,
+      "reservation": 22
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 10,
+      "reservation": 22
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 11,
+      "reservation": 23
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 11,
+      "reservation": 23
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 12,
+      "reservation": 24
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 12,
+      "reservation": 24
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 13,
+      "reservation": 25
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 13,
+      "reservation": 25
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 14,
+      "reservation": 26
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 14,
+      "reservation": 26
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 15,
+      "reservation": 27
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 15,
+      "reservation": 27
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 16,
+      "reservation": 28
+    },
+    {
+      "attempt_number": 1,
+      "error_type": "RateLimitError",
+      "event": "error",
+      "query_index": 16,
+      "reservation": 28
+    },
+    {
+      "attempt_number": 2,
+      "event": "reservation",
+      "query_index": 16,
+      "reservation": 29
+    },
+    {
+      "attempt_number": 2,
+      "error_type": "RateLimitError",
+      "event": "error",
+      "query_index": 16,
+      "reservation": 29
+    },
+    {
+      "attempt_number": 3,
+      "event": "reservation",
+      "query_index": 16,
+      "reservation": 30
+    },
+    {
+      "attempt_number": 3,
+      "error_type": "RateLimitError",
+      "event": "error",
+      "query_index": 16,
+      "reservation": 30
+    },
+    {
+      "attempt_number": 4,
+      "event": "reservation",
+      "query_index": 16,
+      "reservation": 31
+    },
+    {
+      "attempt_number": 4,
+      "event": "response",
+      "query_index": 16,
+      "reservation": 31
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 17,
+      "reservation": 32
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 17,
+      "reservation": 32
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 18,
+      "reservation": 33
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 18,
+      "reservation": 33
+    },
+    {
+      "attempt_number": 1,
+      "event": "reservation",
+      "query_index": 19,
+      "reservation": 34
+    },
+    {
+      "attempt_number": 1,
+      "event": "response",
+      "query_index": 19,
+      "reservation": 34
+    }
+  ],
+  "elapsed_seconds": 141.4186736440024,
+  "failed_dispatch_billing": "unknown",
+  "format_error_responses": 0,
+  "known_cost_subtotal_usd": 0.05220589,
+  "logical_model_queries": 19,
+  "own_dispatch_counters": {
+    "errors": 6,
+    "reservations": 25,
+    "responses": 19
+  },
+  "physical_gate_counters": {
+    "after": {
+      "errors": 6,
+      "reservations": 34,
+      "responses": 28
+    },
+    "attribution": "shared concurrent snapshots; NOT own dispatch counts",
+    "before": {
+      "errors": 0,
+      "reservations": 9,
+      "responses": 9
+    },
+    "delta": {
+      "errors": 6,
+      "reservations": 25,
+      "responses": 19
+    }
+  },
+  "pilot_dispatch_counters": {
+    "errors": 6,
+    "reservations": 25,
+    "responses": 19
+  },
+  "provider_responses_recorded": 19,
+  "quota_clock_events": [],
+  "response_accounting_complete": true,
+  "responses": [
+    {
+      "cost_known": true,
+      "cost_usd": 0.009105199999999999,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": null,
+        "completion_tokens": 149,
+        "prompt_tokens": 29109,
+        "reasoning_tokens": null,
+        "total_tokens": 29258
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.00226669,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 26103,
+        "completion_tokens": 148,
+        "prompt_tokens": 29815,
+        "reasoning_tokens": null,
+        "total_tokens": 29963
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0025509699999999996,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 26099,
+        "completion_tokens": 232,
+        "prompt_tokens": 30059,
+        "reasoning_tokens": null,
+        "total_tokens": 30291
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0022904,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 28110,
+        "completion_tokens": 263,
+        "prompt_tokens": 30742,
+        "reasoning_tokens": null,
+        "total_tokens": 31005
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.00213789,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 28113,
+        "completion_tokens": 120,
+        "prompt_tokens": 31428,
+        "reasoning_tokens": null,
+        "total_tokens": 31548
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.00204137,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 28109,
+        "completion_tokens": 50,
+        "prompt_tokens": 31686,
+        "reasoning_tokens": null,
+        "total_tokens": 31736
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0022063,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 30130,
+        "completion_tokens": 190,
+        "prompt_tokens": 32888,
+        "reasoning_tokens": null,
+        "total_tokens": 33078
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.00263728,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 30126,
+        "completion_tokens": 322,
+        "prompt_tokens": 33221,
+        "reasoning_tokens": null,
+        "total_tokens": 33543
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0025245099999999998,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 32147,
+        "completion_tokens": 355,
+        "prompt_tokens": 34389,
+        "reasoning_tokens": null,
+        "total_tokens": 34744
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.00222444,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 32148,
+        "completion_tokens": 168,
+        "prompt_tokens": 34948,
+        "reasoning_tokens": null,
+        "total_tokens": 35116
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.00279002,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 32144,
+        "completion_tokens": 359,
+        "prompt_tokens": 35238,
+        "reasoning_tokens": null,
+        "total_tokens": 35597
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.00313232,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 32144,
+        "completion_tokens": 428,
+        "prompt_tokens": 35804,
+        "reasoning_tokens": null,
+        "total_tokens": 36232
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.00264712,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 34154,
+        "completion_tokens": 385,
+        "prompt_tokens": 36354,
+        "reasoning_tokens": null,
+        "total_tokens": 36739
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0026050899999999996,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 34173,
+        "completion_tokens": 175,
+        "prompt_tokens": 37981,
+        "reasoning_tokens": null,
+        "total_tokens": 38156
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0021326599999999998,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 36182,
+        "completion_tokens": 149,
+        "prompt_tokens": 38431,
+        "reasoning_tokens": null,
+        "total_tokens": 38580
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0023536499999999997,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 36185,
+        "completion_tokens": 153,
+        "prompt_tokens": 39137,
+        "reasoning_tokens": null,
+        "total_tokens": 39290
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0021297,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 36180,
+        "completion_tokens": 33,
+        "prompt_tokens": 39386,
+        "reasoning_tokens": null,
+        "total_tokens": 39419
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.00218981,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 36177,
+        "completion_tokens": 17,
+        "prompt_tokens": 39717,
+        "reasoning_tokens": null,
+        "total_tokens": 39734
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0022404699999999996,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 36169,
+        "completion_tokens": 31,
+        "prompt_tokens": 39762,
+        "reasoning_tokens": null,
+        "total_tokens": 39793
+      }
+    }
+  ],
+  "sdk_dispatch_reservations": null,
+  "usage": {
+    "cached_tokens": null,
+    "completion_tokens": 3727,
+    "prompt_tokens": 660095,
+    "reasoning_tokens": null,
+    "total_tokens": 663822
+  }
+}

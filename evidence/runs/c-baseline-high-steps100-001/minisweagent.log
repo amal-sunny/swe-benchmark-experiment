@@ -1,0 +1,9 @@
+2026-11-26 19:39:02,488 - minisweagent - INFO - Loading dataset /mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/prepared/c, split test...
+2026-11-26 19:39:03,064 - minisweagent - INFO - Running on 2 instances...
+2026-11-26 19:39:03,066 - minisweagent - INFO - Building agent config from specs: ['/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/config/complete.yaml', 'model.model_kwargs.reasoning_effort=high', 'agent.step_limit=100']
+2026-11-26 19:39:36,962 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-5d4ab18a -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.sympy_1776_sympy-14396:latest sleep 48h
+2026-11-26 19:39:37,224 - minisweagent.environment - INFO - Started container minisweagent-5d4ab18a with ID 7871a789b0d9f1da16317d602c3cb843ec5bfd23f0465148a9c6f18958643b3f
+2026-11-26 19:48:55,059 - minisweagent - INFO - Saved trajectory to '/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/c-baseline-high-steps100-001/sympy__sympy-14396/sympy__sympy-14396.traj.json'
+2026-11-26 19:48:55,096 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-46b8ad54 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.pydata_1776_xarray-4094:latest sleep 48h
+2026-11-26 19:48:55,298 - minisweagent.environment - INFO - Started container minisweagent-46b8ad54 with ID fed13679f5428fd0cd87e11d625817cb51a5944e7357cc2e7b91e668d60f3aa6
+2026-11-26 19:55:00,867 - minisweagent - INFO - Saved trajectory to '/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/c-baseline-high-steps100-001/pydata__xarray-4094/pydata__xarray-4094.traj.json'

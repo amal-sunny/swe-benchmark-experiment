@@ -1,0 +1,143 @@
+{
+  "accounting_error": null,
+  "actual_eligibility": "unknown",
+  "actual_usage_priced_cost_usd": 0.0056194,
+  "assistant_responses": 5,
+  "billable_retries": null,
+  "billable_retries_reconciled": false,
+  "billing_cost_usd": null,
+  "billing_note": "calculated response pricing, not a reconciled invoice; unknown response costs and failed dispatch billing remain unknown; no cross-process $100 hard guard",
+  "cost_known": true,
+  "cost_usd": 0.0056194,
+  "dispatch_event_attribution": "this model's own durable reservation-linked adapter events; shared-ledger deltas are separate; not HTTP request counts or invoice charges",
+  "elapsed_seconds": 52.67587182599527,
+  "failed_dispatch_billing": "unknown; not discounted by cache scenarios",
+  "format_error_responses": 0,
+  "known_cost_subtotal_usd": 0.0056194,
+  "logical_model_queries": 5,
+  "physical_gate_counters": {
+    "after": {
+      "errors": 0,
+      "reservations": 5,
+      "responses": 5
+    },
+    "attribution": "shared concurrent ledger deltas may include other callers; not pilot-only dispatch counts",
+    "before": {
+      "errors": 0,
+      "reservations": 0,
+      "responses": 0
+    },
+    "delta": {
+      "errors": 0,
+      "reservations": 5,
+      "responses": 5
+    }
+  },
+  "pilot_dispatch_counters": {
+    "errors": 0,
+    "reservations": 5,
+    "responses": 5
+  },
+  "pricing": null,
+  "pricing_source": "native_mini_litellm_response_pricing",
+  "provider_responses_recorded": 5,
+  "quota_clock_summary": {
+    "attribution": "this model's own quota clock events; not shared-ledger or provider counts",
+    "errors": 0,
+    "recoveries": 0,
+    "telemetry_complete": true
+  },
+  "response_accounting_complete": true,
+  "responses": [
+    {
+      "cost_known": true,
+      "cost_usd": 0.0007725999999999999,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": null,
+        "completion_tokens": 28,
+        "prompt_tokens": 2342,
+        "reasoning_tokens": null,
+        "total_tokens": 2370
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0013105999999999999,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": null,
+        "completion_tokens": 236,
+        "prompt_tokens": 2402,
+        "reasoning_tokens": null,
+        "total_tokens": 2638
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0013054,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": null,
+        "completion_tokens": 202,
+        "prompt_tokens": 2668,
+        "reasoning_tokens": null,
+        "total_tokens": 2870
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0009981,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": null,
+        "completion_tokens": 51,
+        "prompt_tokens": 2902,
+        "reasoning_tokens": null,
+        "total_tokens": 2953
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0012327,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": null,
+        "completion_tokens": 102,
+        "prompt_tokens": 3259,
+        "reasoning_tokens": null,
+        "total_tokens": 3361
+      }
+    }
+  ],
+  "sdk_dispatch_reservations": null,
+  "task_budget_summary": {
+    "finalization_slots": 3,
+    "inspection_phase_queries": 5,
+    "invalid_submission_attempts": 0,
+    "logical_queries_remaining": 25,
+    "logical_queries_used": 5,
+    "logical_query_limit": 30,
+    "note": "Unspent task queries are not transferable; logical limits do not cap SDK retries.",
+    "submission_only_phase_queries": 0,
+    "termination_scope": "task",
+    "unspent_queries_transferable": false
+  },
+  "usage": {
+    "cached_tokens": null,
+    "completion_tokens": 619,
+    "prompt_tokens": 13573,
+    "reasoning_tokens": null,
+    "total_tokens": 14192
+  }
+}

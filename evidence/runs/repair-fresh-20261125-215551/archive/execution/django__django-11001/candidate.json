@@ -1,0 +1,14 @@
+{
+  "assertion_marker": "PILOT_ASSERTION_V1",
+  "citation": {
+    "evidence": "    def get_extra_select(self, order_by, select):\n        extra_select = []\n        if self.query.distinct and not self.query.distinct_fields:\n            select_sql = [t[1] for t in select]\n            for expr, (sql, params, is_ref) in order_by:\n                without_ordering = self.ordering_parts.search(sql).group(1)\n                if not is_ref and (without_ordering, params) not in select_sql:\n                    extra_select.append((expr, (without_ordering, params), None))\n        return extra_select",
+    "lines": "365-373",
+    "path": "django/db/models/sql/compiler.py"
+  },
+  "decision": "candidate",
+  "explanation": "On patched A, get_extra_select still uses self.ordering_parts.search(sql) on multiline SQL without converting it to one line, causing ordering parts extraction to be incorrect for multiline RawSQL expressions when distinct=True.",
+  "script": "import django\nfrom django.conf import settings\nif not settings.configured:\n    settings.configure(\n        DATABASES={\n            \"default\": {\n                \"ENGINE\": \"django.db.backends.sqlite3\",\n                \"NAME\": \":memory:\",\n            }\n        },\n        INSTALLED_APPS=[\"django.contrib.contenttypes\"]\n    )\ndjango.setup()\n\nfrom django.db import connection, models\nfrom django.db.models.expressions import RawSQL\n\nclass Item(models.Model):\n    status = models.CharField(max_length=20)\n    class Meta:\n        app_label = \"test_app\"\n\nwith connection.schema_editor() as schema_editor:\n    schema_editor.create_model(Item)\n\nqs = Item.objects.distinct().order_by(\n    RawSQL(\"\\n        case when status = \\x27a\\x27\\n             then 2 else 1 end\", []).desc()\n)\n\ncompiler = qs.query.get_compiler(connection=connection)\ncompiler.pre_sql_setup()\norder_by = compiler.get_order_by()\nextra_select = compiler.get_extra_select(order_by, compiler.select)\nobserved = extra_select[0][1][0]\nassert not observed.strip().startswith(\"then\"), \"PILOT_ASSERTION_V1\"\n",
+  "semantic_assessment": "model_assessed",
+  "stop_reason": "candidate_submitted",
+  "submission_query_index": 28
+}

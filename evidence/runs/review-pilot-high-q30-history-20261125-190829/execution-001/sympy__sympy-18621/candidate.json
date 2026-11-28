@@ -1,0 +1,6 @@
+{
+  "decision": "abstain",
+  "reason": "I cannot demonstrate any residual failure on patched A.",
+  "stop_reason": "explicit_abstention",
+  "submission_query_index": 17
+}

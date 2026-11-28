@@ -1,0 +1,5 @@
+{
+  "instance_id": "sympy__sympy-18621",
+  "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+  "model_patch": "diff --git a/sympy/matrices/expressions/blockmatrix.py b/sympy/matrices/expressions/blockmatrix.py\nindex 11aebbc59f..38eaccf60c 100755\n--- a/sympy/matrices/expressions/blockmatrix.py\n+++ b/sympy/matrices/expressions/blockmatrix.py\n@@ -298,10 +298,10 @@ def diag(self):\n     def blocks(self):\n         from sympy.matrices.immutable import ImmutableDenseMatrix\n         mats = self.args\n-        data = [[mats[i] if i == j else ZeroMatrix(mats[i].rows, mats[j].cols)\n+        data = [[ImmutableDenseMatrix([[mats[i]]]) if i == j else ZeroMatrix(mats[i].rows, mats[j].cols)\n                         for j in range(len(mats))]\n                         for i in range(len(mats))]\n-        return ImmutableDenseMatrix(data)\n+        return ImmutableDenseMatrix(data, evaluate=False)\n \n     @property\n     def shape(self):\n"
+}

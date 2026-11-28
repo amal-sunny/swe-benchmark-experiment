@@ -1,0 +1,72 @@
+[
+  {
+    "eligible": true,
+    "instance_id": "django__django-11999",
+    "reason": null,
+    "runtime_verified": false,
+    "selected_attempt": 0
+  },
+  {
+    "eligible": true,
+    "instance_id": "django__django-11001",
+    "reason": null,
+    "runtime_verified": false,
+    "selected_attempt": 0
+  },
+  {
+    "eligible": true,
+    "instance_id": "sympy__sympy-14396",
+    "reason": null,
+    "runtime_verified": false,
+    "selected_attempt": 0
+  },
+  {
+    "eligible": true,
+    "instance_id": "sympy__sympy-18621",
+    "reason": null,
+    "runtime_verified": false,
+    "selected_attempt": 0
+  },
+  {
+    "eligible": true,
+    "instance_id": "pytest-dev__pytest-7168",
+    "reason": null,
+    "runtime_verified": false,
+    "selected_attempt": 0
+  },
+  {
+    "eligible": false,
+    "instance_id": "scikit-learn__scikit-learn-13142",
+    "reason": "ResearchError: not pinned Submitted A",
+    "runtime_verified": false,
+    "selected_attempt": 0
+  },
+  {
+    "eligible": true,
+    "instance_id": "scikit-learn__scikit-learn-12471",
+    "reason": null,
+    "runtime_verified": false,
+    "selected_attempt": 0
+  },
+  {
+    "eligible": true,
+    "instance_id": "psf__requests-1963",
+    "reason": null,
+    "runtime_verified": false,
+    "selected_attempt": 0
+  },
+  {
+    "eligible": true,
+    "instance_id": "astropy__astropy-12907",
+    "reason": null,
+    "runtime_verified": false,
+    "selected_attempt": 1
+  },
+  {
+    "eligible": true,
+    "instance_id": "pydata__xarray-4094",
+    "reason": null,
+    "runtime_verified": false,
+    "selected_attempt": 1
+  }
+]

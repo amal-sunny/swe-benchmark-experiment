@@ -1,0 +1,13 @@
+[
+  {
+    "attempt_number": 1,
+    "event": "clock_recovered",
+    "monotonic_wait_seconds": 1.1372149860035279,
+    "operation": "reservation",
+    "query_index": 9,
+    "reason_code": "clock_caught_up",
+    "recovery_timeout_seconds": 30.0,
+    "reservation": 212,
+    "wall_delta_seconds": -1.1316838264465332
+  }
+]

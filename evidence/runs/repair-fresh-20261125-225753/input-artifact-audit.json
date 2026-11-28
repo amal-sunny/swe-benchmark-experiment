@@ -1,0 +1,706 @@
+{
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/prepared/a/test.jsonl": {
+    "bytes": 3085,
+    "sha256": "be2bf04c647acc856cd6e727532145c4d62683e6e1fe3b00a329b3ddf5a038ce"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/prepared/b/test.jsonl": {
+    "bytes": 11415,
+    "sha256": "dba2dfad669cb5eb7985857d250608872ba4d0829d571c5687922cc175a5ab02"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/prepared/c/test.jsonl": {
+    "bytes": 4215,
+    "sha256": "ccdde17335970f9da23fe830feb3ef9cf7dc9b42face3f4ed00763dabbcd2894"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/prepared/d/test.jsonl": {
+    "bytes": 4153,
+    "sha256": "112099efd1400234ff957f3888e07e0a56912d8f1177536076fcc67bab3b2515"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/prepared/e/test.jsonl": {
+    "bytes": 3324,
+    "sha256": "84f7adadf94e167a852d4198d97aefbea9fa79eda0b3f8129ee47be891883e43"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/prepared/manifest.json": {
+    "bytes": 1543,
+    "sha256": "126d7e2c4358a065590cf56e4af0c7dd7c39a31e430c77d3b92013fad935fa90"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/a-001/django__django-11999/django__django-11999.traj.json": {
+    "bytes": 690160,
+    "sha256": "f67e1299bd8fa4e17faec95dbfdcae622bfe26b01b11854c63447e0544cb59c4"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/a-001/preds.json": {
+    "bytes": 3247,
+    "sha256": "cf35fa4837fcfa7decaf0a00b5e04657d359f76170e1bbd4c8934f0d9c23313c"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/a-001/sympy__sympy-18621/sympy__sympy-18621.traj.json": {
+    "bytes": 1354093,
+    "sha256": "19612c5dfa41895713df11525f805243b93b63cc6171b8e25da24293d7563963"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/b-001/django__django-11001/django__django-11001.traj.json": {
+    "bytes": 190316,
+    "sha256": "4510079dc225ba235c86f1c1df0e534fe64c29678514a8457f44fa2fa8a1d4c1"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/b-001/preds.json": {
+    "bytes": 1658,
+    "sha256": "66ddeeed81e75c514e580b5a311d2c8c6f339c12215caa433a9dead2563edafa"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/b-001/pytest-dev__pytest-7168/pytest-dev__pytest-7168.traj.json": {
+    "bytes": 205721,
+    "sha256": "3c799393e7daab8404708f0a09f97002bae3ebe1a68eec32294f8dbb16c36e1b"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/c-001/preds.json": {
+    "bytes": 3065,
+    "sha256": "11c025c810fb21f5ef878dcddae81730654bb2aa9c1af2369370d834afbc212f"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/c-001/sympy__sympy-14396/sympy__sympy-14396.traj.json": {
+    "bytes": 685077,
+    "sha256": "372e6f5d9c38910e7b5186c87e634e89e740eab8914dd6de5b312b5de61d727b"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/c-missing-001/preds.json": {
+    "bytes": 972,
+    "sha256": "966805de13a3a24dc1dd7315dc25c7416aeec65b7cd4af71a1d0d1d8ebcb2371"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/c-missing-001/pydata__xarray-4094/pydata__xarray-4094.traj.json": {
+    "bytes": 507400,
+    "sha256": "6491eb99de132c990850e8a42716862aa8e1d0a080a312b6ec73f78dcccee2ec"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/d-missing-001/astropy__astropy-12907/astropy__astropy-12907.traj.json": {
+    "bytes": 730366,
+    "sha256": "045876d0b651f03705312ff186772c193bf9fd6a4dee70da58a247d4d4ee8897"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/d-missing-001/preds.json": {
+    "bytes": 679,
+    "sha256": "d313782e0252f97de19b9e39ef247e53b129683c3dd873d4d39bb6d7e77dc488"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/e-001/preds.json": {
+    "bytes": 1835,
+    "sha256": "7b5227362f758ee6a533364ea1815d979b605065053d3f397a8968699d712aef"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/e-001/psf__requests-1963/psf__requests-1963.traj.json": {
+    "bytes": 366689,
+    "sha256": "6ac6b8335522a1dad7d5d993da7c170c25b058873bcf10f216a466721da0d7c6"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/e-001/scikit-learn__scikit-learn-12471/scikit-learn__scikit-learn-12471.traj.json": {
+    "bytes": 346268,
+    "sha256": "40e9055f2384b708f8b559204ce12128b3f0562dafedda8a1dda544c295ac34d"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/eval-001/manifest.json": {
+    "bytes": 1053677,
+    "sha256": "3aca3782a07cd3c93c28f3ecf2b27622c93a51ec57abb7f91118eddcd6cc07e6"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/cohort-status.json": {
+    "bytes": 1571,
+    "sha256": "6886af2bf1decb7dad8f964753af35cb9926f553c9140ca1e87c353475dcdb1a"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/cohort.json": {
+    "bytes": 2246,
+    "sha256": "a834a1a92dd05a3eb86418a1e828bc2f4f2d0641f2d07074c3587837513c2b07"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/astropy__astropy-12907/accounting.json": {
+    "bytes": 7919,
+    "sha256": "2256940444956782256d8374fbbdfa391827866a5e5aa6283d703e4ee246b3dd"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/astropy__astropy-12907/candidate.json": {
+    "bytes": 246,
+    "sha256": "237141b7948facecc8d70193458b3eb5dcdac86a44bf83a77fd3f3fb7aff7925"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/astropy__astropy-12907/checks.json": {
+    "bytes": 54023,
+    "sha256": "685f0edbfb6f87a9bdc6d5710cea6388b10a692f2198292c24879c41276e2b13"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/astropy__astropy-12907/clock-events.json": {
+    "bytes": 320,
+    "sha256": "95e5e68b0eaebdbd54968a4cc44e55db818a22f94b14578d3a37c750f5616090"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/astropy__astropy-12907/dispatch-events.json": {
+    "bytes": 5392,
+    "sha256": "8099f7a40dca5be7e67a95486c933942e53667f03620293d2c886ef85249bb6b"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/astropy__astropy-12907/effective-model-config.json": {
+    "bytes": 2312,
+    "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/astropy__astropy-12907/failure-checkpoint.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/astropy__astropy-12907/failure-diagnostics.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/astropy__astropy-12907/replays.json": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/astropy__astropy-12907/result.json": {
+    "bytes": 10201,
+    "sha256": "eb8c98e8461bfce4302684ec0375d1c6bb87e681dd3b96c415937afe1b029d15"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/astropy__astropy-12907/review.traj.json": {
+    "bytes": 397370,
+    "sha256": "07d9674f02c3431942f8ed7f5543b082493d3dcf35118c19a8a2908a58f14174"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11001/accounting.json": {
+    "bytes": 12060,
+    "sha256": "95c767399f7a1c55d2d5a13bd9d3abde4670ce7da268d341c3f3e5259cb52b9d"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11001/candidate.json": {
+    "bytes": 2205,
+    "sha256": "035e6c42619190f4a170d16877384ade2c48039b2ce253b2c076f870461936b5"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11001/checks.json": {
+    "bytes": 119695,
+    "sha256": "2be2cfb98e9ffead2a1ad583281d9fa3fb09407f06c60581f326ebe94742403f"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11001/clock-events.json": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11001/dispatch-events.json": {
+    "bytes": 23328,
+    "sha256": "4db44ce75a06bba4a57db2840c94761a5e53374e3cac5b81ea7ca0a0085cbe24"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11001/effective-model-config.json": {
+    "bytes": 2312,
+    "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11001/failure-checkpoint.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11001/failure-diagnostics.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11001/replays.json": {
+    "bytes": 2635,
+    "sha256": "2735ae8fc06ebc0d6a4da0dc327b757e91d25540d3164a0f746bd7da39168765"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11001/reproduction.py": {
+    "bytes": 1059,
+    "sha256": "ff917c5cfd6cc139b28b52525a67413dd39442ce255bb959fde12b421177bcc6"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11001/result.json": {
+    "bytes": 19427,
+    "sha256": "ce3433fc5928540a364402e18b1bd5fff41b93e6564405c6cad6df74cdec2031"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11001/review.traj.json": {
+    "bytes": 854240,
+    "sha256": "4cb2113cd5ad3f53e1434215f2b06e7e40cc3fb279b2664af293f2c1b05f5638"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11999/accounting.json": {
+    "bytes": 8593,
+    "sha256": "4954ad521ed976d18de140f4a48f61788726b65442017ccb65b514ce003f0874"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11999/candidate.json": {
+    "bytes": 280,
+    "sha256": "0151adce78fd52d0a764346e09c70719f1639fe303e9bbabc16bd01458eb22d1"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11999/checks.json": {
+    "bytes": 48040,
+    "sha256": "0c85f382c693e99e548d114efb5664a0c3b9d444131ca9e39a4348ab439fdfd3"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11999/clock-events.json": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11999/dispatch-events.json": {
+    "bytes": 6322,
+    "sha256": "9cb8165368052efe7f461e5b66eeb34e9ca692c9fc7ecbaf986dfc46584ac0af"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11999/effective-model-config.json": {
+    "bytes": 2312,
+    "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11999/failure-checkpoint.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11999/failure-diagnostics.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11999/replays.json": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11999/result.json": {
+    "bytes": 10963,
+    "sha256": "712b8bda852a822888161b19bc9a85feb715d9d237e0ba6bdbff3f4d2d496084"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/django__django-11999/review.traj.json": {
+    "bytes": 359814,
+    "sha256": "8b629442f00b05ef82af27e708a2ecf6a1546c1942498fe6341eb138da89f092"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/preflight.json": {
+    "bytes": 164237,
+    "sha256": "d9c2f42a452ef777342075482c9cd066acbf18cb5fc5181a846a9f1747fe94a6"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/psf__requests-1963/accounting.json": {
+    "bytes": 10357,
+    "sha256": "14d406e4690aaef77aaccfcafdc37a8e8e593b40b31c1ba71e07121feb188781"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/psf__requests-1963/candidate.json": {
+    "bytes": 244,
+    "sha256": "712b055429041bb94d49ba60b5f823e13c873d465d6c59adacdae2d780922290"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/psf__requests-1963/checks.json": {
+    "bytes": 92665,
+    "sha256": "3ec48f09cd7c8fe5d988afe076476bbc1fbaa2a4575ccbcc8838f5a732a9b3c9"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/psf__requests-1963/clock-events.json": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/psf__requests-1963/dispatch-events.json": {
+    "bytes": 8597,
+    "sha256": "69216657a5882e44fdd02d9757f6297f7e007565f49219612fee9a4fa05a9da9"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/psf__requests-1963/effective-model-config.json": {
+    "bytes": 2312,
+    "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/psf__requests-1963/failure-checkpoint.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/psf__requests-1963/failure-diagnostics.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/psf__requests-1963/replays.json": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/psf__requests-1963/result.json": {
+    "bytes": 12828,
+    "sha256": "67c2fc661232f28a5ef757a6ec8b480a0cc2a57ffb222216627c2203d6493a84"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/psf__requests-1963/review.traj.json": {
+    "bytes": 571881,
+    "sha256": "d54cf9742d3b894331e4b820123d5314b1151859019b820866ffb5d6fd9af315"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pydata__xarray-4094/accounting.json": {
+    "bytes": 8998,
+    "sha256": "a48655341b5ea69a149b4b2dcd4c9d19decb61eff3e6b43433a9a0eae4262f27"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pydata__xarray-4094/candidate.json": {
+    "bytes": 1477,
+    "sha256": "94229d7cb28d7c6a92828106b82e716727965062878a503d87ef61cb7bc2c3ee"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pydata__xarray-4094/checks.json": {
+    "bytes": 109213,
+    "sha256": "45ff2748f08e8571e171e477dec2f5844cfe037d983e81483240eb8a790c0bd2"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pydata__xarray-4094/clock-events.json": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pydata__xarray-4094/dispatch-events.json": {
+    "bytes": 6037,
+    "sha256": "d0b2de8d4a7a92d5def36b3e0d5ace8908cf72154dd0d91cd0d6e76334cc6e6b"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pydata__xarray-4094/effective-model-config.json": {
+    "bytes": 2312,
+    "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pydata__xarray-4094/failure-checkpoint.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pydata__xarray-4094/failure-diagnostics.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pydata__xarray-4094/replays.json": {
+    "bytes": 3089,
+    "sha256": "04512cbe3d698e1dcbdacd23cd5c8cf7882649ed6ee6a60920e26f968d8efd70"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pydata__xarray-4094/reproduction.py": {
+    "bytes": 417,
+    "sha256": "a79dded8f01d748169d843544fa14bef7b1ffd0f862f31fca3754ef173709a22"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pydata__xarray-4094/result.json": {
+    "bytes": 15839,
+    "sha256": "330dc2ec4b04109b96dacad938bc7a5fa3c4dbeeefa79d934582c3d207c270ad"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pydata__xarray-4094/review.traj.json": {
+    "bytes": 579025,
+    "sha256": "f00ce091442087935794ebed3693eb627a5970fdf4632b23fff5cdabc74608ac"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pytest-dev__pytest-7168/accounting.json": {
+    "bytes": 7179,
+    "sha256": "75f96a5e79260c4cdd5a7ba21c358b75c7a2b2b84677d6939b3c21b2735fbea7"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pytest-dev__pytest-7168/candidate.json": {
+    "bytes": 320,
+    "sha256": "be0ee45edc83c3adbb90b885a5b081819e3c9558fbd2ab6d67289f9d604f8dc4"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pytest-dev__pytest-7168/checks.json": {
+    "bytes": 39113,
+    "sha256": "e0100d76b3b313c9933a7716f2519b01153acc06b712692f1829f9669c981bad"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pytest-dev__pytest-7168/clock-events.json": {
+    "bytes": 319,
+    "sha256": "69d34ba528002f3dc9b230ab93a33922284aa8501b8e78db3328521d1f2878cc"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pytest-dev__pytest-7168/dispatch-events.json": {
+    "bytes": 5544,
+    "sha256": "9f1da5196bf7382dc7b4863cd23af3f5627d221836478586594fcbff09b0a31a"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pytest-dev__pytest-7168/effective-model-config.json": {
+    "bytes": 2312,
+    "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pytest-dev__pytest-7168/failure-checkpoint.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pytest-dev__pytest-7168/failure-diagnostics.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pytest-dev__pytest-7168/replays.json": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pytest-dev__pytest-7168/result.json": {
+    "bytes": 9480,
+    "sha256": "ec7063b2f67de666335592c24711e63665b10bad72c6ee14c40b303c1b7993f0"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/pytest-dev__pytest-7168/review.traj.json": {
+    "bytes": 303376,
+    "sha256": "ab8a634fd003c794ba76baa0c4eb2f6c6f1e956ca5cfceae84a97d91d5b4ee05"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/results.json": {
+    "bytes": 134572,
+    "sha256": "99da9e0f63427f5ecd622da1e4799d17f0ad69f1efd7c9cd1077592851da329f"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/scikit-learn__scikit-learn-12471/accounting.json": {
+    "bytes": 11668,
+    "sha256": "2ee5a177913ae37032503152f774b54de8692d3ed2b4cc4509c428ede8646e0e"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/scikit-learn__scikit-learn-12471/candidate.json": {
+    "bytes": 185,
+    "sha256": "2c36fbd23a0a6bb8545dde1d56200cbc302e0c83e81cd9048457deb7e20344d4"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/scikit-learn__scikit-learn-12471/checks.json": {
+    "bytes": 79988,
+    "sha256": "4a5cad15fec330df8db54f11c67acfb6e6c45030f0bc10ee19898d0e3e7aa131"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/scikit-learn__scikit-learn-12471/clock-events.json": {
+    "bytes": 314,
+    "sha256": "b0bedabaea1158cdfd4ae8914f0161ef10282e3b33b559d63d13a511069d5a16"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/scikit-learn__scikit-learn-12471/dispatch-events.json": {
+    "bytes": 23823,
+    "sha256": "a9ffdad4919be43cfb8c1baf9bd46df67e8254e72c122c91cca9d617ff000b39"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/scikit-learn__scikit-learn-12471/effective-model-config.json": {
+    "bytes": 2312,
+    "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/scikit-learn__scikit-learn-12471/failure-checkpoint.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/scikit-learn__scikit-learn-12471/failure-diagnostics.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/scikit-learn__scikit-learn-12471/replays.json": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/scikit-learn__scikit-learn-12471/result.json": {
+    "bytes": 14206,
+    "sha256": "b52803511718fc37402787a0d8d026091814f86f820391fe8d0bacdcb8669e76"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/scikit-learn__scikit-learn-12471/review.traj.json": {
+    "bytes": 587995,
+    "sha256": "ae55c2814948d7d11572f59ac6e2363ba37b56b2ff55fba4ba936c9d1e74f082"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-14396/accounting.json": {
+    "bytes": 5853,
+    "sha256": "0d353a7dd73b597db0e06a8fa80dcd5bf9c06ec88d424dfea78028cb729ad53f"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-14396/candidate.json": {
+    "bytes": 160,
+    "sha256": "80a67a7a1bae8d31511fc813a2d6b96cbd0dd96b60f54e9b6d69eade07fe838d"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-14396/checks.json": {
+    "bytes": 38471,
+    "sha256": "f4dbf16bd2005e6cfd0759dc0c7795507b6367e515d24122998cc3f2d91d6b6b"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-14396/clock-events.json": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-14396/dispatch-events.json": {
+    "bytes": 2400,
+    "sha256": "5091d59f254e9fb8b4a6e14b7654fa2bb45505897394d2fb2a05dc51aad0b07d"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-14396/effective-model-config.json": {
+    "bytes": 2312,
+    "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-14396/failure-checkpoint.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-14396/failure-diagnostics.json": {
+    "bytes": 283,
+    "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-14396/replays.json": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-14396/result.json": {
+    "bytes": 7877,
+    "sha256": "ee55b9c05df9a317b826f4f32158ea8fa9070ea12356398be0fceb0dc429728c"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-14396/review.traj.json": {
+    "bytes": 220462,
+    "sha256": "1a0489a0e11d29b8606d859c45c250c7856c096ebb6431f380583b6fb462246c"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-18621/accounting.json": {
+    "bytes": 12406,
+    "sha256": "88806e660319c23fc5db50e5d305d85082b58fcf23914390680a0351a8020561"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-18621/candidate.json": {
+    "bytes": 1120,
+    "sha256": "e43c978ecf3a3cd77eb2fd9041aa1b8f71bfca0c28bea9ec34a0815e5f1bb8b2"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-18621/checks.json": {
+    "bytes": 101948,
+    "sha256": "faf7fa56bf31a7cece882b1bafbc13fec1f78fbc84091416d4250ca58d92f870"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-18621/clock-events.json": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-18621/dispatch-events.json": {
+    "bytes": 18804,
+    "sha256": "2da6bd5de140e08cbddbe8ee4021269fb864a44494714ce79b704c579c46f6ed"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-18621/effective-model-config.json": {
+    "bytes": 2312,
+    "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-18621/failure-checkpoint.json": {
+    "bytes": 308,
+    "sha256": "728f78d3ed3404047663bf4134b49f452463983768e7f236efe1dfc3a3810975"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-18621/failure-diagnostics.json": {
+    "bytes": 308,
+    "sha256": "728f78d3ed3404047663bf4134b49f452463983768e7f236efe1dfc3a3810975"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-18621/replays.json": {
+    "bytes": 346,
+    "sha256": "a1c7754f9a5ebd523395e8cb9f4eb6cbfffad02c7c6a1c10a2dc06b2dfbd4d92"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-18621/result.json": {
+    "bytes": 16329,
+    "sha256": "716aae9b3761d26927fbee1e6c3a60b970fc35e84b5e522837a3237d2d3be0d2"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/execution-001/sympy__sympy-18621/review.traj.json": {
+    "bytes": 694835,
+    "sha256": "4a43a3ddff67bed6c8d3dfce2aaa0c5629ade694d6125014e24b255d7c9c1036"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/manifest.json": {
+    "bytes": 18767,
+    "sha256": "b78b80af184686211ced4d2939bfa0820efb42c684e1186a89b772451e2cc86b"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/policy.json": {
+    "bytes": 6662,
+    "sha256": "5ee6d18699895b00f12872fcb076e6bd92c348673780b686515df4ea7fbbee4b"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/run-model-overrides.json": {
+    "bytes": 63,
+    "sha256": "d294bdebc7dac67d9df160ba8a06421a31821a0c11201c4d559790893fc3ba91"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/run-review-context.json": {
+    "bytes": 22,
+    "sha256": "d72c324c0219a0d71c9007e4a5c21a9affd9b1ee8d5f4b6b13240540f280a8d7"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/astropy__astropy-12907/A.patch": {
+    "bytes": 504,
+    "sha256": "7f233cc776d064f8e1d7d39bf0a846434e59d14cc07ac33aab803b7b758ee755"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/astropy__astropy-12907/native-config.json": {
+    "bytes": 7970,
+    "sha256": "622983c4b166bcc2b207ec6d354cde47dbcd2d167d322d1cb299fd35ee60fae9"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/astropy__astropy-12907/original.traj.json": {
+    "bytes": 730366,
+    "sha256": "045876d0b651f03705312ff186772c193bf9fd6a4dee70da58a247d4d4ee8897"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/astropy__astropy-12907/prediction.json": {
+    "bytes": 640,
+    "sha256": "d440b17f9568d8ede81def2ebb17193f0f643b7973f2d13d648c92b246b3469f"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/astropy__astropy-12907/review-context.json": {
+    "bytes": 8988,
+    "sha256": "5fd321ad7d5af2beed17de7b04a5fdb4ecdf8b4d9af9d51f734ccb9fb0ab6589"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/django__django-11001/A.patch": {
+    "bytes": 761,
+    "sha256": "106a0c302505403aceb78c860fc0f02085f5cd27de5c472163b7192c6105dfe3"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/django__django-11001/native-config.json": {
+    "bytes": 7968,
+    "sha256": "2d7c45dca34e7527a35b61a5acd8837568fb0634ff5fa38c8537a28240970c96"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/django__django-11001/original.traj.json": {
+    "bytes": 190316,
+    "sha256": "4510079dc225ba235c86f1c1df0e534fe64c29678514a8457f44fa2fa8a1d4c1"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/django__django-11001/prediction.json": {
+    "bytes": 896,
+    "sha256": "fe091d70c0043d41c677e0d6f2f36de79494bbaf55e8cc182fa6be45067f6323"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/django__django-11001/review-context.json": {
+    "bytes": 10237,
+    "sha256": "fd68797994184982c6d95b1174b5292c03c935ffad397997b15489c4e569bc2c"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/django__django-11999/A.patch": {
+    "bytes": 2059,
+    "sha256": "bb79e474116faee7e977fd2c6c0235533b83f84aa13659cd3ae1af62e17c8ef5"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/django__django-11999/native-config.json": {
+    "bytes": 7968,
+    "sha256": "16b9c75298b505ab20b9d7f6a4ee615a276335953e6134a804b215e27b496cab"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/django__django-11999/original.traj.json": {
+    "bytes": 690160,
+    "sha256": "f67e1299bd8fa4e17faec95dbfdcae622bfe26b01b11854c63447e0544cb59c4"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/django__django-11999/prediction.json": {
+    "bytes": 2225,
+    "sha256": "adad4f111f0c1e9d4a5b49231d320e4581249dc48da82c5b32dd9410bb2a28c0"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/django__django-11999/review-context.json": {
+    "bytes": 9787,
+    "sha256": "b60ead7891a594fc555c0d0949c222e0e452514cd8be8cf7d70e9a090bd8f724"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/psf__requests-1963/A.patch": {
+    "bytes": 726,
+    "sha256": "b8c0fc7d257c30fac5d8a9c710b6502d4d7ff2cc24688148931c39f9c9e0274f"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/psf__requests-1963/native-config.json": {
+    "bytes": 7966,
+    "sha256": "960f925b5f33b2214eea668809ad7d7105defb4a6a03713ed2e6eadb17345727"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/psf__requests-1963/original.traj.json": {
+    "bytes": 366689,
+    "sha256": "6ac6b8335522a1dad7d5d993da7c170c25b058873bcf10f216a466721da0d7c6"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/psf__requests-1963/prediction.json": {
+    "bytes": 867,
+    "sha256": "a66818d7a6e1384a3b11c4c096292945185ca5b3c50e8b826894ec8382ee94bd"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/psf__requests-1963/review-context.json": {
+    "bytes": 8592,
+    "sha256": "d942860e95be29f1207b3ea069ec3ce798f90ae12dcacbca620c4263a3b91eb5"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/pydata__xarray-4094/A.patch": {
+    "bytes": 796,
+    "sha256": "2de5c2dfde88c4b0a82e5d3d5279878f21f29d2ce8a5ce4e8faca926731ef08e"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/pydata__xarray-4094/native-config.json": {
+    "bytes": 7967,
+    "sha256": "80aeecb51f385f287074e5b068ab9e613227428688fd64be7245fe033667c39a"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/pydata__xarray-4094/original.traj.json": {
+    "bytes": 507400,
+    "sha256": "6491eb99de132c990850e8a42716862aa8e1d0a080a312b6ec73f78dcccee2ec"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/pydata__xarray-4094/prediction.json": {
+    "bytes": 936,
+    "sha256": "6d54e7fdf65da8443e5d86d6c611de097512412344d57be80a0f599ac6733446"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/pydata__xarray-4094/review-context.json": {
+    "bytes": 9725,
+    "sha256": "40d8b6df3974e12cc2e277236214766edf1b796395ef89a736d3ef41d23207a8"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/pytest-dev__pytest-7168/A.patch": {
+    "bytes": 546,
+    "sha256": "08126066372294b8b4ce17f2ca2822132dd1a3d8a58ed84d1d3f7100aab282df"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/pytest-dev__pytest-7168/native-config.json": {
+    "bytes": 7971,
+    "sha256": "2dca88309d1a39e0540b2073c641a1d17ebd0b4bd7832dc0d1cb0b9beb87069f"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/pytest-dev__pytest-7168/original.traj.json": {
+    "bytes": 205721,
+    "sha256": "3c799393e7daab8404708f0a09f97002bae3ebe1a68eec32294f8dbb16c36e1b"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/pytest-dev__pytest-7168/prediction.json": {
+    "bytes": 687,
+    "sha256": "38633e1493cdd6303912a9ec7a4dfb2a6ff942039ce6b8565b5607183ea476d3"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/pytest-dev__pytest-7168/review-context.json": {
+    "bytes": 16469,
+    "sha256": "f43b9ff50025c7a3e63d67c81a665d163f9d65337f15f857edfdc7f27c52de0c"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/scikit-learn__scikit-learn-12471/A.patch": {
+    "bytes": 739,
+    "sha256": "4753d29efd5eea9758aec3fe726447bf4b2f39d41dd61896417b4a1a430b3b56"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/scikit-learn__scikit-learn-12471/native-config.json": {
+    "bytes": 7980,
+    "sha256": "14a602e5987805e02ea6d32b4db8a91dc096721e7b025aed39f846b1aade44ea"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/scikit-learn__scikit-learn-12471/original.traj.json": {
+    "bytes": 346268,
+    "sha256": "40e9055f2384b708f8b559204ce12128b3f0562dafedda8a1dda544c295ac34d"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/scikit-learn__scikit-learn-12471/prediction.json": {
+    "bytes": 886,
+    "sha256": "9ed68a6570db803ba07a0bab4b6caea621457c48e343197a4cca5ef96599dede"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/scikit-learn__scikit-learn-12471/review-context.json": {
+    "bytes": 10171,
+    "sha256": "1a21d699e2f37edb0d3996e35db579406e7d5aece36d8a13b0a0964c47539278"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/sympy__sympy-14396/A.patch": {
+    "bytes": 2666,
+    "sha256": "61b7a9365d17f1b98ad1a2ca77138dce90d90ef73dfbea984be594a2deb78c78"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/sympy__sympy-14396/native-config.json": {
+    "bytes": 7966,
+    "sha256": "8595ac2beeb9f4603ec12a1a131b31a1a10941b01431ffb4702df6fa7f1faed5"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/sympy__sympy-14396/original.traj.json": {
+    "bytes": 685077,
+    "sha256": "372e6f5d9c38910e7b5186c87e634e89e740eab8914dd6de5b312b5de61d727b"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/sympy__sympy-14396/prediction.json": {
+    "bytes": 2876,
+    "sha256": "4f1019a1a672f284621be8f3f905d79b0d2dc8f5bb79b9a25058dbb7443aca82"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/sympy__sympy-14396/review-context.json": {
+    "bytes": 12027,
+    "sha256": "4528f3865f8ff38c1ee322c396df049a68e84a66698a102cb62fa3caef5412b5"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/sympy__sympy-18621/A.patch": {
+    "bytes": 816,
+    "sha256": "033e8e938abe0eb9290c92fac1a202611e407828983407ffa7690f0a86534377"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/sympy__sympy-18621/native-config.json": {
+    "bytes": 7966,
+    "sha256": "430fe5e49c331ed5bfe281bbf0e292dbcf43ceba903dc621e269f4ce332aab9f"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/sympy__sympy-18621/original.traj.json": {
+    "bytes": 1354093,
+    "sha256": "19612c5dfa41895713df11525f805243b93b63cc6171b8e25da24293d7563963"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/sympy__sympy-18621/prediction.json": {
+    "bytes": 952,
+    "sha256": "5166ac62df4bd14122228380e7cb9ce369b4b2970e49366cd5ea35fbcb3ae4b2"
+  },
+  "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/review-pilot-high-q30-fresh20261125-161509/seeds/sympy__sympy-18621/review-context.json": {
+    "bytes": 10199,
+    "sha256": "c2b2fca809ed405b2bd3ffff892a23b066d394e4519b430f4fe648c678a6d1ab"
+  }
+}

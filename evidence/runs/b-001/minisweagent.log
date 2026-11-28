@@ -1,0 +1,9 @@
+2026-11-22 12:16:39,580 - minisweagent - INFO - Loading dataset /mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/prepared/b, split test...
+2026-11-22 12:16:41,773 - minisweagent - INFO - Running on 2 instances...
+2026-11-22 12:16:41,775 - minisweagent - INFO - Building agent config from specs: ['/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/config/complete.yaml']
+2026-11-22 12:18:18,137 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-89ee0fc2 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.django_1776_django-11001:latest sleep 48h
+2026-11-22 12:18:55,240 - minisweagent.environment - INFO - Started container minisweagent-89ee0fc2 with ID e1819dbde40e435863f925eddc82dbbe0b8751644688a0b1b155ea9af450f381
+2026-11-22 12:20:50,147 - minisweagent - INFO - Saved trajectory to '/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/b-001/django__django-11001/django__django-11001.traj.json'
+2026-11-22 12:20:50,190 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-3e0a0755 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-7168:latest sleep 48h
+2026-11-22 12:21:15,324 - minisweagent.environment - INFO - Started container minisweagent-3e0a0755 with ID cfa168c84882c9f654b838cba3e4ea0ab173aad3907bde9c76ee1deac228f8b4
+2026-11-22 12:24:53,996 - minisweagent - INFO - Saved trajectory to '/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/b-001/pytest-dev__pytest-7168/pytest-dev__pytest-7168.traj.json'

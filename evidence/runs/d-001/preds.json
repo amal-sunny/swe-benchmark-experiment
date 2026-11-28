@@ -1,0 +1,12 @@
+{
+  "scikit-learn__scikit-learn-13142": {
+    "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+    "instance_id": "scikit-learn__scikit-learn-13142",
+    "model_patch": ""
+  },
+  "astropy__astropy-12907": {
+    "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+    "instance_id": "astropy__astropy-12907",
+    "model_patch": ""
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "A_sha256": "2de5c2dfde88c4b0a82e5d3d5279878f21f29d2ce8a5ce4e8faca926731ef08e",
+  "assessment": "native submission only; no semantic oracle or status promotion",
+  "campaign_stop_required": false,
+  "changed": false,
+  "checks": [
+    {
+      "image_id": "sha256:6bcd1fe581af0796691ac3527b940d43e5e1bfd6539adeecebb12f3e4b25dc2c",
+      "kind": "local_image",
+      "succeeded": true
+    },
+    {
+      "A_applied": true,
+      "A_sha256": "2de5c2dfde88c4b0a82e5d3d5279878f21f29d2ce8a5ce4e8faca926731ef08e",
+      "base_commit": "a64cf2d5476e7bbda099b34c40b7be1880dbd39a",
+      "clean_base": true,
+      "kind": "restore_A",
+      "succeeded": true
+    },
+    {
+      "kind": "cleanup",
+      "succeeded": true,
+      "synchronous": true
+    }
+  ],
+  "failure_code": null,
+  "failure_scope": null,
+  "fallback_reason": null,
+  "history_normalization": {
+    "historical_commands_replayed": false,
+    "original_message_count": 128,
+    "stripped_message_count": 2,
+    "stripped_model_response_count": 1,
+    "terminal_assistant_index": 126,
+    "terminal_batch_observations_not_saved": true,
+    "terminal_batch_saved_observation_count": 0,
+    "terminal_batch_tool_count": 1,
+    "working_prefix_message_count": 126
+  },
+  "image_id": "sha256:6bcd1fe581af0796691ac3527b940d43e5e1bfd6539adeecebb12f3e4b25dc2c",
+  "input_hashes": {
+    "A.patch": {
+      "bytes": 796,
+      "sha256": "2de5c2dfde88c4b0a82e5d3d5279878f21f29d2ce8a5ce4e8faca926731ef08e"
+    },
+    "evidence.json": {
+      "bytes": 4679,
+      "sha256": "8118170f22554357014f6b154681f3d3e488b063ab6bf205c36d83b0a3ff6724"
+    },
+    "native-config.json": {
+      "bytes": 7967,
+      "sha256": "80aeecb51f385f287074e5b068ab9e613227428688fd64be7245fe033667c39a"
+    },
+    "original.traj.json": {
+      "bytes": 507400,
+      "sha256": "6491eb99de132c990850e8a42716862aa8e1d0a080a312b6ec73f78dcccee2ec"
+    },
+    "prediction.json": {
+      "bytes": 936,
+      "sha256": "6d54e7fdf65da8443e5d86d6c611de097512412344d57be80a0f599ac6733446"
+    },
+    "task.json": {
+      "bytes": 1941,
+      "sha256": "cb41783da3b593e6e0ead0b5443f2f8216da7be9bd59227cfb8c06c9d5382613"
+    }
+  },
+  "instance_id": "pydata__xarray-4094",
+  "native_status": "AdditionalQueryLimit",
+  "query_limit": 30,
+  "runtime_error": null,
+  "selected_patch": null,
+  "status": "fallback_A"
+}

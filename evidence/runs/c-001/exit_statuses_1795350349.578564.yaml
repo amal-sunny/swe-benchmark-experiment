@@ -1,0 +1,5 @@
+instances_by_exit_status:
+    CalledProcessError:
+    - pydata__xarray-4094
+    Submitted:
+    - sympy__sympy-14396

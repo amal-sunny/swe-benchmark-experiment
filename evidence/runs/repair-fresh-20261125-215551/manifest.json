@@ -1,0 +1,1143 @@
+{
+  "artifacts": {
+    "archive/bundle/cohort-status.json": {
+      "bytes": 1571,
+      "sha256": "6886af2bf1decb7dad8f964753af35cb9926f553c9140ca1e87c353475dcdb1a"
+    },
+    "archive/bundle/cohort.json": {
+      "bytes": 2246,
+      "sha256": "a834a1a92dd05a3eb86418a1e828bc2f4f2d0641f2d07074c3587837513c2b07"
+    },
+    "archive/bundle/manifest.json": {
+      "bytes": 18767,
+      "sha256": "b78b80af184686211ced4d2939bfa0820efb42c684e1186a89b772451e2cc86b"
+    },
+    "archive/bundle/policy.json": {
+      "bytes": 6662,
+      "sha256": "5ee6d18699895b00f12872fcb076e6bd92c348673780b686515df4ea7fbbee4b"
+    },
+    "archive/bundle/run-model-overrides.json": {
+      "bytes": 63,
+      "sha256": "d294bdebc7dac67d9df160ba8a06421a31821a0c11201c4d559790893fc3ba91"
+    },
+    "archive/bundle/run-review-context.json": {
+      "bytes": 22,
+      "sha256": "d72c324c0219a0d71c9007e4a5c21a9affd9b1ee8d5f4b6b13240540f280a8d7"
+    },
+    "archive/bundle/seeds/astropy__astropy-12907/A.patch": {
+      "bytes": 504,
+      "sha256": "7f233cc776d064f8e1d7d39bf0a846434e59d14cc07ac33aab803b7b758ee755"
+    },
+    "archive/bundle/seeds/astropy__astropy-12907/native-config.json": {
+      "bytes": 7970,
+      "sha256": "622983c4b166bcc2b207ec6d354cde47dbcd2d167d322d1cb299fd35ee60fae9"
+    },
+    "archive/bundle/seeds/astropy__astropy-12907/original.traj.json": {
+      "bytes": 730366,
+      "sha256": "045876d0b651f03705312ff186772c193bf9fd6a4dee70da58a247d4d4ee8897"
+    },
+    "archive/bundle/seeds/astropy__astropy-12907/prediction.json": {
+      "bytes": 640,
+      "sha256": "d440b17f9568d8ede81def2ebb17193f0f643b7973f2d13d648c92b246b3469f"
+    },
+    "archive/bundle/seeds/astropy__astropy-12907/review-context.json": {
+      "bytes": 8988,
+      "sha256": "5fd321ad7d5af2beed17de7b04a5fdb4ecdf8b4d9af9d51f734ccb9fb0ab6589"
+    },
+    "archive/bundle/seeds/django__django-11001/A.patch": {
+      "bytes": 761,
+      "sha256": "106a0c302505403aceb78c860fc0f02085f5cd27de5c472163b7192c6105dfe3"
+    },
+    "archive/bundle/seeds/django__django-11001/native-config.json": {
+      "bytes": 7968,
+      "sha256": "2d7c45dca34e7527a35b61a5acd8837568fb0634ff5fa38c8537a28240970c96"
+    },
+    "archive/bundle/seeds/django__django-11001/original.traj.json": {
+      "bytes": 190316,
+      "sha256": "4510079dc225ba235c86f1c1df0e534fe64c29678514a8457f44fa2fa8a1d4c1"
+    },
+    "archive/bundle/seeds/django__django-11001/prediction.json": {
+      "bytes": 896,
+      "sha256": "fe091d70c0043d41c677e0d6f2f36de79494bbaf55e8cc182fa6be45067f6323"
+    },
+    "archive/bundle/seeds/django__django-11001/review-context.json": {
+      "bytes": 10237,
+      "sha256": "fd68797994184982c6d95b1174b5292c03c935ffad397997b15489c4e569bc2c"
+    },
+    "archive/bundle/seeds/django__django-11999/A.patch": {
+      "bytes": 2059,
+      "sha256": "bb79e474116faee7e977fd2c6c0235533b83f84aa13659cd3ae1af62e17c8ef5"
+    },
+    "archive/bundle/seeds/django__django-11999/native-config.json": {
+      "bytes": 7968,
+      "sha256": "16b9c75298b505ab20b9d7f6a4ee615a276335953e6134a804b215e27b496cab"
+    },
+    "archive/bundle/seeds/django__django-11999/original.traj.json": {
+      "bytes": 690160,
+      "sha256": "f67e1299bd8fa4e17faec95dbfdcae622bfe26b01b11854c63447e0544cb59c4"
+    },
+    "archive/bundle/seeds/django__django-11999/prediction.json": {
+      "bytes": 2225,
+      "sha256": "adad4f111f0c1e9d4a5b49231d320e4581249dc48da82c5b32dd9410bb2a28c0"
+    },
+    "archive/bundle/seeds/django__django-11999/review-context.json": {
+      "bytes": 9787,
+      "sha256": "b60ead7891a594fc555c0d0949c222e0e452514cd8be8cf7d70e9a090bd8f724"
+    },
+    "archive/bundle/seeds/psf__requests-1963/A.patch": {
+      "bytes": 726,
+      "sha256": "b8c0fc7d257c30fac5d8a9c710b6502d4d7ff2cc24688148931c39f9c9e0274f"
+    },
+    "archive/bundle/seeds/psf__requests-1963/native-config.json": {
+      "bytes": 7966,
+      "sha256": "960f925b5f33b2214eea668809ad7d7105defb4a6a03713ed2e6eadb17345727"
+    },
+    "archive/bundle/seeds/psf__requests-1963/original.traj.json": {
+      "bytes": 366689,
+      "sha256": "6ac6b8335522a1dad7d5d993da7c170c25b058873bcf10f216a466721da0d7c6"
+    },
+    "archive/bundle/seeds/psf__requests-1963/prediction.json": {
+      "bytes": 867,
+      "sha256": "a66818d7a6e1384a3b11c4c096292945185ca5b3c50e8b826894ec8382ee94bd"
+    },
+    "archive/bundle/seeds/psf__requests-1963/review-context.json": {
+      "bytes": 8592,
+      "sha256": "d942860e95be29f1207b3ea069ec3ce798f90ae12dcacbca620c4263a3b91eb5"
+    },
+    "archive/bundle/seeds/pydata__xarray-4094/A.patch": {
+      "bytes": 796,
+      "sha256": "2de5c2dfde88c4b0a82e5d3d5279878f21f29d2ce8a5ce4e8faca926731ef08e"
+    },
+    "archive/bundle/seeds/pydata__xarray-4094/native-config.json": {
+      "bytes": 7967,
+      "sha256": "80aeecb51f385f287074e5b068ab9e613227428688fd64be7245fe033667c39a"
+    },
+    "archive/bundle/seeds/pydata__xarray-4094/original.traj.json": {
+      "bytes": 507400,
+      "sha256": "6491eb99de132c990850e8a42716862aa8e1d0a080a312b6ec73f78dcccee2ec"
+    },
+    "archive/bundle/seeds/pydata__xarray-4094/prediction.json": {
+      "bytes": 936,
+      "sha256": "6d54e7fdf65da8443e5d86d6c611de097512412344d57be80a0f599ac6733446"
+    },
+    "archive/bundle/seeds/pydata__xarray-4094/review-context.json": {
+      "bytes": 9725,
+      "sha256": "40d8b6df3974e12cc2e277236214766edf1b796395ef89a736d3ef41d23207a8"
+    },
+    "archive/bundle/seeds/pytest-dev__pytest-7168/A.patch": {
+      "bytes": 546,
+      "sha256": "08126066372294b8b4ce17f2ca2822132dd1a3d8a58ed84d1d3f7100aab282df"
+    },
+    "archive/bundle/seeds/pytest-dev__pytest-7168/native-config.json": {
+      "bytes": 7971,
+      "sha256": "2dca88309d1a39e0540b2073c641a1d17ebd0b4bd7832dc0d1cb0b9beb87069f"
+    },
+    "archive/bundle/seeds/pytest-dev__pytest-7168/original.traj.json": {
+      "bytes": 205721,
+      "sha256": "3c799393e7daab8404708f0a09f97002bae3ebe1a68eec32294f8dbb16c36e1b"
+    },
+    "archive/bundle/seeds/pytest-dev__pytest-7168/prediction.json": {
+      "bytes": 687,
+      "sha256": "38633e1493cdd6303912a9ec7a4dfb2a6ff942039ce6b8565b5607183ea476d3"
+    },
+    "archive/bundle/seeds/pytest-dev__pytest-7168/review-context.json": {
+      "bytes": 16469,
+      "sha256": "f43b9ff50025c7a3e63d67c81a665d163f9d65337f15f857edfdc7f27c52de0c"
+    },
+    "archive/bundle/seeds/scikit-learn__scikit-learn-12471/A.patch": {
+      "bytes": 739,
+      "sha256": "4753d29efd5eea9758aec3fe726447bf4b2f39d41dd61896417b4a1a430b3b56"
+    },
+    "archive/bundle/seeds/scikit-learn__scikit-learn-12471/native-config.json": {
+      "bytes": 7980,
+      "sha256": "14a602e5987805e02ea6d32b4db8a91dc096721e7b025aed39f846b1aade44ea"
+    },
+    "archive/bundle/seeds/scikit-learn__scikit-learn-12471/original.traj.json": {
+      "bytes": 346268,
+      "sha256": "40e9055f2384b708f8b559204ce12128b3f0562dafedda8a1dda544c295ac34d"
+    },
+    "archive/bundle/seeds/scikit-learn__scikit-learn-12471/prediction.json": {
+      "bytes": 886,
+      "sha256": "9ed68a6570db803ba07a0bab4b6caea621457c48e343197a4cca5ef96599dede"
+    },
+    "archive/bundle/seeds/scikit-learn__scikit-learn-12471/review-context.json": {
+      "bytes": 10171,
+      "sha256": "1a21d699e2f37edb0d3996e35db579406e7d5aece36d8a13b0a0964c47539278"
+    },
+    "archive/bundle/seeds/sympy__sympy-14396/A.patch": {
+      "bytes": 2666,
+      "sha256": "61b7a9365d17f1b98ad1a2ca77138dce90d90ef73dfbea984be594a2deb78c78"
+    },
+    "archive/bundle/seeds/sympy__sympy-14396/native-config.json": {
+      "bytes": 7966,
+      "sha256": "8595ac2beeb9f4603ec12a1a131b31a1a10941b01431ffb4702df6fa7f1faed5"
+    },
+    "archive/bundle/seeds/sympy__sympy-14396/original.traj.json": {
+      "bytes": 685077,
+      "sha256": "372e6f5d9c38910e7b5186c87e634e89e740eab8914dd6de5b312b5de61d727b"
+    },
+    "archive/bundle/seeds/sympy__sympy-14396/prediction.json": {
+      "bytes": 2876,
+      "sha256": "4f1019a1a672f284621be8f3f905d79b0d2dc8f5bb79b9a25058dbb7443aca82"
+    },
+    "archive/bundle/seeds/sympy__sympy-14396/review-context.json": {
+      "bytes": 12027,
+      "sha256": "4528f3865f8ff38c1ee322c396df049a68e84a66698a102cb62fa3caef5412b5"
+    },
+    "archive/bundle/seeds/sympy__sympy-18621/A.patch": {
+      "bytes": 816,
+      "sha256": "033e8e938abe0eb9290c92fac1a202611e407828983407ffa7690f0a86534377"
+    },
+    "archive/bundle/seeds/sympy__sympy-18621/native-config.json": {
+      "bytes": 7966,
+      "sha256": "430fe5e49c331ed5bfe281bbf0e292dbcf43ceba903dc621e269f4ce332aab9f"
+    },
+    "archive/bundle/seeds/sympy__sympy-18621/original.traj.json": {
+      "bytes": 1354093,
+      "sha256": "19612c5dfa41895713df11525f805243b93b63cc6171b8e25da24293d7563963"
+    },
+    "archive/bundle/seeds/sympy__sympy-18621/prediction.json": {
+      "bytes": 952,
+      "sha256": "5166ac62df4bd14122228380e7cb9ce369b4b2970e49366cd5ea35fbcb3ae4b2"
+    },
+    "archive/bundle/seeds/sympy__sympy-18621/review-context.json": {
+      "bytes": 10199,
+      "sha256": "c2b2fca809ed405b2bd3ffff892a23b066d394e4519b430f4fe648c678a6d1ab"
+    },
+    "archive/execution/astropy__astropy-12907/accounting.json": {
+      "bytes": 7919,
+      "sha256": "2256940444956782256d8374fbbdfa391827866a5e5aa6283d703e4ee246b3dd"
+    },
+    "archive/execution/astropy__astropy-12907/candidate.json": {
+      "bytes": 246,
+      "sha256": "237141b7948facecc8d70193458b3eb5dcdac86a44bf83a77fd3f3fb7aff7925"
+    },
+    "archive/execution/astropy__astropy-12907/checks.json": {
+      "bytes": 54023,
+      "sha256": "685f0edbfb6f87a9bdc6d5710cea6388b10a692f2198292c24879c41276e2b13"
+    },
+    "archive/execution/astropy__astropy-12907/clock-events.json": {
+      "bytes": 320,
+      "sha256": "95e5e68b0eaebdbd54968a4cc44e55db818a22f94b14578d3a37c750f5616090"
+    },
+    "archive/execution/astropy__astropy-12907/dispatch-events.json": {
+      "bytes": 5392,
+      "sha256": "8099f7a40dca5be7e67a95486c933942e53667f03620293d2c886ef85249bb6b"
+    },
+    "archive/execution/astropy__astropy-12907/effective-model-config.json": {
+      "bytes": 2312,
+      "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+    },
+    "archive/execution/astropy__astropy-12907/failure-checkpoint.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/astropy__astropy-12907/failure-diagnostics.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/astropy__astropy-12907/replays.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "archive/execution/astropy__astropy-12907/result.json": {
+      "bytes": 10201,
+      "sha256": "eb8c98e8461bfce4302684ec0375d1c6bb87e681dd3b96c415937afe1b029d15"
+    },
+    "archive/execution/astropy__astropy-12907/review.traj.json": {
+      "bytes": 397370,
+      "sha256": "07d9674f02c3431942f8ed7f5543b082493d3dcf35118c19a8a2908a58f14174"
+    },
+    "archive/execution/django__django-11001/accounting.json": {
+      "bytes": 12060,
+      "sha256": "95c767399f7a1c55d2d5a13bd9d3abde4670ce7da268d341c3f3e5259cb52b9d"
+    },
+    "archive/execution/django__django-11001/candidate.json": {
+      "bytes": 2205,
+      "sha256": "035e6c42619190f4a170d16877384ade2c48039b2ce253b2c076f870461936b5"
+    },
+    "archive/execution/django__django-11001/checks.json": {
+      "bytes": 119695,
+      "sha256": "2be2cfb98e9ffead2a1ad583281d9fa3fb09407f06c60581f326ebe94742403f"
+    },
+    "archive/execution/django__django-11001/clock-events.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "archive/execution/django__django-11001/dispatch-events.json": {
+      "bytes": 23328,
+      "sha256": "4db44ce75a06bba4a57db2840c94761a5e53374e3cac5b81ea7ca0a0085cbe24"
+    },
+    "archive/execution/django__django-11001/effective-model-config.json": {
+      "bytes": 2312,
+      "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+    },
+    "archive/execution/django__django-11001/failure-checkpoint.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/django__django-11001/failure-diagnostics.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/django__django-11001/replays.json": {
+      "bytes": 2635,
+      "sha256": "2735ae8fc06ebc0d6a4da0dc327b757e91d25540d3164a0f746bd7da39168765"
+    },
+    "archive/execution/django__django-11001/reproduction.py": {
+      "bytes": 1059,
+      "sha256": "ff917c5cfd6cc139b28b52525a67413dd39442ce255bb959fde12b421177bcc6"
+    },
+    "archive/execution/django__django-11001/result.json": {
+      "bytes": 19427,
+      "sha256": "ce3433fc5928540a364402e18b1bd5fff41b93e6564405c6cad6df74cdec2031"
+    },
+    "archive/execution/django__django-11001/review.traj.json": {
+      "bytes": 854240,
+      "sha256": "4cb2113cd5ad3f53e1434215f2b06e7e40cc3fb279b2664af293f2c1b05f5638"
+    },
+    "archive/execution/django__django-11999/accounting.json": {
+      "bytes": 8593,
+      "sha256": "4954ad521ed976d18de140f4a48f61788726b65442017ccb65b514ce003f0874"
+    },
+    "archive/execution/django__django-11999/candidate.json": {
+      "bytes": 280,
+      "sha256": "0151adce78fd52d0a764346e09c70719f1639fe303e9bbabc16bd01458eb22d1"
+    },
+    "archive/execution/django__django-11999/checks.json": {
+      "bytes": 48040,
+      "sha256": "0c85f382c693e99e548d114efb5664a0c3b9d444131ca9e39a4348ab439fdfd3"
+    },
+    "archive/execution/django__django-11999/clock-events.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "archive/execution/django__django-11999/dispatch-events.json": {
+      "bytes": 6322,
+      "sha256": "9cb8165368052efe7f461e5b66eeb34e9ca692c9fc7ecbaf986dfc46584ac0af"
+    },
+    "archive/execution/django__django-11999/effective-model-config.json": {
+      "bytes": 2312,
+      "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+    },
+    "archive/execution/django__django-11999/failure-checkpoint.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/django__django-11999/failure-diagnostics.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/django__django-11999/replays.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "archive/execution/django__django-11999/result.json": {
+      "bytes": 10963,
+      "sha256": "712b8bda852a822888161b19bc9a85feb715d9d237e0ba6bdbff3f4d2d496084"
+    },
+    "archive/execution/django__django-11999/review.traj.json": {
+      "bytes": 359814,
+      "sha256": "8b629442f00b05ef82af27e708a2ecf6a1546c1942498fe6341eb138da89f092"
+    },
+    "archive/execution/preflight.json": {
+      "bytes": 164237,
+      "sha256": "d9c2f42a452ef777342075482c9cd066acbf18cb5fc5181a846a9f1747fe94a6"
+    },
+    "archive/execution/psf__requests-1963/accounting.json": {
+      "bytes": 10357,
+      "sha256": "14d406e4690aaef77aaccfcafdc37a8e8e593b40b31c1ba71e07121feb188781"
+    },
+    "archive/execution/psf__requests-1963/candidate.json": {
+      "bytes": 244,
+      "sha256": "712b055429041bb94d49ba60b5f823e13c873d465d6c59adacdae2d780922290"
+    },
+    "archive/execution/psf__requests-1963/checks.json": {
+      "bytes": 92665,
+      "sha256": "3ec48f09cd7c8fe5d988afe076476bbc1fbaa2a4575ccbcc8838f5a732a9b3c9"
+    },
+    "archive/execution/psf__requests-1963/clock-events.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "archive/execution/psf__requests-1963/dispatch-events.json": {
+      "bytes": 8597,
+      "sha256": "69216657a5882e44fdd02d9757f6297f7e007565f49219612fee9a4fa05a9da9"
+    },
+    "archive/execution/psf__requests-1963/effective-model-config.json": {
+      "bytes": 2312,
+      "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+    },
+    "archive/execution/psf__requests-1963/failure-checkpoint.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/psf__requests-1963/failure-diagnostics.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/psf__requests-1963/replays.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "archive/execution/psf__requests-1963/result.json": {
+      "bytes": 12828,
+      "sha256": "67c2fc661232f28a5ef757a6ec8b480a0cc2a57ffb222216627c2203d6493a84"
+    },
+    "archive/execution/psf__requests-1963/review.traj.json": {
+      "bytes": 571881,
+      "sha256": "d54cf9742d3b894331e4b820123d5314b1151859019b820866ffb5d6fd9af315"
+    },
+    "archive/execution/pydata__xarray-4094/accounting.json": {
+      "bytes": 8998,
+      "sha256": "a48655341b5ea69a149b4b2dcd4c9d19decb61eff3e6b43433a9a0eae4262f27"
+    },
+    "archive/execution/pydata__xarray-4094/candidate.json": {
+      "bytes": 1477,
+      "sha256": "94229d7cb28d7c6a92828106b82e716727965062878a503d87ef61cb7bc2c3ee"
+    },
+    "archive/execution/pydata__xarray-4094/checks.json": {
+      "bytes": 109213,
+      "sha256": "45ff2748f08e8571e171e477dec2f5844cfe037d983e81483240eb8a790c0bd2"
+    },
+    "archive/execution/pydata__xarray-4094/clock-events.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "archive/execution/pydata__xarray-4094/dispatch-events.json": {
+      "bytes": 6037,
+      "sha256": "d0b2de8d4a7a92d5def36b3e0d5ace8908cf72154dd0d91cd0d6e76334cc6e6b"
+    },
+    "archive/execution/pydata__xarray-4094/effective-model-config.json": {
+      "bytes": 2312,
+      "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+    },
+    "archive/execution/pydata__xarray-4094/failure-checkpoint.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/pydata__xarray-4094/failure-diagnostics.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/pydata__xarray-4094/replays.json": {
+      "bytes": 3089,
+      "sha256": "04512cbe3d698e1dcbdacd23cd5c8cf7882649ed6ee6a60920e26f968d8efd70"
+    },
+    "archive/execution/pydata__xarray-4094/reproduction.py": {
+      "bytes": 417,
+      "sha256": "a79dded8f01d748169d843544fa14bef7b1ffd0f862f31fca3754ef173709a22"
+    },
+    "archive/execution/pydata__xarray-4094/result.json": {
+      "bytes": 15839,
+      "sha256": "330dc2ec4b04109b96dacad938bc7a5fa3c4dbeeefa79d934582c3d207c270ad"
+    },
+    "archive/execution/pydata__xarray-4094/review.traj.json": {
+      "bytes": 579025,
+      "sha256": "f00ce091442087935794ebed3693eb627a5970fdf4632b23fff5cdabc74608ac"
+    },
+    "archive/execution/pytest-dev__pytest-7168/accounting.json": {
+      "bytes": 7179,
+      "sha256": "75f96a5e79260c4cdd5a7ba21c358b75c7a2b2b84677d6939b3c21b2735fbea7"
+    },
+    "archive/execution/pytest-dev__pytest-7168/candidate.json": {
+      "bytes": 320,
+      "sha256": "be0ee45edc83c3adbb90b885a5b081819e3c9558fbd2ab6d67289f9d604f8dc4"
+    },
+    "archive/execution/pytest-dev__pytest-7168/checks.json": {
+      "bytes": 39113,
+      "sha256": "e0100d76b3b313c9933a7716f2519b01153acc06b712692f1829f9669c981bad"
+    },
+    "archive/execution/pytest-dev__pytest-7168/clock-events.json": {
+      "bytes": 319,
+      "sha256": "69d34ba528002f3dc9b230ab93a33922284aa8501b8e78db3328521d1f2878cc"
+    },
+    "archive/execution/pytest-dev__pytest-7168/dispatch-events.json": {
+      "bytes": 5544,
+      "sha256": "9f1da5196bf7382dc7b4863cd23af3f5627d221836478586594fcbff09b0a31a"
+    },
+    "archive/execution/pytest-dev__pytest-7168/effective-model-config.json": {
+      "bytes": 2312,
+      "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+    },
+    "archive/execution/pytest-dev__pytest-7168/failure-checkpoint.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/pytest-dev__pytest-7168/failure-diagnostics.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/pytest-dev__pytest-7168/replays.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "archive/execution/pytest-dev__pytest-7168/result.json": {
+      "bytes": 9480,
+      "sha256": "ec7063b2f67de666335592c24711e63665b10bad72c6ee14c40b303c1b7993f0"
+    },
+    "archive/execution/pytest-dev__pytest-7168/review.traj.json": {
+      "bytes": 303376,
+      "sha256": "ab8a634fd003c794ba76baa0c4eb2f6c6f1e956ca5cfceae84a97d91d5b4ee05"
+    },
+    "archive/execution/results.json": {
+      "bytes": 134572,
+      "sha256": "99da9e0f63427f5ecd622da1e4799d17f0ad69f1efd7c9cd1077592851da329f"
+    },
+    "archive/execution/scikit-learn__scikit-learn-12471/accounting.json": {
+      "bytes": 11668,
+      "sha256": "2ee5a177913ae37032503152f774b54de8692d3ed2b4cc4509c428ede8646e0e"
+    },
+    "archive/execution/scikit-learn__scikit-learn-12471/candidate.json": {
+      "bytes": 185,
+      "sha256": "2c36fbd23a0a6bb8545dde1d56200cbc302e0c83e81cd9048457deb7e20344d4"
+    },
+    "archive/execution/scikit-learn__scikit-learn-12471/checks.json": {
+      "bytes": 79988,
+      "sha256": "4a5cad15fec330df8db54f11c67acfb6e6c45030f0bc10ee19898d0e3e7aa131"
+    },
+    "archive/execution/scikit-learn__scikit-learn-12471/clock-events.json": {
+      "bytes": 314,
+      "sha256": "b0bedabaea1158cdfd4ae8914f0161ef10282e3b33b559d63d13a511069d5a16"
+    },
+    "archive/execution/scikit-learn__scikit-learn-12471/dispatch-events.json": {
+      "bytes": 23823,
+      "sha256": "a9ffdad4919be43cfb8c1baf9bd46df67e8254e72c122c91cca9d617ff000b39"
+    },
+    "archive/execution/scikit-learn__scikit-learn-12471/effective-model-config.json": {
+      "bytes": 2312,
+      "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+    },
+    "archive/execution/scikit-learn__scikit-learn-12471/failure-checkpoint.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/scikit-learn__scikit-learn-12471/failure-diagnostics.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/scikit-learn__scikit-learn-12471/replays.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "archive/execution/scikit-learn__scikit-learn-12471/result.json": {
+      "bytes": 14206,
+      "sha256": "b52803511718fc37402787a0d8d026091814f86f820391fe8d0bacdcb8669e76"
+    },
+    "archive/execution/scikit-learn__scikit-learn-12471/review.traj.json": {
+      "bytes": 587995,
+      "sha256": "ae55c2814948d7d11572f59ac6e2363ba37b56b2ff55fba4ba936c9d1e74f082"
+    },
+    "archive/execution/sympy__sympy-14396/accounting.json": {
+      "bytes": 5853,
+      "sha256": "0d353a7dd73b597db0e06a8fa80dcd5bf9c06ec88d424dfea78028cb729ad53f"
+    },
+    "archive/execution/sympy__sympy-14396/candidate.json": {
+      "bytes": 160,
+      "sha256": "80a67a7a1bae8d31511fc813a2d6b96cbd0dd96b60f54e9b6d69eade07fe838d"
+    },
+    "archive/execution/sympy__sympy-14396/checks.json": {
+      "bytes": 38471,
+      "sha256": "f4dbf16bd2005e6cfd0759dc0c7795507b6367e515d24122998cc3f2d91d6b6b"
+    },
+    "archive/execution/sympy__sympy-14396/clock-events.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "archive/execution/sympy__sympy-14396/dispatch-events.json": {
+      "bytes": 2400,
+      "sha256": "5091d59f254e9fb8b4a6e14b7654fa2bb45505897394d2fb2a05dc51aad0b07d"
+    },
+    "archive/execution/sympy__sympy-14396/effective-model-config.json": {
+      "bytes": 2312,
+      "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+    },
+    "archive/execution/sympy__sympy-14396/failure-checkpoint.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/sympy__sympy-14396/failure-diagnostics.json": {
+      "bytes": 283,
+      "sha256": "f49a4bf25481dd3f3ec5cb23e460fe884a01303daf33fa4d981e987d0032a977"
+    },
+    "archive/execution/sympy__sympy-14396/replays.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "archive/execution/sympy__sympy-14396/result.json": {
+      "bytes": 7877,
+      "sha256": "ee55b9c05df9a317b826f4f32158ea8fa9070ea12356398be0fceb0dc429728c"
+    },
+    "archive/execution/sympy__sympy-14396/review.traj.json": {
+      "bytes": 220462,
+      "sha256": "1a0489a0e11d29b8606d859c45c250c7856c096ebb6431f380583b6fb462246c"
+    },
+    "archive/execution/sympy__sympy-18621/accounting.json": {
+      "bytes": 12406,
+      "sha256": "88806e660319c23fc5db50e5d305d85082b58fcf23914390680a0351a8020561"
+    },
+    "archive/execution/sympy__sympy-18621/candidate.json": {
+      "bytes": 1120,
+      "sha256": "e43c978ecf3a3cd77eb2fd9041aa1b8f71bfca0c28bea9ec34a0815e5f1bb8b2"
+    },
+    "archive/execution/sympy__sympy-18621/checks.json": {
+      "bytes": 101948,
+      "sha256": "faf7fa56bf31a7cece882b1bafbc13fec1f78fbc84091416d4250ca58d92f870"
+    },
+    "archive/execution/sympy__sympy-18621/clock-events.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "archive/execution/sympy__sympy-18621/dispatch-events.json": {
+      "bytes": 18804,
+      "sha256": "2da6bd5de140e08cbddbe8ee4021269fb864a44494714ce79b704c579c46f6ed"
+    },
+    "archive/execution/sympy__sympy-18621/effective-model-config.json": {
+      "bytes": 2312,
+      "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+    },
+    "archive/execution/sympy__sympy-18621/failure-checkpoint.json": {
+      "bytes": 308,
+      "sha256": "728f78d3ed3404047663bf4134b49f452463983768e7f236efe1dfc3a3810975"
+    },
+    "archive/execution/sympy__sympy-18621/failure-diagnostics.json": {
+      "bytes": 308,
+      "sha256": "728f78d3ed3404047663bf4134b49f452463983768e7f236efe1dfc3a3810975"
+    },
+    "archive/execution/sympy__sympy-18621/replays.json": {
+      "bytes": 346,
+      "sha256": "a1c7754f9a5ebd523395e8cb9f4eb6cbfffad02c7c6a1c10a2dc06b2dfbd4d92"
+    },
+    "archive/execution/sympy__sympy-18621/result.json": {
+      "bytes": 16329,
+      "sha256": "716aae9b3761d26927fbee1e6c3a60b970fc35e84b5e522837a3237d2d3be0d2"
+    },
+    "archive/execution/sympy__sympy-18621/review.traj.json": {
+      "bytes": 694835,
+      "sha256": "4a43a3ddff67bed6c8d3dfce2aaa0c5629ade694d6125014e24b255d7c9c1036"
+    },
+    "archive/native/runs/a-001/django__django-11999/django__django-11999.traj.json": {
+      "bytes": 690160,
+      "sha256": "f67e1299bd8fa4e17faec95dbfdcae622bfe26b01b11854c63447e0544cb59c4"
+    },
+    "archive/native/runs/a-001/preds.json": {
+      "bytes": 3247,
+      "sha256": "cf35fa4837fcfa7decaf0a00b5e04657d359f76170e1bbd4c8934f0d9c23313c"
+    },
+    "archive/native/runs/a-001/sympy__sympy-18621/sympy__sympy-18621.traj.json": {
+      "bytes": 1354093,
+      "sha256": "19612c5dfa41895713df11525f805243b93b63cc6171b8e25da24293d7563963"
+    },
+    "archive/native/runs/b-001/django__django-11001/django__django-11001.traj.json": {
+      "bytes": 190316,
+      "sha256": "4510079dc225ba235c86f1c1df0e534fe64c29678514a8457f44fa2fa8a1d4c1"
+    },
+    "archive/native/runs/b-001/preds.json": {
+      "bytes": 1658,
+      "sha256": "66ddeeed81e75c514e580b5a311d2c8c6f339c12215caa433a9dead2563edafa"
+    },
+    "archive/native/runs/b-001/pytest-dev__pytest-7168/pytest-dev__pytest-7168.traj.json": {
+      "bytes": 205721,
+      "sha256": "3c799393e7daab8404708f0a09f97002bae3ebe1a68eec32294f8dbb16c36e1b"
+    },
+    "archive/native/runs/c-001/preds.json": {
+      "bytes": 3065,
+      "sha256": "11c025c810fb21f5ef878dcddae81730654bb2aa9c1af2369370d834afbc212f"
+    },
+    "archive/native/runs/c-001/sympy__sympy-14396/sympy__sympy-14396.traj.json": {
+      "bytes": 685077,
+      "sha256": "372e6f5d9c38910e7b5186c87e634e89e740eab8914dd6de5b312b5de61d727b"
+    },
+    "archive/native/runs/c-missing-001/preds.json": {
+      "bytes": 972,
+      "sha256": "966805de13a3a24dc1dd7315dc25c7416aeec65b7cd4af71a1d0d1d8ebcb2371"
+    },
+    "archive/native/runs/c-missing-001/pydata__xarray-4094/pydata__xarray-4094.traj.json": {
+      "bytes": 507400,
+      "sha256": "6491eb99de132c990850e8a42716862aa8e1d0a080a312b6ec73f78dcccee2ec"
+    },
+    "archive/native/runs/d-missing-001/astropy__astropy-12907/astropy__astropy-12907.traj.json": {
+      "bytes": 730366,
+      "sha256": "045876d0b651f03705312ff186772c193bf9fd6a4dee70da58a247d4d4ee8897"
+    },
+    "archive/native/runs/d-missing-001/preds.json": {
+      "bytes": 679,
+      "sha256": "d313782e0252f97de19b9e39ef247e53b129683c3dd873d4d39bb6d7e77dc488"
+    },
+    "archive/native/runs/e-001/preds.json": {
+      "bytes": 1835,
+      "sha256": "7b5227362f758ee6a533364ea1815d979b605065053d3f397a8968699d712aef"
+    },
+    "archive/native/runs/e-001/psf__requests-1963/psf__requests-1963.traj.json": {
+      "bytes": 366689,
+      "sha256": "6ac6b8335522a1dad7d5d993da7c170c25b058873bcf10f216a466721da0d7c6"
+    },
+    "archive/native/runs/e-001/scikit-learn__scikit-learn-12471/scikit-learn__scikit-learn-12471.traj.json": {
+      "bytes": 346268,
+      "sha256": "40e9055f2384b708f8b559204ce12128b3f0562dafedda8a1dda544c295ac34d"
+    },
+    "cohort-status.json": {
+      "bytes": 84221,
+      "sha256": "4a9aff54635af14523f5d02ddfd9425bc5785a9f6aafbd9705c52109bf8c1d84"
+    },
+    "cohort.json": {
+      "bytes": 2246,
+      "sha256": "a834a1a92dd05a3eb86418a1e828bc2f4f2d0641f2d07074c3587837513c2b07"
+    },
+    "input-artifact-audit.json": {
+      "bytes": 44358,
+      "sha256": "a32bad3ffa1e480db748d470e350ea29e7fda7b8420e7ec8e934977f360ecc9a"
+    },
+    "policy.json": {
+      "bytes": 696,
+      "sha256": "cd50c26486560bca13d8693d086b9ce8fc9760ed87f874b0b98c4f666f17ea63"
+    },
+    "prepared-manifest.json": {
+      "bytes": 1543,
+      "sha256": "126d7e2c4358a065590cf56e4af0c7dd7c39a31e430c77d3b92013fad935fa90"
+    },
+    "prepared/a/test.jsonl": {
+      "bytes": 3085,
+      "sha256": "be2bf04c647acc856cd6e727532145c4d62683e6e1fe3b00a329b3ddf5a038ce"
+    },
+    "prepared/b/test.jsonl": {
+      "bytes": 11415,
+      "sha256": "dba2dfad669cb5eb7985857d250608872ba4d0829d571c5687922cc175a5ab02"
+    },
+    "prepared/c/test.jsonl": {
+      "bytes": 4215,
+      "sha256": "ccdde17335970f9da23fe830feb3ef9cf7dc9b42face3f4ed00763dabbcd2894"
+    },
+    "prepared/d/test.jsonl": {
+      "bytes": 4153,
+      "sha256": "112099efd1400234ff957f3888e07e0a56912d8f1177536076fcc67bab3b2515"
+    },
+    "prepared/e/test.jsonl": {
+      "bytes": 3324,
+      "sha256": "84f7adadf94e167a852d4198d97aefbea9fa79eda0b3f8129ee47be891883e43"
+    },
+    "public-tasks.json": {
+      "bytes": 26727,
+      "sha256": "7f2d155e7abcc3f27d2808fe5444248950a9f6532944f80a57fb36d8a695e415"
+    },
+    "review-metrics.json": {
+      "bytes": 446,
+      "sha256": "d6b75d0be3415d1d0e590471a9e6c292f933014cce9797ba0e8168ce0dd8c06f"
+    },
+    "seeds/astropy__astropy-12907/A.patch": {
+      "bytes": 504,
+      "sha256": "7f233cc776d064f8e1d7d39bf0a846434e59d14cc07ac33aab803b7b758ee755"
+    },
+    "seeds/astropy__astropy-12907/evidence.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "seeds/astropy__astropy-12907/native-config.json": {
+      "bytes": 7970,
+      "sha256": "622983c4b166bcc2b207ec6d354cde47dbcd2d167d322d1cb299fd35ee60fae9"
+    },
+    "seeds/astropy__astropy-12907/original.traj.json": {
+      "bytes": 730366,
+      "sha256": "045876d0b651f03705312ff186772c193bf9fd6a4dee70da58a247d4d4ee8897"
+    },
+    "seeds/astropy__astropy-12907/prediction.json": {
+      "bytes": 640,
+      "sha256": "d440b17f9568d8ede81def2ebb17193f0f643b7973f2d13d648c92b246b3469f"
+    },
+    "seeds/astropy__astropy-12907/task.json": {
+      "bytes": 1507,
+      "sha256": "bbc7a2fb79c6034e6933e9884dfeee89debc6a8ed0c8545851c6df285c1fa72d"
+    },
+    "seeds/django__django-11001/A.patch": {
+      "bytes": 761,
+      "sha256": "106a0c302505403aceb78c860fc0f02085f5cd27de5c472163b7192c6105dfe3"
+    },
+    "seeds/django__django-11001/evidence.json": {
+      "bytes": 4953,
+      "sha256": "5d27765b55edaa66016093da98ff05bd6f13aa31731933fd94eee94c5390168e"
+    },
+    "seeds/django__django-11001/native-config.json": {
+      "bytes": 7968,
+      "sha256": "2d7c45dca34e7527a35b61a5acd8837568fb0634ff5fa38c8537a28240970c96"
+    },
+    "seeds/django__django-11001/original.traj.json": {
+      "bytes": 190316,
+      "sha256": "4510079dc225ba235c86f1c1df0e534fe64c29678514a8457f44fa2fa8a1d4c1"
+    },
+    "seeds/django__django-11001/prediction.json": {
+      "bytes": 896,
+      "sha256": "fe091d70c0043d41c677e0d6f2f36de79494bbaf55e8cc182fa6be45067f6323"
+    },
+    "seeds/django__django-11001/task.json": {
+      "bytes": 2494,
+      "sha256": "c3f6ebc9996882ba059ed8fc6d31c688f722096c01f559aaa745273b0d73d218"
+    },
+    "seeds/django__django-11999/A.patch": {
+      "bytes": 2059,
+      "sha256": "bb79e474116faee7e977fd2c6c0235533b83f84aa13659cd3ae1af62e17c8ef5"
+    },
+    "seeds/django__django-11999/evidence.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "seeds/django__django-11999/native-config.json": {
+      "bytes": 7968,
+      "sha256": "16b9c75298b505ab20b9d7f6a4ee615a276335953e6134a804b215e27b496cab"
+    },
+    "seeds/django__django-11999/original.traj.json": {
+      "bytes": 690160,
+      "sha256": "f67e1299bd8fa4e17faec95dbfdcae622bfe26b01b11854c63447e0544cb59c4"
+    },
+    "seeds/django__django-11999/prediction.json": {
+      "bytes": 2225,
+      "sha256": "adad4f111f0c1e9d4a5b49231d320e4581249dc48da82c5b32dd9410bb2a28c0"
+    },
+    "seeds/django__django-11999/task.json": {
+      "bytes": 715,
+      "sha256": "5544edd7b58749e8f2a0d41828abd6989b8639072285db49d7742f53748625cd"
+    },
+    "seeds/psf__requests-1963/A.patch": {
+      "bytes": 726,
+      "sha256": "b8c0fc7d257c30fac5d8a9c710b6502d4d7ff2cc24688148931c39f9c9e0274f"
+    },
+    "seeds/psf__requests-1963/evidence.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "seeds/psf__requests-1963/native-config.json": {
+      "bytes": 7966,
+      "sha256": "960f925b5f33b2214eea668809ad7d7105defb4a6a03713ed2e6eadb17345727"
+    },
+    "seeds/psf__requests-1963/original.traj.json": {
+      "bytes": 366689,
+      "sha256": "6ac6b8335522a1dad7d5d993da7c170c25b058873bcf10f216a466721da0d7c6"
+    },
+    "seeds/psf__requests-1963/prediction.json": {
+      "bytes": 867,
+      "sha256": "a66818d7a6e1384a3b11c4c096292945185ca5b3c50e8b826894ec8382ee94bd"
+    },
+    "seeds/psf__requests-1963/task.json": {
+      "bytes": 873,
+      "sha256": "221412f8f6ad15fa0c3b5f363d79ed6cab4c5a36b2a2ef1cf0814b62f3e890bb"
+    },
+    "seeds/pydata__xarray-4094/A.patch": {
+      "bytes": 796,
+      "sha256": "2de5c2dfde88c4b0a82e5d3d5279878f21f29d2ce8a5ce4e8faca926731ef08e"
+    },
+    "seeds/pydata__xarray-4094/evidence.json": {
+      "bytes": 4679,
+      "sha256": "8118170f22554357014f6b154681f3d3e488b063ab6bf205c36d83b0a3ff6724"
+    },
+    "seeds/pydata__xarray-4094/native-config.json": {
+      "bytes": 7967,
+      "sha256": "80aeecb51f385f287074e5b068ab9e613227428688fd64be7245fe033667c39a"
+    },
+    "seeds/pydata__xarray-4094/original.traj.json": {
+      "bytes": 507400,
+      "sha256": "6491eb99de132c990850e8a42716862aa8e1d0a080a312b6ec73f78dcccee2ec"
+    },
+    "seeds/pydata__xarray-4094/prediction.json": {
+      "bytes": 936,
+      "sha256": "6d54e7fdf65da8443e5d86d6c611de097512412344d57be80a0f599ac6733446"
+    },
+    "seeds/pydata__xarray-4094/task.json": {
+      "bytes": 1941,
+      "sha256": "cb41783da3b593e6e0ead0b5443f2f8216da7be9bd59227cfb8c06c9d5382613"
+    },
+    "seeds/pytest-dev__pytest-7168/A.patch": {
+      "bytes": 546,
+      "sha256": "08126066372294b8b4ce17f2ca2822132dd1a3d8a58ed84d1d3f7100aab282df"
+    },
+    "seeds/pytest-dev__pytest-7168/evidence.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "seeds/pytest-dev__pytest-7168/native-config.json": {
+      "bytes": 7971,
+      "sha256": "2dca88309d1a39e0540b2073c641a1d17ebd0b4bd7832dc0d1cb0b9beb87069f"
+    },
+    "seeds/pytest-dev__pytest-7168/original.traj.json": {
+      "bytes": 205721,
+      "sha256": "3c799393e7daab8404708f0a09f97002bae3ebe1a68eec32294f8dbb16c36e1b"
+    },
+    "seeds/pytest-dev__pytest-7168/prediction.json": {
+      "bytes": 687,
+      "sha256": "38633e1493cdd6303912a9ec7a4dfb2a6ff942039ce6b8565b5607183ea476d3"
+    },
+    "seeds/pytest-dev__pytest-7168/task.json": {
+      "bytes": 8945,
+      "sha256": "8279e984f80e22a3c17921fff481401adb7dc5fdfc79812789e847a2a0a568f0"
+    },
+    "seeds/scikit-learn__scikit-learn-12471/A.patch": {
+      "bytes": 739,
+      "sha256": "4753d29efd5eea9758aec3fe726447bf4b2f39d41dd61896417b4a1a430b3b56"
+    },
+    "seeds/scikit-learn__scikit-learn-12471/evidence.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "seeds/scikit-learn__scikit-learn-12471/native-config.json": {
+      "bytes": 7980,
+      "sha256": "14a602e5987805e02ea6d32b4db8a91dc096721e7b025aed39f846b1aade44ea"
+    },
+    "seeds/scikit-learn__scikit-learn-12471/original.traj.json": {
+      "bytes": 346268,
+      "sha256": "40e9055f2384b708f8b559204ce12128b3f0562dafedda8a1dda544c295ac34d"
+    },
+    "seeds/scikit-learn__scikit-learn-12471/prediction.json": {
+      "bytes": 886,
+      "sha256": "9ed68a6570db803ba07a0bab4b6caea621457c48e343197a4cca5ef96599dede"
+    },
+    "seeds/scikit-learn__scikit-learn-12471/task.json": {
+      "bytes": 2475,
+      "sha256": "cac6d3e9da6c878d6945b4a07fe85542550f74e1bc94cab5b1eab17ab5f9545a"
+    },
+    "seeds/sympy__sympy-14396/A.patch": {
+      "bytes": 2666,
+      "sha256": "61b7a9365d17f1b98ad1a2ca77138dce90d90ef73dfbea984be594a2deb78c78"
+    },
+    "seeds/sympy__sympy-14396/evidence.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "seeds/sympy__sympy-14396/native-config.json": {
+      "bytes": 7966,
+      "sha256": "8595ac2beeb9f4603ec12a1a131b31a1a10941b01431ffb4702df6fa7f1faed5"
+    },
+    "seeds/sympy__sympy-14396/original.traj.json": {
+      "bytes": 685077,
+      "sha256": "372e6f5d9c38910e7b5186c87e634e89e740eab8914dd6de5b312b5de61d727b"
+    },
+    "seeds/sympy__sympy-14396/prediction.json": {
+      "bytes": 2876,
+      "sha256": "4f1019a1a672f284621be8f3f905d79b0d2dc8f5bb79b9a25058dbb7443aca82"
+    },
+    "seeds/sympy__sympy-14396/task.json": {
+      "bytes": 2298,
+      "sha256": "460b515f03c04c83421629bbf9eec64c336d72ae8646abd9dc55de773fa1d129"
+    },
+    "seeds/sympy__sympy-18621/A.patch": {
+      "bytes": 816,
+      "sha256": "033e8e938abe0eb9290c92fac1a202611e407828983407ffa7690f0a86534377"
+    },
+    "seeds/sympy__sympy-18621/evidence.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "seeds/sympy__sympy-18621/native-config.json": {
+      "bytes": 7966,
+      "sha256": "430fe5e49c331ed5bfe281bbf0e292dbcf43ceba903dc621e269f4ce332aab9f"
+    },
+    "seeds/sympy__sympy-18621/original.traj.json": {
+      "bytes": 1354093,
+      "sha256": "19612c5dfa41895713df11525f805243b93b63cc6171b8e25da24293d7563963"
+    },
+    "seeds/sympy__sympy-18621/prediction.json": {
+      "bytes": 952,
+      "sha256": "5166ac62df4bd14122228380e7cb9ce369b4b2970e49366cd5ea35fbcb3ae4b2"
+    },
+    "seeds/sympy__sympy-18621/task.json": {
+      "bytes": 2394,
+      "sha256": "c26135fc239bf9cf9831df114ae1a9cc8f6f06950ba0af1de3524b5192e448be"
+    },
+    "settings.json": {
+      "bytes": 115,
+      "sha256": "5d9eb136ff6cbf9885edabdfaf161ae2797f0ad98ee9e22edd2eb5173df4d5cd"
+    },
+    "source-audit.json": {
+      "bytes": 481583,
+      "sha256": "0a1617a58ab8986dd181f2545dcc3460d4912ef1f582121be5924557ed7d21bf"
+    }
+  },
+  "cohort_count": 10,
+  "eligible_count": 9,
+  "mode": "offline_prepared_sparse_repair",
+  "new_grading_calls": 0,
+  "new_model_calls": 0,
+  "policy_sha256": "cd50c26486560bca13d8693d086b9ce8fc9760ed87f874b0b98c4f666f17ea63",
+  "post_submission_checks": 0,
+  "producer_identity": {
+    "baseline": {
+      "baseline.py": "bd7756397f5afd2990a82e1b9f809d64ffaa517600146de0fa52a32df454468a",
+      "baseline_budget.py": "4eb4bba3108d2dcd50d637cee039bd599d68eb06a5f25d5d335ff5106b188a76",
+      "free_tier_model.py": "5b9edd5548c8fda3f825fb32976fd705b6aad25553f27454c921a38de83b80c8",
+      "quota.py": "32f4657391f6a40af801b9e1be9453a4a317227d0121cef2683c36e9111ca1d4",
+      "research/cache_model.py": "79b457e9804d4695833d2c6d7d08b81b978f810b1a320e0c45bde4764ea95bf3",
+      "research/common.py": "dbb15cb4651def270b9a62c92956c07dd2df6e9b400aafacb26d793e0fcf652f",
+      "research/history.py": "e70453c210a665d2ea7df3f6b798bc06847a1d235d154eca2ec1f51f8ef5d40f",
+      "research/metrics.py": "50eb1578b2dd5928a4a17fdd1c499e557876481d68188ac937f712ef48d765e6",
+      "research/mini_agent.py": "8908cba47d916f79091b409ed996aec2b145abcb9dd8d9a5b8ddd9e09cacc3f1",
+      "research/pilot.py": "f8d60ae40e8360bc68b36bb5f2e0c47c2525e0fd804cf55e09c95d3e303ee04e",
+      "research/pilot_investigation.py": "8e1a7b0c3985be4bafc9304175bbf2f06676311c1432084fb87618cc2925ebee",
+      "research/pilot_policy.py": "49b38980222aeb35901f73b974d7bfbe948101885e766e3bc703a26fe243f46f",
+      "research/pilot_review.py": "c314fd8127de1e09ef5de765c75077ba92f40d59e7ba888dbf3072914a21392d",
+      "research/pilot_runtime.py": "d0477d0222ec9d9f7af3fb0b13397c7047b2fab47c70902c3421287ffb5e2eba",
+      "research/review_compare.py": "d90932c922a6930fe9a452f40f3c2e27cdb14ed82d5a4c58f045e3b1e2a0ca52",
+      "research/review_context.py": "e4366ea0c1d20d2ac3aacad6a329d36090c5bb126ce06e2612fe2fb9911df43d",
+      "research/seeds.py": "2ad0e37e57f949e8f0d3cf0e643b8feaeae29b75b3a7e45306bf5824f16da652",
+      "research/study.py": "9561fd361496f82637fb74b8be83dd533af7e67ae0243ee974c772228292b7e4"
+    },
+    "mini": {
+      "__init__.py": "0a708308b1b62cc020b60799c3d54f665845f795b3f0c4fdac787c96a38d12c7",
+      "__main__.py": "148c803a2c3ef9cdc5436836e3414e33515d2f4964fcfc52a62c6ed2943b585a",
+      "agents/__init__.py": "f95a9f4d1dcc08a05ba6263c5da562b3a7e9e3ae07734f2b9f0d83153c8d0cab",
+      "agents/default.py": "e8ef8aa365942d739c2ec5cb0879f60f377d2dc2de8ec670aaedf3bafb45a4c2",
+      "agents/interactive.py": "d68236832ce2a8c65340fdfd4cdb6df2a24818691112f83bc229197203521cce",
+      "agents/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "agents/utils/prompt_user.py": "4fc4ca772db13067ebad7fdce8b3ec0ab229e1b3e764f3abd4412522b73cab3e",
+      "config/__init__.py": "ec19d21c65d1d720e80847e85a4d2752b6f5be30b1bfc9f0f1f97d342f20ba94",
+      "config/benchmarks/__init__.py": "7b53280250e7ff073d1e75cda2771fd4ff81e0343e8917fa9fb43fb718d91912",
+      "environments/__init__.py": "7a02c4576d3e95ca21f243919e5bc5b94d183df35b24d778c0b35b776c3a426b",
+      "environments/docker.py": "21d389122b008e7b743d1e640207fda0b08d9010cf6323ddd02f0742b33b96a6",
+      "environments/extra/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "environments/extra/bubblewrap.py": "9aceddac6efdce92926f0de8b13f974c66c58544bc87facba7d61878df4a44c0",
+      "environments/extra/contree.py": "88ddea919f18c2e0ea85dd8a3b2483836098afd668b6bdd7fe518675bcfb6ff7",
+      "environments/extra/swerex_docker.py": "2f200454247aaf299d851d6db02869fee88e1254c0b4f1e79f2c2a899b659fd8",
+      "environments/extra/swerex_modal.py": "34155d79bb72648eaf765116d03255e697fc9546164f69d842bc5e759878a3de",
+      "environments/local.py": "01dd33ae6be897458611911cc0eee1389092ea9fc6788c7eb24773e7c6342b1c",
+      "environments/singularity.py": "5d75c3977c4ebe728778f25bc231f5876d857c837c30fd42845a64b48e10ac68",
+      "exceptions.py": "0590393c56bee873c79a691dcb4f15cb39c85f1658598b84bfb295bfde56921d",
+      "models/__init__.py": "eb141eae346d51af407b4faf868ad7e869fa4fff275415381fa8ef845616f351",
+      "models/extra/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "models/extra/roulette.py": "74aa8c1b4389097031944382b7461457875902eb98c8aa761060a07d8fb2e09f",
+      "models/litellm_model.py": "6df4483bcdc9620b2f9d7f8bb1027a7fb9729b739976cbcf1a9d18fb58c48227",
+      "models/litellm_response_model.py": "968de298d508b0de58f52548472e47135efff3891ddda157a9740e7571a6e8c8",
+      "models/litellm_textbased_model.py": "395bc9bc4a06c18577e73b21c5465f9d22a6d0cc45b006f3d7c9fdaae399e732",
+      "models/openrouter_model.py": "6f217e91d04da906ea8e8a156f710e19ddbcf5ab6397b329a2abb66a95a80313",
+      "models/openrouter_response_model.py": "19284d9f6ba6ec95b60cc0e91f06be3ff6e1976e204633f533076db0c1e499dd",
+      "models/openrouter_textbased_model.py": "61944531db221e4d668b245d1ccfec022110906fd732397a49f9d3b01e510573",
+      "models/portkey_model.py": "d5e2bb009791e0d00745d95cb142d090531f28bda6e3782b8ba94d2ac1b2f528",
+      "models/portkey_response_model.py": "b491e7dd2db134667e2733be944b0b2edfcd928b02edb53db9ee1c4922e64b89",
+      "models/requesty_model.py": "b8b52e125b0cc75ec144b40e3ca4d996f469aca5acedaa3ed41446dede171063",
+      "models/test_models.py": "44330685739f47e554b90fa73ccf019bc2e2b80e4c287c025f63ea4f5263b23e",
+      "models/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "models/utils/actions_text.py": "e5997bba3ae3d541ff418317cc8dd9e9e17657de806679ef38ab1ad74e294047",
+      "models/utils/actions_toolcall.py": "47b666412e4f838508b50009cf34c7f63fe15e9e40affc257a17c0829896526f",
+      "models/utils/actions_toolcall_response.py": "36244c4383dde6059742eb1f99fe96b2a91f214f558ece463f81baef96018bcf",
+      "models/utils/anthropic_utils.py": "1355c546d7d217502f4aeb5ba87513f55720f8d4d2c1247b8fc5d793078d170e",
+      "models/utils/cache_control.py": "edbb8952195d1d9dbef45ed7cad910a50b1cdec08175de74dbffc9414f3da5ba",
+      "models/utils/content_string.py": "17ea19b28a2298abaeb51d70f2dcc94e62098a758ecb2dcb98f27f546cd87fc3",
+      "models/utils/openai_multimodal.py": "c498ec2e97c0bf45c212a10de9f5d1b2d24d4de46a05fd0eaea975c1abe3f81f",
+      "models/utils/retry.py": "fb9dd9d9ca0253a2b2ac86907fea4c34fe75c55af6d443781e1ab02229a1ac18",
+      "run/__init__.py": "588a18807565ee2645d989dcadf57722db6ea46e8fe4aa20ae82872840a46b70",
+      "run/benchmarks/__init__.py": "c7b08a7fc761427203f3bacfdffd4a7ee0d19e62c8d869cdab71744962ef90ac",
+      "run/benchmarks/programbench.py": "25c67a662a665781d60193a2cb441f13ec5a25d6530a4fd087b4e6f68b9be374",
+      "run/benchmarks/swebench.py": "4bc6cfc0a388ba14b8c9cd7278f15efaef654f7f79b3b252208f8fdb11a0fc99",
+      "run/benchmarks/swebench_single.py": "52bac3804b388aee49dc8b29c03c16a92a2d2fce321fa55622ff3bd993936296",
+      "run/benchmarks/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run/benchmarks/utils/batch_progress.py": "b1928297576b6d9f4f75b38397e29a0d93851e9c66ebf267a03ce4d2051a5287",
+      "run/benchmarks/utils/common.py": "618776d688f11018827ea8eb48ab20839d2d0ec182b4bd844a08af48937df398",
+      "run/extra/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run/hello_world.py": "e1d2b259e5716167e3066ce406d91e51d67b432dd49d47342e1306d25f5cf2f6",
+      "run/mini.py": "ae9c82013afbc8e0320dc1e55600eed9d9ee6dec5acbc59763ff984a0594f9a9",
+      "run/utilities/__init__.py": "4fb745f3835e4282a02703d444dcb7178082af189c8beec0c068b257466c0e5a",
+      "run/utilities/config.py": "c9a6955ca3f6de180ddc4bc5a54d7c7d49e96d996c9b80e2d146630230aaf954",
+      "run/utilities/inspector.py": "5a9deb60c7462ade44c6b364af0aca4fd4b9b394f117247592c70dde7b706a1a",
+      "run/utilities/mini_extra.py": "52ac1ef811c1fb23a0ee0e3cf0a093c99ca8cbe2c31345e18c8762451508da59",
+      "utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "utils/log.py": "aee0cc34a32b542f4d3ef09e1f03b7418cf98ec54d506401d9d4401003c05a9f",
+      "utils/serialize.py": "3035b27cfeffdf91117c72bc8131340bd9c5f67a3010baeb4ecd6b0c7406f462"
+    }
+  },
+  "repair_eligible_count": 2,
+  "review_context": "fresh",
+  "reviewed_count": 9,
+  "runtime_verified": false,
+  "schema": 2,
+  "source_identity": {
+    "baseline": {
+      "baseline.py": "bd7756397f5afd2990a82e1b9f809d64ffaa517600146de0fa52a32df454468a",
+      "baseline_budget.py": "4eb4bba3108d2dcd50d637cee039bd599d68eb06a5f25d5d335ff5106b188a76",
+      "evaluate.py": "6c8d57648ff660655a028692cf15f5eb065155b41b14b970642f365fd4221eb3",
+      "free_tier_model.py": "5b9edd5548c8fda3f825fb32976fd705b6aad25553f27454c921a38de83b80c8",
+      "quota.py": "32f4657391f6a40af801b9e1be9453a4a317227d0121cef2683c36e9111ca1d4",
+      "research/cache_model.py": "79b457e9804d4695833d2c6d7d08b81b978f810b1a320e0c45bde4764ea95bf3",
+      "research/common.py": "dbb15cb4651def270b9a62c92956c07dd2df6e9b400aafacb26d793e0fcf652f",
+      "research/conditional_repair.py": "d72e650db901d40168eae295329c85df13a8160424f2b40eec00fb9aaa9d781f",
+      "research/contracts.py": "1bcd6bc6b643c1c6333bd2797f28ccb875df419de70723b65b6f6b788749d2a5",
+      "research/controller.py": "0f125f3a4fc1a2f147fb173851d1cbf19fbfac2c496674f005b2dfbc30dd1b0b",
+      "research/evidence.py": "8a21e4717309d2094fce256d56f2f73eedb3520e6ec4eb74fdaf4c262552ff3a",
+      "research/history.py": "e70453c210a665d2ea7df3f6b798bc06847a1d235d154eca2ec1f51f8ef5d40f",
+      "research/metrics.py": "50eb1578b2dd5928a4a17fdd1c499e557876481d68188ac937f712ef48d765e6",
+      "research/mini_agent.py": "8908cba47d916f79091b409ed996aec2b145abcb9dd8d9a5b8ddd9e09cacc3f1",
+      "research/native_adapter.py": "c44d1dcf391a6d16b4a300edcbd015b9a1d9f633c3de6557d01f43878dee70b1",
+      "research/pilot.py": "f8d60ae40e8360bc68b36bb5f2e0c47c2525e0fd804cf55e09c95d3e303ee04e",
+      "research/pilot_investigation.py": "8e1a7b0c3985be4bafc9304175bbf2f06676311c1432084fb87618cc2925ebee",
+      "research/pilot_policy.py": "49b38980222aeb35901f73b974d7bfbe948101885e766e3bc703a26fe243f46f",
+      "research/pilot_review.py": "c314fd8127de1e09ef5de765c75077ba92f40d59e7ba888dbf3072914a21392d",
+      "research/pilot_runtime.py": "d0477d0222ec9d9f7af3fb0b13397c7047b2fab47c70902c3421287ffb5e2eba",
+      "research/repair.py": "2ceefac0d92d36ec6f0a425142204840235cce5ac268c92595ff1c5f1de095e9",
+      "research/repair_archive.py": "2b7cd84a3a110d74632800430d1f8881dd7762805222f8240763f40c3272e3f2",
+      "research/repair_grading.py": "126e10d1b389d053c192966a4e348cc9d54dd1bfa13d12cd9c687774ec40847f",
+      "research/repair_native.py": "978f38b8ba8362d09b1f456359c5583d769dc69a51b170d8f67a4f0294cecfc2",
+      "research/repair_sandbox.py": "1c9af512f26fcc5ffeeb66c6d947ef063566252d0ad1180c1f2c7b4037760cab",
+      "research/review_compare.py": "d90932c922a6930fe9a452f40f3c2e27cdb14ed82d5a4c58f045e3b1e2a0ca52",
+      "research/review_context.py": "e4366ea0c1d20d2ac3aacad6a329d36090c5bb126ce06e2612fe2fb9911df43d",
+      "research/seeds.py": "2ad0e37e57f949e8f0d3cf0e643b8feaeae29b75b3a7e45306bf5824f16da652",
+      "research/study.py": "9561fd361496f82637fb74b8be83dd533af7e67ae0243ee974c772228292b7e4"
+    },
+    "mini": {
+      "__init__.py": "0a708308b1b62cc020b60799c3d54f665845f795b3f0c4fdac787c96a38d12c7",
+      "__main__.py": "148c803a2c3ef9cdc5436836e3414e33515d2f4964fcfc52a62c6ed2943b585a",
+      "agents/__init__.py": "f95a9f4d1dcc08a05ba6263c5da562b3a7e9e3ae07734f2b9f0d83153c8d0cab",
+      "agents/default.py": "e8ef8aa365942d739c2ec5cb0879f60f377d2dc2de8ec670aaedf3bafb45a4c2",
+      "agents/interactive.py": "d68236832ce2a8c65340fdfd4cdb6df2a24818691112f83bc229197203521cce",
+      "agents/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "agents/utils/prompt_user.py": "4fc4ca772db13067ebad7fdce8b3ec0ab229e1b3e764f3abd4412522b73cab3e",
+      "config/__init__.py": "ec19d21c65d1d720e80847e85a4d2752b6f5be30b1bfc9f0f1f97d342f20ba94",
+      "config/benchmarks/__init__.py": "7b53280250e7ff073d1e75cda2771fd4ff81e0343e8917fa9fb43fb718d91912",
+      "environments/__init__.py": "7a02c4576d3e95ca21f243919e5bc5b94d183df35b24d778c0b35b776c3a426b",
+      "environments/docker.py": "21d389122b008e7b743d1e640207fda0b08d9010cf6323ddd02f0742b33b96a6",
+      "environments/extra/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "environments/extra/bubblewrap.py": "9aceddac6efdce92926f0de8b13f974c66c58544bc87facba7d61878df4a44c0",
+      "environments/extra/contree.py": "88ddea919f18c2e0ea85dd8a3b2483836098afd668b6bdd7fe518675bcfb6ff7",
+      "environments/extra/swerex_docker.py": "2f200454247aaf299d851d6db02869fee88e1254c0b4f1e79f2c2a899b659fd8",
+      "environments/extra/swerex_modal.py": "34155d79bb72648eaf765116d03255e697fc9546164f69d842bc5e759878a3de",
+      "environments/local.py": "01dd33ae6be897458611911cc0eee1389092ea9fc6788c7eb24773e7c6342b1c",
+      "environments/singularity.py": "5d75c3977c4ebe728778f25bc231f5876d857c837c30fd42845a64b48e10ac68",
+      "exceptions.py": "0590393c56bee873c79a691dcb4f15cb39c85f1658598b84bfb295bfde56921d",
+      "models/__init__.py": "eb141eae346d51af407b4faf868ad7e869fa4fff275415381fa8ef845616f351",
+      "models/extra/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "models/extra/roulette.py": "74aa8c1b4389097031944382b7461457875902eb98c8aa761060a07d8fb2e09f",
+      "models/litellm_model.py": "6df4483bcdc9620b2f9d7f8bb1027a7fb9729b739976cbcf1a9d18fb58c48227",
+      "models/litellm_response_model.py": "968de298d508b0de58f52548472e47135efff3891ddda157a9740e7571a6e8c8",
+      "models/litellm_textbased_model.py": "395bc9bc4a06c18577e73b21c5465f9d22a6d0cc45b006f3d7c9fdaae399e732",
+      "models/openrouter_model.py": "6f217e91d04da906ea8e8a156f710e19ddbcf5ab6397b329a2abb66a95a80313",
+      "models/openrouter_response_model.py": "19284d9f6ba6ec95b60cc0e91f06be3ff6e1976e204633f533076db0c1e499dd",
+      "models/openrouter_textbased_model.py": "61944531db221e4d668b245d1ccfec022110906fd732397a49f9d3b01e510573",
+      "models/portkey_model.py": "d5e2bb009791e0d00745d95cb142d090531f28bda6e3782b8ba94d2ac1b2f528",
+      "models/portkey_response_model.py": "b491e7dd2db134667e2733be944b0b2edfcd928b02edb53db9ee1c4922e64b89",
+      "models/requesty_model.py": "b8b52e125b0cc75ec144b40e3ca4d996f469aca5acedaa3ed41446dede171063",
+      "models/test_models.py": "44330685739f47e554b90fa73ccf019bc2e2b80e4c287c025f63ea4f5263b23e",
+      "models/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "models/utils/actions_text.py": "e5997bba3ae3d541ff418317cc8dd9e9e17657de806679ef38ab1ad74e294047",
+      "models/utils/actions_toolcall.py": "47b666412e4f838508b50009cf34c7f63fe15e9e40affc257a17c0829896526f",
+      "models/utils/actions_toolcall_response.py": "36244c4383dde6059742eb1f99fe96b2a91f214f558ece463f81baef96018bcf",
+      "models/utils/anthropic_utils.py": "1355c546d7d217502f4aeb5ba87513f55720f8d4d2c1247b8fc5d793078d170e",
+      "models/utils/cache_control.py": "edbb8952195d1d9dbef45ed7cad910a50b1cdec08175de74dbffc9414f3da5ba",
+      "models/utils/content_string.py": "17ea19b28a2298abaeb51d70f2dcc94e62098a758ecb2dcb98f27f546cd87fc3",
+      "models/utils/openai_multimodal.py": "c498ec2e97c0bf45c212a10de9f5d1b2d24d4de46a05fd0eaea975c1abe3f81f",
+      "models/utils/retry.py": "fb9dd9d9ca0253a2b2ac86907fea4c34fe75c55af6d443781e1ab02229a1ac18",
+      "run/__init__.py": "588a18807565ee2645d989dcadf57722db6ea46e8fe4aa20ae82872840a46b70",
+      "run/benchmarks/__init__.py": "c7b08a7fc761427203f3bacfdffd4a7ee0d19e62c8d869cdab71744962ef90ac",
+      "run/benchmarks/programbench.py": "25c67a662a665781d60193a2cb441f13ec5a25d6530a4fd087b4e6f68b9be374",
+      "run/benchmarks/swebench.py": "4bc6cfc0a388ba14b8c9cd7278f15efaef654f7f79b3b252208f8fdb11a0fc99",
+      "run/benchmarks/swebench_single.py": "52bac3804b388aee49dc8b29c03c16a92a2d2fce321fa55622ff3bd993936296",
+      "run/benchmarks/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run/benchmarks/utils/batch_progress.py": "b1928297576b6d9f4f75b38397e29a0d93851e9c66ebf267a03ce4d2051a5287",
+      "run/benchmarks/utils/common.py": "618776d688f11018827ea8eb48ab20839d2d0ec182b4bd844a08af48937df398",
+      "run/extra/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run/hello_world.py": "e1d2b259e5716167e3066ce406d91e51d67b432dd49d47342e1306d25f5cf2f6",
+      "run/mini.py": "ae9c82013afbc8e0320dc1e55600eed9d9ee6dec5acbc59763ff984a0594f9a9",
+      "run/utilities/__init__.py": "4fb745f3835e4282a02703d444dcb7178082af189c8beec0c068b257466c0e5a",
+      "run/utilities/config.py": "c9a6955ca3f6de180ddc4bc5a54d7c7d49e96d996c9b80e2d146630230aaf954",
+      "run/utilities/inspector.py": "5a9deb60c7462ade44c6b364af0aca4fd4b9b394f117247592c70dde7b706a1a",
+      "run/utilities/mini_extra.py": "52ac1ef811c1fb23a0ee0e3cf0a093c99ca8cbe2c31345e18c8762451508da59",
+      "utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "utils/log.py": "aee0cc34a32b542f4d3ef09e1f03b7418cf98ec54d506401d9d4401003c05a9f",
+      "utils/serialize.py": "3035b27cfeffdf91117c72bc8131340bd9c5f67a3010baeb4ecd6b0c7406f462"
+    }
+  },
+  "submission_policy": "native_submission_no_post_checks",
+  "trusted_semantic_oracle": false
+}

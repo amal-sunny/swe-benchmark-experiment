@@ -1,0 +1,14 @@
+[
+  {
+    "citation_check": {
+      "evidence_found": false,
+      "lines": "298-304",
+      "path": "sympy/matrices/expressions/blockmatrix.py",
+      "reason_code": "citation_evidence_mismatch",
+      "semantic_assessment": "model_assessed"
+    },
+    "replay_index": 1,
+    "replay_status": "not_run",
+    "status": "candidate_rejected"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "assertion_marker": "PILOT_ASSERTION_V1",
+  "citation": {
+    "evidence": "    @property\n    def blocks(self):\n        from sympy.matrices.immutable import ImmutableDenseMatrix\n        mats = self.args\n        data = [[ImmutableDenseMatrix([[mats[i]]]) if i == j else ZeroMatrix(mats[i].rows, mats[j].cols)\n                        for j in range(len(mats))]\n                        for i in range(len(mats))]\n        return ImmutableDenseMatrix(data, evaluate=False)",
+    "lines": "298-304",
+    "path": "sympy/matrices/expressions/blockmatrix.py"
+  },
+  "decision": "candidate",
+  "explanation": "On patched A, BlockDiagMatrix.blocks wraps diagonal blocks in ImmutableDenseMatrix, causing block access like X.blocks[1, 1] == B to fail.",
+  "script": "from sympy import MatrixSymbol, BlockDiagMatrix\nn, m, l = 2, 2, 2\nA = MatrixSymbol('A', n, n)\nB = MatrixSymbol('B', m, m)\nC = MatrixSymbol('C', l, l)\nX = BlockDiagMatrix(A, B, C)\nassert X.blocks[1, 1] == B, \"PILOT_ASSERTION_V1\"\n",
+  "semantic_assessment": "model_assessed",
+  "stop_reason": "candidate_submitted",
+  "submission_query_index": 29
+}

@@ -1,0 +1,6 @@
+{
+  "decision": "abstain",
+  "reason": "Patched A correctly resolves redirection method preservation across multiple redirect hops; no residual public-contract failure was observed.",
+  "stop_reason": "explicit_abstention",
+  "submission_query_index": 3
+}

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="910" viewBox="0 0 1140 910" role="img" aria-labelledby="chart-title chart-desc" lang="en" xml:lang="en">
+<title id="chart-title">Recorded response-price subtotals</title>
+<desc id="chart-desc">Recorded response-price subtotals. Each point is one observed policy configuration on the same ten tasks. Costs are known response-price subtotals, not invoices. Invoice amounts, failed-dispatch billing and end-to-end latency are unknown. Circles with outer rings are the computed within-view Pareto frontier. No interpolation or synthetic budget points. High-history review is omitted because its final repair outcome was not observed. Provider-default baseline: 5 of 10 resolved, $1.68695807; 996 logical queries; provider-default; one selected attempt/task; original unbounded queries. High reasoning baseline: 9 of 10 resolved, $1.20039221; 396 logical queries; explicit high; max 100 model queries/task; independent generation. Provider-default fresh review; retain A: 5 of 10 resolved, $1.90420394; 1168 logical queries; provider-default (no explicit reasoning override); fresh review q30/task. High fresh review + primary repair: 6 of 10 resolved, $2.15681867; 1208 logical queries; explicit high fresh review q30/task; primary repair q30/task; explicit high repair.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#18232b">
+<text x="35" y="38" font-size="24" font-weight="bold">Recorded response-price subtotals</text>
+<text x="35" y="67" font-size="16" >Ten-task cohort; all points use denominator 10. Configurations have different observed budgets.</text>
+<text x="35" y="92" font-size="16" >Subtotals are not invoices. Billing and latency unknown. Outer ring = within-view frontier.</text>
+<text x="35" y="116" font-size="15" >Measured response prices only; no hypothetical cache savings in this view.</text>
+<line x1="100" y1="480.00" x2="1050" y2="480.00" stroke="#d4dce2"/>
+<text x="85" y="485.0" font-size="15" text-anchor="end">0</text>
+<line x1="100" y1="412.00" x2="1050" y2="412.00" stroke="#d4dce2"/>
+<text x="85" y="417.0" font-size="15" text-anchor="end">2</text>
+<line x1="100" y1="344.00" x2="1050" y2="344.00" stroke="#d4dce2"/>
+<text x="85" y="349.0" font-size="15" text-anchor="end">4</text>
+<line x1="100" y1="276.00" x2="1050" y2="276.00" stroke="#d4dce2"/>
+<text x="85" y="281.0" font-size="15" text-anchor="end">6</text>
+<line x1="100" y1="208.00" x2="1050" y2="208.00" stroke="#d4dce2"/>
+<text x="85" y="213.0" font-size="15" text-anchor="end">8</text>
+<line x1="100" y1="140.00" x2="1050" y2="140.00" stroke="#d4dce2"/>
+<text x="85" y="145.0" font-size="15" text-anchor="end">10</text>
+<line x1="100.00" y1="140" x2="100.00" y2="480" stroke="#e1e6eb"/>
+<text x="100.00" y="505" font-size="15" text-anchor="middle">$0.00</text>
+<line x1="290.00" y1="140" x2="290.00" y2="480" stroke="#e1e6eb"/>
+<text x="290.00" y="505" font-size="15" text-anchor="middle">$0.49</text>
+<line x1="480.00" y1="140" x2="480.00" y2="480" stroke="#e1e6eb"/>
+<text x="480.00" y="505" font-size="15" text-anchor="middle">$0.97</text>
+<line x1="670.00" y1="140" x2="670.00" y2="480" stroke="#e1e6eb"/>
+<text x="670.00" y="505" font-size="15" text-anchor="middle">$1.46</text>
+<line x1="860.00" y1="140" x2="860.00" y2="480" stroke="#e1e6eb"/>
+<text x="860.00" y="505" font-size="15" text-anchor="middle">$1.95</text>
+<line x1="1050.00" y1="140" x2="1050.00" y2="480" stroke="#e1e6eb"/>
+<text x="1050.00" y="505" font-size="15" text-anchor="middle">$2.44</text>
+<path d="M 100 140 V 480 H 1050" fill="none" stroke="#18232b" stroke-width="2"/>
+<text x="575.0" y="533" font-size="17" text-anchor="middle">Known response-price subtotal (USD)</text>
+<text x="29" y="325" font-size="17" transform="rotate(-90 29 325)" text-anchor="middle">Tasks resolved / 10</text>
+<g role="img" aria-label="Provider-default baseline: 5/10; $1.68695807; 996 logical queries. provider-default; one selected attempt/task; original unbounded queries. Sources: baseline_full"><title>Provider-default baseline: 5/10; $1.68695807; 996 logical queries. provider-default; one selected attempt/task; original unbounded queries. Sources: baseline_full</title>
+<circle cx="757.56" cy="310.00" r="10" fill="#155d8b" stroke="white" stroke-width="2"/>
+<text x="776.56" y="297.00" font-size="17" font-weight="bold">1</text>
+</g>
+<g role="img" aria-label="High reasoning baseline: 9/10; $1.20039221; 396 logical queries. explicit high; max 100 model queries/task; independent generation. Sources: baseline_high100"><title>High reasoning baseline: 9/10; $1.20039221; 396 logical queries. explicit high; max 100 model queries/task; independent generation. Sources: baseline_high100</title>
+<circle cx="567.90" cy="174.00" r="15" fill="none" stroke="#18232b" stroke-width="2"/>
+<circle cx="567.90" cy="174.00" r="10" fill="#287535" stroke="white" stroke-width="2"/>
+<text x="586.90" y="161.00" font-size="17" font-weight="bold">2</text>
+</g>
+<g role="img" aria-label="Provider-default fresh review; retain A: 5/10; $1.90420394; 1168 logical queries. provider-default (no explicit reasoning override); fresh review q30/task. Sources: baseline_full;minimal_fresh_full"><title>Provider-default fresh review; retain A: 5/10; $1.90420394; 1168 logical queries. provider-default (no explicit reasoning override); fresh review q30/task. Sources: baseline_full;minimal_fresh_full</title>
+<circle cx="842.24" cy="310.00" r="10" fill="#7a4097" stroke="white" stroke-width="2"/>
+<text x="861.24" y="297.00" font-size="17" font-weight="bold">3</text>
+</g>
+<g role="img" aria-label="High fresh review + primary repair: 6/10; $2.15681867; 1208 logical queries. explicit high fresh review q30/task; primary repair q30/task; explicit high repair. Sources: baseline_full;high_fresh_full;repair_primary"><title>High fresh review + primary repair: 6/10; $2.15681867; 1208 logical queries. explicit high fresh review q30/task; primary repair q30/task; explicit high repair. Sources: baseline_full;high_fresh_full;repair_primary</title>
+<circle cx="940.71" cy="276.00" r="10" fill="#a44712" stroke="white" stroke-width="2"/>
+<text x="959.71" y="263.00" font-size="17" font-weight="bold">4</text>
+</g>
+<text x="35" y="570" font-size="18" font-weight="bold">Observed configurations (point number; response-price subtotal; logical queries; outcome)</text>
+<text x="35" y="602" font-size="16" font-weight="bold">1. Provider-default baseline  |  $1.68695807  |  996 queries  |  5/10 resolved</text>
+<text x="55" y="623" font-size="13" >provider-default; one selected attempt/task; original unbounded queries</text>
+<text x="35" y="661" font-size="16" font-weight="bold">2. High reasoning baseline  |  $1.20039221  |  396 queries  |  9/10 resolved</text>
+<text x="55" y="682" font-size="13" >explicit high; max 100 model queries/task; independent generation</text>
+<text x="35" y="720" font-size="16" font-weight="bold">3. Provider-default fresh review; retain A  |  $1.90420394  |  1168 queries  |  5/10 resolved</text>
+<text x="55" y="741" font-size="13" >provider-default (no explicit reasoning override); fresh review q30/task</text>
+<text x="35" y="779" font-size="16" font-weight="bold">4. High fresh review + primary repair  |  $2.15681867  |  1208 queries  |  6/10 resolved</text>
+<text x="55" y="800" font-size="13" >explicit high fresh review q30/task; primary repair q30/task; explicit high repair</text>
+<text x="35" y="851" font-size="15" >Not plotted: high-history review. Its repair B and final outcome are unobserved; no outcome is invented.</text>
+<text x="35" y="877" font-size="14" >Primary repair outcome = 2 changed-patch grades + hash-verified inherited baseline grades, not a full regrade.</text>
+</g>
+</svg>

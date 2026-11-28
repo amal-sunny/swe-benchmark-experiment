@@ -1,0 +1,1322 @@
+[
+  {
+    "A_sha256": "bb79e474116faee7e977fd2c6c0235533b83f84aa13659cd3ae1af62e17c8ef5",
+    "changed": false,
+    "execution_status": "skipped",
+    "instance_id": "django__django-11999",
+    "original_eligible": true,
+    "prediction": {
+      "instance_id": "django__django-11999",
+      "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+      "model_patch": "diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py\nindex ee45bb941e..f7f46b13a4 100755\n--- a/django/db/models/fields/__init__.py\n+++ b/django/db/models/fields/__init__.py\n@@ -763,8 +763,10 @@ class Field(RegisterLookupMixin):\n             if not getattr(cls, self.attname, None):\n                 setattr(cls, self.attname, self.descriptor_class(self))\n         if self.choices is not None:\n-            setattr(cls, 'get_%s_display' % self.name,\n-                    partialmethod(cls._get_FIELD_display, field=self))\n+            method_name = 'get_%s_display' % self.name\n+            if not getattr(cls, method_name, None):\n+                setattr(cls, method_name,\n+                        partialmethod(cls._get_FIELD_display, field=self))\n \n     def get_filter_kwargs_for_object(self, obj):\n         \"\"\"\n@@ -1189,14 +1191,16 @@ class DateField(DateTimeCheckMixin, Field):\n     def contribute_to_class(self, cls, name, **kwargs):\n         super().contribute_to_class(cls, name, **kwargs)\n         if not self.null:\n-            setattr(\n-                cls, 'get_next_by_%s' % self.name,\n-                partialmethod(cls._get_next_or_previous_by_FIELD, field=self, is_next=True)\n-            )\n-            setattr(\n-                cls, 'get_previous_by_%s' % self.name,\n-                partialmethod(cls._get_next_or_previous_by_FIELD, field=self, is_next=False)\n-            )\n+            if not getattr(cls, 'get_next_by_%s' % self.name, None):\n+                setattr(\n+                    cls, 'get_next_by_%s' % self.name,\n+                    partialmethod(cls._get_next_or_previous_by_FIELD, field=self, is_next=True)\n+                )\n+            if not getattr(cls, 'get_previous_by_%s' % self.name, None):\n+                setattr(\n+                    cls, 'get_previous_by_%s' % self.name,\n+                    partialmethod(cls._get_next_or_previous_by_FIELD, field=self, is_next=False)\n+                )\n \n     def get_prep_value(self, value):\n         value = super().get_prep_value(value)\n"
+    },
+    "repair_eligible": false,
+    "repair_result": null,
+    "routing_reason": "abstention_keep_A",
+    "selected": "A",
+    "selected_patch_sha256": "bb79e474116faee7e977fd2c6c0235533b83f84aa13659cd3ae1af62e17c8ef5"
+  },
+  {
+    "A_sha256": "106a0c302505403aceb78c860fc0f02085f5cd27de5c472163b7192c6105dfe3",
+    "changed": true,
+    "execution_status": "attempted",
+    "instance_id": "django__django-11001",
+    "original_eligible": true,
+    "prediction": {
+      "instance_id": "django__django-11001",
+      "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+      "model_patch": "diff --git a/django/db/models/sql/compiler.py b/django/db/models/sql/compiler.py\nindex 7649c39262..edb93d9319 100644\n--- a/django/db/models/sql/compiler.py\n+++ b/django/db/models/sql/compiler.py\n@@ -353,7 +353,8 @@ class SQLCompiler:\n             # not taken into account so we strip it. When this entire method\n             # is refactored into expressions, then we can check each part as we\n             # generate it.\n-            without_ordering = self.ordering_parts.search(sql).group(1)\n+            sql_oneline = ' '.join(sql.splitlines())\n+            without_ordering = self.ordering_parts.search(sql_oneline).group(1)\n             params_hash = make_hashable(params)\n             if (without_ordering, params_hash) in seen:\n                 continue\n@@ -366,7 +367,8 @@ class SQLCompiler:\n         if self.query.distinct and not self.query.distinct_fields:\n             select_sql = [t[1] for t in select]\n             for expr, (sql, params, is_ref) in order_by:\n-                without_ordering = self.ordering_parts.search(sql).group(1)\n+                sql_oneline = ' '.join(sql.splitlines())\n+                without_ordering = self.ordering_parts.search(sql_oneline).group(1)\n                 if not is_ref and (without_ordering, params) not in select_sql:\n                     extra_select.append((expr, (without_ordering, params), None))\n         return extra_select\n"
+    },
+    "repair_eligible": true,
+    "repair_result": {
+      "A_sha256": "106a0c302505403aceb78c860fc0f02085f5cd27de5c472163b7192c6105dfe3",
+      "accounting": {
+        "accounting_error": null,
+        "actual_eligibility": "unknown",
+        "actual_usage_priced_cost_usd": 0.01444766,
+        "assistant_responses": 9,
+        "billable_retries": null,
+        "billable_retries_reconciled": false,
+        "billing_cost_usd": null,
+        "cost_known": true,
+        "cost_usd": 0.01444766,
+        "dispatch_events": [
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 1,
+            "reservation": 1
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 1,
+            "reservation": 1
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 2,
+            "reservation": 2
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 2,
+            "reservation": 2
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 3,
+            "reservation": 3
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 3,
+            "reservation": 3
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 4,
+            "reservation": 4
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 4,
+            "reservation": 4
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 5,
+            "reservation": 5
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 5,
+            "reservation": 5
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 6,
+            "reservation": 6
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 6,
+            "reservation": 6
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 7,
+            "reservation": 7
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 7,
+            "reservation": 7
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 8,
+            "reservation": 8
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 8,
+            "reservation": 8
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 9,
+            "reservation": 9
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 9,
+            "reservation": 9
+          }
+        ],
+        "elapsed_seconds": 38.883375357007026,
+        "failed_dispatch_billing": "unknown",
+        "format_error_responses": 0,
+        "known_cost_subtotal_usd": 0.01444766,
+        "logical_model_queries": 9,
+        "own_dispatch_counters": {
+          "errors": 0,
+          "reservations": 9,
+          "responses": 9
+        },
+        "physical_gate_counters": {
+          "after": {
+            "errors": 0,
+            "reservations": 9,
+            "responses": 9
+          },
+          "attribution": "shared concurrent snapshots; NOT own dispatch counts",
+          "before": {
+            "errors": 0,
+            "reservations": 0,
+            "responses": 0
+          },
+          "delta": {
+            "errors": 0,
+            "reservations": 9,
+            "responses": 9
+          }
+        },
+        "pilot_dispatch_counters": {
+          "errors": 0,
+          "reservations": 9,
+          "responses": 9
+        },
+        "provider_responses_recorded": 9,
+        "quota_clock_events": [],
+        "response_accounting_complete": true,
+        "responses": [
+          {
+            "cost_known": true,
+            "cost_usd": 0.0028761999999999998,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": null,
+              "completion_tokens": 16,
+              "prompt_tokens": 9454,
+              "reasoning_tokens": null,
+              "total_tokens": 9470
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.0013362499999999998,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 5945,
+              "completion_tokens": 26,
+              "prompt_tokens": 9588,
+              "reasoning_tokens": null,
+              "total_tokens": 9614
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.0014528499999999997,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 5945,
+              "completion_tokens": 37,
+              "prompt_tokens": 9885,
+              "reasoning_tokens": null,
+              "total_tokens": 9922
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.00175931,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 7927,
+              "completion_tokens": 338,
+              "prompt_tokens": 10182,
+              "reasoning_tokens": null,
+              "total_tokens": 10520
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.0010885399999999998,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 7928,
+              "completion_tokens": 26,
+              "prompt_tokens": 10547,
+              "reasoning_tokens": null,
+              "total_tokens": 10573
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.00202776,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 7932,
+              "completion_tokens": 345,
+              "prompt_tokens": 11023,
+              "reasoning_tokens": null,
+              "total_tokens": 11368
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.00132752,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 7934,
+              "completion_tokens": 20,
+              "prompt_tokens": 11399,
+              "reasoning_tokens": null,
+              "total_tokens": 11419
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.0014914799999999999,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 7936,
+              "completion_tokens": 36,
+              "prompt_tokens": 11814,
+              "reasoning_tokens": null,
+              "total_tokens": 11850
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.00108775,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 9925,
+              "completion_tokens": 31,
+              "prompt_tokens": 12300,
+              "reasoning_tokens": null,
+              "total_tokens": 12331
+            }
+          }
+        ],
+        "sdk_dispatch_reservations": null,
+        "usage": {
+          "cached_tokens": null,
+          "completion_tokens": 875,
+          "prompt_tokens": 96192,
+          "reasoning_tokens": null,
+          "total_tokens": 97067
+        }
+      },
+      "artifact_hashes": {
+        "accounting.json": {
+          "bytes": 6600,
+          "sha256": "cdb01030e792f37a57d14d7a7c999aa4cb86799478b6711dc0a7e7744773adbe"
+        },
+        "checkpoint.json": {
+          "bytes": 3725,
+          "sha256": "3178e594f7e702d1d27762af11895e0b889931e9f81081dcd47ef5af2b2cb4af"
+        },
+        "checks.json": {
+          "bytes": 481,
+          "sha256": "035fc9a0a155588ef669b23ff48e48cc51ff5f26c33a0d5e9631ae4f50039984"
+        },
+        "clock-events.json": {
+          "bytes": 3,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        "dispatch-checkpoint.json": {
+          "bytes": 2130,
+          "sha256": "457d3734cf1064d5cf2a35cc2dd63f840ca4e1c28c9d58885c4958bbfbdc87ed"
+        },
+        "dispatch-events.json": {
+          "bytes": 1866,
+          "sha256": "3246e8394bcf233797f7e830aec2a9f747e7bb59c895275b4dc09a3af7c24105"
+        },
+        "effective-model-config.json": {
+          "bytes": 2312,
+          "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+        },
+        "repair.traj.json": {
+          "bytes": 262355,
+          "sha256": "cd9df06aed056e964cb3a0873501dd95edce2da91427ceefd63625f85ef39516"
+        },
+        "result.json": {
+          "bytes": 12229,
+          "sha256": "fcc39865e454167059f3e908bc16ebc7a5a3b5ed27843856bd76e7a07de1e780"
+        },
+        "submitted.patch": {
+          "bytes": 1388,
+          "sha256": "4ee9afd542af22718c45628694a1b65bb666dd7fdb0a623982dfdc710451c1db"
+        }
+      },
+      "assessment": "native submission only; no semantic oracle or status promotion",
+      "campaign_stop_required": false,
+      "changed": true,
+      "checks": [
+        {
+          "image_id": "sha256:68c61032db48a5eef2175532d3555e20acdd426aa5b426ba3acfe34a0ddd83b7",
+          "kind": "local_image",
+          "succeeded": true
+        },
+        {
+          "A_applied": true,
+          "A_sha256": "106a0c302505403aceb78c860fc0f02085f5cd27de5c472163b7192c6105dfe3",
+          "base_commit": "ef082ebb84f00e38af4e8880d04e8365c2766d34",
+          "clean_base": true,
+          "kind": "restore_A",
+          "succeeded": true
+        },
+        {
+          "kind": "cleanup",
+          "succeeded": true,
+          "synchronous": true
+        }
+      ],
+      "failure_code": null,
+      "failure_scope": null,
+      "fallback_reason": null,
+      "finalization_errors": [],
+      "history_normalization": {
+        "historical_commands_replayed": false,
+        "original_message_count": 56,
+        "stripped_message_count": 2,
+        "stripped_model_response_count": 1,
+        "terminal_assistant_index": 54,
+        "terminal_batch_observations_not_saved": true,
+        "terminal_batch_saved_observation_count": 0,
+        "terminal_batch_tool_count": 1,
+        "working_prefix_message_count": 54
+      },
+      "image_id": "sha256:68c61032db48a5eef2175532d3555e20acdd426aa5b426ba3acfe34a0ddd83b7",
+      "input_hashes": {
+        "A.patch": {
+          "bytes": 761,
+          "sha256": "106a0c302505403aceb78c860fc0f02085f5cd27de5c472163b7192c6105dfe3"
+        },
+        "evidence.json": {
+          "bytes": 4953,
+          "sha256": "5d27765b55edaa66016093da98ff05bd6f13aa31731933fd94eee94c5390168e"
+        },
+        "native-config.json": {
+          "bytes": 7968,
+          "sha256": "2d7c45dca34e7527a35b61a5acd8837568fb0634ff5fa38c8537a28240970c96"
+        },
+        "original.traj.json": {
+          "bytes": 190316,
+          "sha256": "4510079dc225ba235c86f1c1df0e534fe64c29678514a8457f44fa2fa8a1d4c1"
+        },
+        "prediction.json": {
+          "bytes": 896,
+          "sha256": "fe091d70c0043d41c677e0d6f2f36de79494bbaf55e8cc182fa6be45067f6323"
+        },
+        "task.json": {
+          "bytes": 2494,
+          "sha256": "c3f6ebc9996882ba059ed8fc6d31c688f722096c01f559aaa745273b0d73d218"
+        }
+      },
+      "instance_id": "django__django-11001",
+      "native_status": "Submitted",
+      "query_limit": 30,
+      "runtime_error": null,
+      "selected_patch": "diff --git a/django/db/models/sql/compiler.py b/django/db/models/sql/compiler.py\nindex 7649c39262..edb93d9319 100644\n--- a/django/db/models/sql/compiler.py\n+++ b/django/db/models/sql/compiler.py\n@@ -353,7 +353,8 @@ class SQLCompiler:\n             # not taken into account so we strip it. When this entire method\n             # is refactored into expressions, then we can check each part as we\n             # generate it.\n-            without_ordering = self.ordering_parts.search(sql).group(1)\n+            sql_oneline = ' '.join(sql.splitlines())\n+            without_ordering = self.ordering_parts.search(sql_oneline).group(1)\n             params_hash = make_hashable(params)\n             if (without_ordering, params_hash) in seen:\n                 continue\n@@ -366,7 +367,8 @@ class SQLCompiler:\n         if self.query.distinct and not self.query.distinct_fields:\n             select_sql = [t[1] for t in select]\n             for expr, (sql, params, is_ref) in order_by:\n-                without_ordering = self.ordering_parts.search(sql).group(1)\n+                sql_oneline = ' '.join(sql.splitlines())\n+                without_ordering = self.ordering_parts.search(sql_oneline).group(1)\n                 if not is_ref and (without_ordering, params) not in select_sql:\n                     extra_select.append((expr, (without_ordering, params), None))\n         return extra_select\n",
+      "status": "submitted_B"
+    },
+    "routing_reason": "accepted_for_repair",
+    "selected": "B",
+    "selected_patch_sha256": "4ee9afd542af22718c45628694a1b65bb666dd7fdb0a623982dfdc710451c1db"
+  },
+  {
+    "A_sha256": "61b7a9365d17f1b98ad1a2ca77138dce90d90ef73dfbea984be594a2deb78c78",
+    "changed": false,
+    "execution_status": "skipped",
+    "instance_id": "sympy__sympy-14396",
+    "original_eligible": true,
+    "prediction": {
+      "instance_id": "sympy__sympy-14396",
+      "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+      "model_patch": "diff --git a/sympy/polys/polyoptions.py b/sympy/polys/polyoptions.py\nindex 6e504a305..ccd61fab3 100755\n--- a/sympy/polys/polyoptions.py\n+++ b/sympy/polys/polyoptions.py\n@@ -405,8 +405,8 @@ class Domain(with_metaclass(OptionType, Option)):\n     _re_realfield = re.compile(r\"^(R|RR)(_(\\d+))?$\")\n     _re_complexfield = re.compile(r\"^(C|CC)(_(\\d+))?$\")\n     _re_finitefield = re.compile(r\"^(FF|GF)\\((\\d+)\\)$\")\n-    _re_polynomial = re.compile(r\"^(Z|ZZ|Q|QQ)\\[(.+)\\]$\")\n-    _re_fraction = re.compile(r\"^(Z|ZZ|Q|QQ)\\((.+)\\)$\")\n+    _re_polynomial = re.compile(r\"^(Z|ZZ|Q|QQ|R|RR|C|CC)(_(\\d+))?\\[(.+)\\]$\")\n+    _re_fraction = re.compile(r\"^(Z|ZZ|Q|QQ|R|RR|C|CC)(_(\\d+))?\\((.+)\\)$\")\n     _re_algebraic = re.compile(r\"^(Q|QQ)\\<(.+)\\>$\")\n \n     @classmethod\n@@ -453,26 +453,38 @@ def preprocess(cls, domain):\n             r = cls._re_polynomial.match(domain)\n \n             if r is not None:\n-                ground, gens = r.groups()\n+                ground, _, prec, gens = r.groups()\n \n                 gens = list(map(sympify, gens.split(',')))\n \n                 if ground in ['Z', 'ZZ']:\n                     return sympy.polys.domains.ZZ.poly_ring(*gens)\n-                else:\n+                elif ground in ['Q', 'QQ']:\n                     return sympy.polys.domains.QQ.poly_ring(*gens)\n+                elif ground in ['R', 'RR']:\n+                    dom = sympy.polys.domains.RR if prec is None else sympy.polys.domains.RealField(int(prec))\n+                    return dom.poly_ring(*gens)\n+                elif ground in ['C', 'CC']:\n+                    dom = sympy.polys.domains.CC if prec is None else sympy.polys.domains.ComplexField(int(prec))\n+                    return dom.poly_ring(*gens)\n \n             r = cls._re_fraction.match(domain)\n \n             if r is not None:\n-                ground, gens = r.groups()\n+                ground, _, prec, gens = r.groups()\n \n                 gens = list(map(sympify, gens.split(',')))\n \n                 if ground in ['Z', 'ZZ']:\n                     return sympy.polys.domains.ZZ.frac_field(*gens)\n-                else:\n+                elif ground in ['Q', 'QQ']:\n                     return sympy.polys.domains.QQ.frac_field(*gens)\n+                elif ground in ['R', 'RR']:\n+                    dom = sympy.polys.domains.RR if prec is None else sympy.polys.domains.RealField(int(prec))\n+                    return dom.frac_field(*gens)\n+                elif ground in ['C', 'CC']:\n+                    dom = sympy.polys.domains.CC if prec is None else sympy.polys.domains.ComplexField(int(prec))\n+                    return dom.frac_field(*gens)\n \n             r = cls._re_algebraic.match(domain)\n \n"
+    },
+    "repair_eligible": false,
+    "repair_result": null,
+    "routing_reason": "abstention_keep_A",
+    "selected": "A",
+    "selected_patch_sha256": "61b7a9365d17f1b98ad1a2ca77138dce90d90ef73dfbea984be594a2deb78c78"
+  },
+  {
+    "A_sha256": "033e8e938abe0eb9290c92fac1a202611e407828983407ffa7690f0a86534377",
+    "changed": false,
+    "execution_status": "skipped",
+    "instance_id": "sympy__sympy-18621",
+    "original_eligible": true,
+    "prediction": {
+      "instance_id": "sympy__sympy-18621",
+      "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+      "model_patch": "diff --git a/sympy/matrices/expressions/blockmatrix.py b/sympy/matrices/expressions/blockmatrix.py\nindex 11aebbc59f..38eaccf60c 100755\n--- a/sympy/matrices/expressions/blockmatrix.py\n+++ b/sympy/matrices/expressions/blockmatrix.py\n@@ -298,10 +298,10 @@ def diag(self):\n     def blocks(self):\n         from sympy.matrices.immutable import ImmutableDenseMatrix\n         mats = self.args\n-        data = [[mats[i] if i == j else ZeroMatrix(mats[i].rows, mats[j].cols)\n+        data = [[ImmutableDenseMatrix([[mats[i]]]) if i == j else ZeroMatrix(mats[i].rows, mats[j].cols)\n                         for j in range(len(mats))]\n                         for i in range(len(mats))]\n-        return ImmutableDenseMatrix(data)\n+        return ImmutableDenseMatrix(data, evaluate=False)\n \n     @property\n     def shape(self):\n"
+    },
+    "repair_eligible": false,
+    "repair_result": null,
+    "routing_reason": "review_fault_keep_A",
+    "selected": "A",
+    "selected_patch_sha256": "033e8e938abe0eb9290c92fac1a202611e407828983407ffa7690f0a86534377"
+  },
+  {
+    "A_sha256": "08126066372294b8b4ce17f2ca2822132dd1a3d8a58ed84d1d3f7100aab282df",
+    "changed": false,
+    "execution_status": "skipped",
+    "instance_id": "pytest-dev__pytest-7168",
+    "original_eligible": true,
+    "prediction": {
+      "instance_id": "pytest-dev__pytest-7168",
+      "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+      "model_patch": "diff --git a/src/_pytest/_io/saferepr.py b/src/_pytest/_io/saferepr.py\nindex 23af4d0bb..47a00de60 100755\n--- a/src/_pytest/_io/saferepr.py\n+++ b/src/_pytest/_io/saferepr.py\n@@ -20,7 +20,7 @@ def _format_repr_exception(exc: BaseException, obj: Any) -> str:\n     except BaseException as exc:\n         exc_info = \"unpresentable exception ({})\".format(_try_repr_or_str(exc))\n     return \"<[{} raised in repr()] {} object at 0x{:x}>\".format(\n-        exc_info, obj.__class__.__name__, id(obj)\n+        exc_info, type(obj).__name__, id(obj)\n     )\n \n \n"
+    },
+    "repair_eligible": false,
+    "repair_result": null,
+    "routing_reason": "abstention_keep_A",
+    "selected": "A",
+    "selected_patch_sha256": "08126066372294b8b4ce17f2ca2822132dd1a3d8a58ed84d1d3f7100aab282df"
+  },
+  {
+    "A_sha256": null,
+    "changed": false,
+    "execution_status": "skipped",
+    "instance_id": "scikit-learn__scikit-learn-13142",
+    "original_eligible": false,
+    "prediction": null,
+    "repair_eligible": false,
+    "repair_result": null,
+    "routing_reason": "missing_selected_A",
+    "selected": "missing",
+    "selected_patch_sha256": null
+  },
+  {
+    "A_sha256": "4753d29efd5eea9758aec3fe726447bf4b2f39d41dd61896417b4a1a430b3b56",
+    "changed": false,
+    "execution_status": "skipped",
+    "instance_id": "scikit-learn__scikit-learn-12471",
+    "original_eligible": true,
+    "prediction": {
+      "instance_id": "scikit-learn__scikit-learn-12471",
+      "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+      "model_patch": "diff --git a/sklearn/preprocessing/_encoders.py b/sklearn/preprocessing/_encoders.py\nindex 1e05aba59..8db10155c 100755\n--- a/sklearn/preprocessing/_encoders.py\n+++ b/sklearn/preprocessing/_encoders.py\n@@ -111,6 +111,9 @@ class _BaseEncoder(BaseEstimator, TransformerMixin):\n                     # removed later.\n                     X_mask[:, i] = valid_mask\n                     Xi = Xi.copy()\n+                    if (np.issubdtype(Xi.dtype, np.str_) or\n+                            np.issubdtype(Xi.dtype, np.bytes_)):\n+                        Xi = Xi.astype(object)\n                     Xi[~valid_mask] = self.categories_[i][0]\n             _, encoded = _encode(Xi, self.categories_[i], encode=True)\n             X_int[:, i] = encoded\n"
+    },
+    "repair_eligible": false,
+    "repair_result": null,
+    "routing_reason": "abstention_keep_A",
+    "selected": "A",
+    "selected_patch_sha256": "4753d29efd5eea9758aec3fe726447bf4b2f39d41dd61896417b4a1a430b3b56"
+  },
+  {
+    "A_sha256": "b8c0fc7d257c30fac5d8a9c710b6502d4d7ff2cc24688148931c39f9c9e0274f",
+    "changed": false,
+    "execution_status": "skipped",
+    "instance_id": "psf__requests-1963",
+    "original_eligible": true,
+    "prediction": {
+      "instance_id": "psf__requests-1963",
+      "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+      "model_patch": "diff --git a/requests/sessions.py b/requests/sessions.py\nindex 425db22..a4e4b85 100755\n--- a/requests/sessions.py\n+++ b/requests/sessions.py\n@@ -88,7 +88,7 @@ class SessionRedirectMixin(object):\n         i = 0\n \n         while resp.is_redirect:\n-            prepared_request = req.copy()\n+            prepared_request = resp.request.copy()\n \n             resp.content  # Consume socket so it can be released\n \n@@ -99,7 +99,7 @@ class SessionRedirectMixin(object):\n             resp.close()\n \n             url = resp.headers['location']\n-            method = req.method\n+            method = resp.request.method\n \n             # Handle redirection without scheme (see: RFC 1808 Section 4)\n             if url.startswith('//'):\n"
+    },
+    "repair_eligible": false,
+    "repair_result": null,
+    "routing_reason": "abstention_keep_A",
+    "selected": "A",
+    "selected_patch_sha256": "b8c0fc7d257c30fac5d8a9c710b6502d4d7ff2cc24688148931c39f9c9e0274f"
+  },
+  {
+    "A_sha256": "7f233cc776d064f8e1d7d39bf0a846434e59d14cc07ac33aab803b7b758ee755",
+    "changed": false,
+    "execution_status": "skipped",
+    "instance_id": "astropy__astropy-12907",
+    "original_eligible": true,
+    "prediction": {
+      "instance_id": "astropy__astropy-12907",
+      "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+      "model_patch": "diff --git a/astropy/modeling/separable.py b/astropy/modeling/separable.py\nindex a308e2729..45bea3608 100755\n--- a/astropy/modeling/separable.py\n+++ b/astropy/modeling/separable.py\n@@ -242,7 +242,7 @@ def _cstack(left, right):\n         cright = _coord_matrix(right, 'right', noutp)\n     else:\n         cright = np.zeros((noutp, right.shape[1]))\n-        cright[-right.shape[0]:, -right.shape[1]:] = 1\n+        cright[-right.shape[0]:, -right.shape[1]:] = right\n \n     return np.hstack([cleft, cright])\n \n"
+    },
+    "repair_eligible": false,
+    "repair_result": null,
+    "routing_reason": "abstention_keep_A",
+    "selected": "A",
+    "selected_patch_sha256": "7f233cc776d064f8e1d7d39bf0a846434e59d14cc07ac33aab803b7b758ee755"
+  },
+  {
+    "A_sha256": "2de5c2dfde88c4b0a82e5d3d5279878f21f29d2ce8a5ce4e8faca926731ef08e",
+    "changed": true,
+    "execution_status": "attempted",
+    "instance_id": "pydata__xarray-4094",
+    "original_eligible": true,
+    "prediction": {
+      "instance_id": "pydata__xarray-4094",
+      "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+      "model_patch": "diff --git a/xarray/core/dataarray.py b/xarray/core/dataarray.py\nindex b0df8749..32cbb544 100644\n--- a/xarray/core/dataarray.py\n+++ b/xarray/core/dataarray.py\n@@ -1961,7 +1961,14 @@ class DataArray(AbstractArray, DataWithCoords):\n         # pull variables out of datarray\n         data_dict = {}\n         for k in variables:\n-            data_dict[k] = self.sel({variable_dim: k}).squeeze(drop=True)\n+            sub = self.sel({variable_dim: k})\n+            if dim in sub.dims:\n+                sub = sub.squeeze(drop=True)\n+            if dim in sub.coords:\n+                sub = sub.drop_vars(dim)\n+            if variable_dim in sub.coords:\n+                sub = sub.drop_vars(variable_dim)\n+            data_dict[k] = sub\n \n         # unstacked dataset\n         return Dataset(data_dict)\n"
+    },
+    "repair_eligible": true,
+    "repair_result": {
+      "A_sha256": "2de5c2dfde88c4b0a82e5d3d5279878f21f29d2ce8a5ce4e8faca926731ef08e",
+      "accounting": {
+        "accounting_error": null,
+        "actual_eligibility": "unknown",
+        "actual_usage_priced_cost_usd": 0.05220589,
+        "assistant_responses": 19,
+        "billable_retries": null,
+        "billable_retries_reconciled": false,
+        "billing_cost_usd": null,
+        "cost_known": true,
+        "cost_usd": 0.05220589,
+        "dispatch_events": [
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 1,
+            "reservation": 10
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 1,
+            "reservation": 10
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 2,
+            "reservation": 11
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 2,
+            "reservation": 11
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 3,
+            "reservation": 12
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 3,
+            "reservation": 12
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 4,
+            "reservation": 13
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 4,
+            "reservation": 13
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 5,
+            "reservation": 14
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 5,
+            "reservation": 14
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 6,
+            "reservation": 15
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 6,
+            "reservation": 15
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 7,
+            "reservation": 16
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 7,
+            "reservation": 16
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 8,
+            "reservation": 17
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 8,
+            "reservation": 17
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 9,
+            "reservation": 18
+          },
+          {
+            "attempt_number": 1,
+            "error_type": "RateLimitError",
+            "event": "error",
+            "query_index": 9,
+            "reservation": 18
+          },
+          {
+            "attempt_number": 2,
+            "event": "reservation",
+            "query_index": 9,
+            "reservation": 19
+          },
+          {
+            "attempt_number": 2,
+            "error_type": "RateLimitError",
+            "event": "error",
+            "query_index": 9,
+            "reservation": 19
+          },
+          {
+            "attempt_number": 3,
+            "event": "reservation",
+            "query_index": 9,
+            "reservation": 20
+          },
+          {
+            "attempt_number": 3,
+            "error_type": "RateLimitError",
+            "event": "error",
+            "query_index": 9,
+            "reservation": 20
+          },
+          {
+            "attempt_number": 4,
+            "event": "reservation",
+            "query_index": 9,
+            "reservation": 21
+          },
+          {
+            "attempt_number": 4,
+            "event": "response",
+            "query_index": 9,
+            "reservation": 21
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 10,
+            "reservation": 22
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 10,
+            "reservation": 22
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 11,
+            "reservation": 23
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 11,
+            "reservation": 23
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 12,
+            "reservation": 24
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 12,
+            "reservation": 24
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 13,
+            "reservation": 25
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 13,
+            "reservation": 25
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 14,
+            "reservation": 26
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 14,
+            "reservation": 26
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 15,
+            "reservation": 27
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 15,
+            "reservation": 27
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 16,
+            "reservation": 28
+          },
+          {
+            "attempt_number": 1,
+            "error_type": "RateLimitError",
+            "event": "error",
+            "query_index": 16,
+            "reservation": 28
+          },
+          {
+            "attempt_number": 2,
+            "event": "reservation",
+            "query_index": 16,
+            "reservation": 29
+          },
+          {
+            "attempt_number": 2,
+            "error_type": "RateLimitError",
+            "event": "error",
+            "query_index": 16,
+            "reservation": 29
+          },
+          {
+            "attempt_number": 3,
+            "event": "reservation",
+            "query_index": 16,
+            "reservation": 30
+          },
+          {
+            "attempt_number": 3,
+            "error_type": "RateLimitError",
+            "event": "error",
+            "query_index": 16,
+            "reservation": 30
+          },
+          {
+            "attempt_number": 4,
+            "event": "reservation",
+            "query_index": 16,
+            "reservation": 31
+          },
+          {
+            "attempt_number": 4,
+            "event": "response",
+            "query_index": 16,
+            "reservation": 31
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 17,
+            "reservation": 32
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 17,
+            "reservation": 32
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 18,
+            "reservation": 33
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 18,
+            "reservation": 33
+          },
+          {
+            "attempt_number": 1,
+            "event": "reservation",
+            "query_index": 19,
+            "reservation": 34
+          },
+          {
+            "attempt_number": 1,
+            "event": "response",
+            "query_index": 19,
+            "reservation": 34
+          }
+        ],
+        "elapsed_seconds": 141.4186736440024,
+        "failed_dispatch_billing": "unknown",
+        "format_error_responses": 0,
+        "known_cost_subtotal_usd": 0.05220589,
+        "logical_model_queries": 19,
+        "own_dispatch_counters": {
+          "errors": 6,
+          "reservations": 25,
+          "responses": 19
+        },
+        "physical_gate_counters": {
+          "after": {
+            "errors": 6,
+            "reservations": 34,
+            "responses": 28
+          },
+          "attribution": "shared concurrent snapshots; NOT own dispatch counts",
+          "before": {
+            "errors": 0,
+            "reservations": 9,
+            "responses": 9
+          },
+          "delta": {
+            "errors": 6,
+            "reservations": 25,
+            "responses": 19
+          }
+        },
+        "pilot_dispatch_counters": {
+          "errors": 6,
+          "reservations": 25,
+          "responses": 19
+        },
+        "provider_responses_recorded": 19,
+        "quota_clock_events": [],
+        "response_accounting_complete": true,
+        "responses": [
+          {
+            "cost_known": true,
+            "cost_usd": 0.009105199999999999,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": null,
+              "completion_tokens": 149,
+              "prompt_tokens": 29109,
+              "reasoning_tokens": null,
+              "total_tokens": 29258
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.00226669,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 26103,
+              "completion_tokens": 148,
+              "prompt_tokens": 29815,
+              "reasoning_tokens": null,
+              "total_tokens": 29963
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.0025509699999999996,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 26099,
+              "completion_tokens": 232,
+              "prompt_tokens": 30059,
+              "reasoning_tokens": null,
+              "total_tokens": 30291
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.0022904,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 28110,
+              "completion_tokens": 263,
+              "prompt_tokens": 30742,
+              "reasoning_tokens": null,
+              "total_tokens": 31005
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.00213789,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 28113,
+              "completion_tokens": 120,
+              "prompt_tokens": 31428,
+              "reasoning_tokens": null,
+              "total_tokens": 31548
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.00204137,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 28109,
+              "completion_tokens": 50,
+              "prompt_tokens": 31686,
+              "reasoning_tokens": null,
+              "total_tokens": 31736
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.0022063,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 30130,
+              "completion_tokens": 190,
+              "prompt_tokens": 32888,
+              "reasoning_tokens": null,
+              "total_tokens": 33078
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.00263728,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 30126,
+              "completion_tokens": 322,
+              "prompt_tokens": 33221,
+              "reasoning_tokens": null,
+              "total_tokens": 33543
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.0025245099999999998,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 32147,
+              "completion_tokens": 355,
+              "prompt_tokens": 34389,
+              "reasoning_tokens": null,
+              "total_tokens": 34744
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.00222444,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 32148,
+              "completion_tokens": 168,
+              "prompt_tokens": 34948,
+              "reasoning_tokens": null,
+              "total_tokens": 35116
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.00279002,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 32144,
+              "completion_tokens": 359,
+              "prompt_tokens": 35238,
+              "reasoning_tokens": null,
+              "total_tokens": 35597
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.00313232,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 32144,
+              "completion_tokens": 428,
+              "prompt_tokens": 35804,
+              "reasoning_tokens": null,
+              "total_tokens": 36232
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.00264712,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 34154,
+              "completion_tokens": 385,
+              "prompt_tokens": 36354,
+              "reasoning_tokens": null,
+              "total_tokens": 36739
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.0026050899999999996,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 34173,
+              "completion_tokens": 175,
+              "prompt_tokens": 37981,
+              "reasoning_tokens": null,
+              "total_tokens": 38156
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.0021326599999999998,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 36182,
+              "completion_tokens": 149,
+              "prompt_tokens": 38431,
+              "reasoning_tokens": null,
+              "total_tokens": 38580
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.0023536499999999997,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 36185,
+              "completion_tokens": 153,
+              "prompt_tokens": 39137,
+              "reasoning_tokens": null,
+              "total_tokens": 39290
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.0021297,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 36180,
+              "completion_tokens": 33,
+              "prompt_tokens": 39386,
+              "reasoning_tokens": null,
+              "total_tokens": 39419
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.00218981,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 36177,
+              "completion_tokens": 17,
+              "prompt_tokens": 39717,
+              "reasoning_tokens": null,
+              "total_tokens": 39734
+            }
+          },
+          {
+            "cost_known": true,
+            "cost_usd": 0.0022404699999999996,
+            "format_error": false,
+            "free_tier_eligible": null,
+            "role": "assistant",
+            "usage": {
+              "cached_tokens": 36169,
+              "completion_tokens": 31,
+              "prompt_tokens": 39762,
+              "reasoning_tokens": null,
+              "total_tokens": 39793
+            }
+          }
+        ],
+        "sdk_dispatch_reservations": null,
+        "usage": {
+          "cached_tokens": null,
+          "completion_tokens": 3727,
+          "prompt_tokens": 660095,
+          "reasoning_tokens": null,
+          "total_tokens": 663822
+        }
+      },
+      "artifact_hashes": {
+        "accounting.json": {
+          "bytes": 14090,
+          "sha256": "3101afea8fe84ae96531fc36491e11868a1a855ba23e92bc49cf6149e478f581"
+        },
+        "checkpoint.json": {
+          "bytes": 3131,
+          "sha256": "2a93be3a1db349ab721903d19f226b9512b9a0eb00e95c394a76398023daf193"
+        },
+        "checks.json": {
+          "bytes": 481,
+          "sha256": "e5501219da70643fac61a1ae5a678a148aae4824459cbcb21ca28587cd7838c0"
+        },
+        "clock-events.json": {
+          "bytes": 3,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        "dispatch-checkpoint.json": {
+          "bytes": 6112,
+          "sha256": "97099d8186a20a89bfc4fa767c629645a05da724acc99d65059fb6a310da9dad"
+        },
+        "dispatch-events.json": {
+          "bytes": 5452,
+          "sha256": "3d1720210edd48a614fe405a05d7ba948673ce179d5942377694761ca752c70a"
+        },
+        "effective-model-config.json": {
+          "bytes": 2312,
+          "sha256": "f04cc3494b7eff472f4dd173a8155c5eb5bfe75a60e4da451c92cf8ceb03ba1d"
+        },
+        "repair.traj.json": {
+          "bytes": 667822,
+          "sha256": "90190f7945bdd7fd3c55fe0401cdb387a06a68b49cf40d78f999b928de0a0f5f"
+        },
+        "result.json": {
+          "bytes": 19801,
+          "sha256": "4fd8f77c03e406037e9db91a796f0ccc8bfa49e27ded572431873c3e1a5097e5"
+        },
+        "submitted.patch": {
+          "bytes": 796,
+          "sha256": "0dd1d3e0cb2c11d0b5867a326ceb16a642b93b2108740a9764194b3038bdfbbc"
+        }
+      },
+      "assessment": "native submission only; no semantic oracle or status promotion",
+      "campaign_stop_required": false,
+      "changed": true,
+      "checks": [
+        {
+          "image_id": "sha256:6bcd1fe581af0796691ac3527b940d43e5e1bfd6539adeecebb12f3e4b25dc2c",
+          "kind": "local_image",
+          "succeeded": true
+        },
+        {
+          "A_applied": true,
+          "A_sha256": "2de5c2dfde88c4b0a82e5d3d5279878f21f29d2ce8a5ce4e8faca926731ef08e",
+          "base_commit": "a64cf2d5476e7bbda099b34c40b7be1880dbd39a",
+          "clean_base": true,
+          "kind": "restore_A",
+          "succeeded": true
+        },
+        {
+          "kind": "cleanup",
+          "succeeded": true,
+          "synchronous": true
+        }
+      ],
+      "failure_code": null,
+      "failure_scope": null,
+      "fallback_reason": null,
+      "finalization_errors": [],
+      "history_normalization": {
+        "historical_commands_replayed": false,
+        "original_message_count": 128,
+        "stripped_message_count": 2,
+        "stripped_model_response_count": 1,
+        "terminal_assistant_index": 126,
+        "terminal_batch_observations_not_saved": true,
+        "terminal_batch_saved_observation_count": 0,
+        "terminal_batch_tool_count": 1,
+        "working_prefix_message_count": 126
+      },
+      "image_id": "sha256:6bcd1fe581af0796691ac3527b940d43e5e1bfd6539adeecebb12f3e4b25dc2c",
+      "input_hashes": {
+        "A.patch": {
+          "bytes": 796,
+          "sha256": "2de5c2dfde88c4b0a82e5d3d5279878f21f29d2ce8a5ce4e8faca926731ef08e"
+        },
+        "evidence.json": {
+          "bytes": 4679,
+          "sha256": "8118170f22554357014f6b154681f3d3e488b063ab6bf205c36d83b0a3ff6724"
+        },
+        "native-config.json": {
+          "bytes": 7967,
+          "sha256": "80aeecb51f385f287074e5b068ab9e613227428688fd64be7245fe033667c39a"
+        },
+        "original.traj.json": {
+          "bytes": 507400,
+          "sha256": "6491eb99de132c990850e8a42716862aa8e1d0a080a312b6ec73f78dcccee2ec"
+        },
+        "prediction.json": {
+          "bytes": 936,
+          "sha256": "6d54e7fdf65da8443e5d86d6c611de097512412344d57be80a0f599ac6733446"
+        },
+        "task.json": {
+          "bytes": 1941,
+          "sha256": "cb41783da3b593e6e0ead0b5443f2f8216da7be9bd59227cfb8c06c9d5382613"
+        }
+      },
+      "instance_id": "pydata__xarray-4094",
+      "native_status": "Submitted",
+      "query_limit": 30,
+      "runtime_error": null,
+      "selected_patch": "diff --git a/xarray/core/dataarray.py b/xarray/core/dataarray.py\nindex b0df8749..32cbb544 100644\n--- a/xarray/core/dataarray.py\n+++ b/xarray/core/dataarray.py\n@@ -1961,7 +1961,14 @@ class DataArray(AbstractArray, DataWithCoords):\n         # pull variables out of datarray\n         data_dict = {}\n         for k in variables:\n-            data_dict[k] = self.sel({variable_dim: k}).squeeze(drop=True)\n+            sub = self.sel({variable_dim: k})\n+            if dim in sub.dims:\n+                sub = sub.squeeze(drop=True)\n+            if dim in sub.coords:\n+                sub = sub.drop_vars(dim)\n+            if variable_dim in sub.coords:\n+                sub = sub.drop_vars(variable_dim)\n+            data_dict[k] = sub\n \n         # unstacked dataset\n         return Dataset(data_dict)\n",
+      "status": "submitted_B"
+    },
+    "routing_reason": "accepted_for_repair",
+    "selected": "B",
+    "selected_patch_sha256": "0dd1d3e0cb2c11d0b5867a326ceb16a642b93b2108740a9764194b3038bdfbbc"
+  }
+]

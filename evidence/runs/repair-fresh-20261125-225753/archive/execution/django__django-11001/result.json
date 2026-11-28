@@ -1,0 +1,585 @@
+{
+  "A_sha256": "106a0c302505403aceb78c860fc0f02085f5cd27de5c472163b7192c6105dfe3",
+  "accounting": {
+    "accounting_error": null,
+    "actual_eligibility": "unknown",
+    "actual_usage_priced_cost_usd": 0.08259709,
+    "assistant_responses": 28,
+    "billable_retries": null,
+    "billable_retries_reconciled": false,
+    "billing_cost_usd": null,
+    "billing_note": "calculated response pricing, not a reconciled invoice; unknown response costs and failed dispatch billing remain unknown; no cross-process $100 hard guard",
+    "cost_known": true,
+    "cost_usd": 0.08259709,
+    "dispatch_event_attribution": "this model's own durable reservation-linked adapter events; shared-ledger deltas are separate; not HTTP request counts or invoice charges",
+    "elapsed_seconds": 1006.1562840039987,
+    "failed_dispatch_billing": "unknown; not discounted by cache scenarios",
+    "format_error_responses": 0,
+    "known_cost_subtotal_usd": 0.08259709,
+    "logical_model_queries": 28,
+    "physical_gate_counters": {
+      "after": {
+        "errors": 70,
+        "reservations": 116,
+        "responses": 46
+      },
+      "attribution": "shared concurrent ledger deltas may include other callers; not pilot-only dispatch counts",
+      "before": {
+        "errors": 9,
+        "reservations": 27,
+        "responses": 18
+      },
+      "delta": {
+        "errors": 61,
+        "reservations": 89,
+        "responses": 28
+      }
+    },
+    "pilot_dispatch_counters": {
+      "errors": 61,
+      "reservations": 89,
+      "responses": 28
+    },
+    "pricing": null,
+    "pricing_source": "native_mini_litellm_response_pricing",
+    "provider_responses_recorded": 28,
+    "quota_clock_summary": {
+      "attribution": "this model's own quota clock events; not shared-ledger or provider counts",
+      "errors": 0,
+      "recoveries": 0,
+      "telemetry_complete": true
+    },
+    "response_accounting_complete": true,
+    "responses": [
+      {
+        "cost_known": true,
+        "cost_usd": 0.0009941,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": null,
+          "completion_tokens": 119,
+          "prompt_tokens": 2322,
+          "reasoning_tokens": 101,
+          "total_tokens": 2441
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.0011034,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": null,
+          "completion_tokens": 69,
+          "prompt_tokens": 3103,
+          "reasoning_tokens": 40,
+          "total_tokens": 3172
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.0013057,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": null,
+          "completion_tokens": 91,
+          "prompt_tokens": 3594,
+          "reasoning_tokens": 29,
+          "total_tokens": 3685
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.002157,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": null,
+          "completion_tokens": 321,
+          "prompt_tokens": 4515,
+          "reasoning_tokens": 246,
+          "total_tokens": 4836
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.0020387,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 2600,
+          "completion_tokens": 464,
+          "prompt_tokens": 5269,
+          "reasoning_tokens": 269,
+          "total_tokens": 5733
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.0031666800000000003,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 2696,
+          "completion_tokens": 819,
+          "prompt_tokens": 6157,
+          "reasoning_tokens": 656,
+          "total_tokens": 6976
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.0030556999999999997,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": null,
+          "completion_tokens": 317,
+          "prompt_tokens": 7544,
+          "reasoning_tokens": 59,
+          "total_tokens": 7861
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00242864,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 2798,
+          "completion_tokens": 302,
+          "prompt_tokens": 8097,
+          "reasoning_tokens": 29,
+          "total_tokens": 8399
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00205572,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 5624,
+          "completion_tokens": 384,
+          "prompt_tokens": 8714,
+          "reasoning_tokens": 52,
+          "total_tokens": 9098
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00151488,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 5676,
+          "completion_tokens": 87,
+          "prompt_tokens": 9433,
+          "reasoning_tokens": 62,
+          "total_tokens": 9520
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00184153,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 5591,
+          "completion_tokens": 52,
+          "prompt_tokens": 10737,
+          "reasoning_tokens": 27,
+          "total_tokens": 10789
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00285395,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 8275,
+          "completion_tokens": 638,
+          "prompt_tokens": 11644,
+          "reasoning_tokens": 595,
+          "total_tokens": 12282
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00344466,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 8372,
+          "completion_tokens": 741,
+          "prompt_tokens": 12842,
+          "reasoning_tokens": 472,
+          "total_tokens": 13583
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00292775,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 8435,
+          "completion_tokens": 401,
+          "prompt_tokens": 14009,
+          "reasoning_tokens": 51,
+          "total_tokens": 14410
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.0031231,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 11290,
+          "completion_tokens": 694,
+          "prompt_tokens": 14788,
+          "reasoning_tokens": 328,
+          "total_tokens": 15482
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00287994,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 11398,
+          "completion_tokens": 447,
+          "prompt_tokens": 16133,
+          "reasoning_tokens": 78,
+          "total_tokens": 16580
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00277349,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 14063,
+          "completion_tokens": 518,
+          "prompt_tokens": 17585,
+          "reasoning_tokens": 436,
+          "total_tokens": 18103
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00483048,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 14086,
+          "completion_tokens": 1179,
+          "prompt_tokens": 18954,
+          "reasoning_tokens": 729,
+          "total_tokens": 20133
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00266919,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 17043,
+          "completion_tokens": 399,
+          "prompt_tokens": 20911,
+          "reasoning_tokens": 58,
+          "total_tokens": 21310
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.0041816200000000005,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 17064,
+          "completion_tokens": 922,
+          "prompt_tokens": 21613,
+          "reasoning_tokens": 596,
+          "total_tokens": 22535
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00232811,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 19967,
+          "completion_tokens": 320,
+          "prompt_tokens": 23064,
+          "reasoning_tokens": 241,
+          "total_tokens": 23384
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00488056,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 19942,
+          "completion_tokens": 1246,
+          "prompt_tokens": 23833,
+          "reasoning_tokens": 898,
+          "total_tokens": 25079
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.0032718599999999997,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 19842,
+          "completion_tokens": 393,
+          "prompt_tokens": 25489,
+          "reasoning_tokens": 78,
+          "total_tokens": 25882
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00359006,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 22712,
+          "completion_tokens": 749,
+          "prompt_tokens": 26166,
+          "reasoning_tokens": 417,
+          "total_tokens": 26915
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.0040414100000000005,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 22757,
+          "completion_tokens": 791,
+          "prompt_tokens": 27361,
+          "reasoning_tokens": 458,
+          "total_tokens": 28152
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.0051230600000000005,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 25562,
+          "completion_tokens": 1388,
+          "prompt_tokens": 28516,
+          "reasoning_tokens": 695,
+          "total_tokens": 29904
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00407363,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 27881,
+          "completion_tokens": 941,
+          "prompt_tokens": 30830,
+          "reasoning_tokens": 230,
+          "total_tokens": 31771
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.00394217,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 27749,
+          "completion_tokens": 707,
+          "prompt_tokens": 32223,
+          "reasoning_tokens": 80,
+          "total_tokens": 32930
+        }
+      }
+    ],
+    "sdk_dispatch_reservations": null,
+    "task_budget_summary": {
+      "finalization_slots": 3,
+      "inspection_phase_queries": 27,
+      "invalid_submission_attempts": 0,
+      "logical_queries_remaining": 2,
+      "logical_queries_used": 28,
+      "logical_query_limit": 30,
+      "note": "Unspent task queries are not transferable; logical limits do not cap SDK retries.",
+      "submission_only_phase_queries": 1,
+      "termination_scope": "task",
+      "unspent_queries_transferable": false
+    },
+    "usage": {
+      "cached_tokens": null,
+      "completion_tokens": 15499,
+      "prompt_tokens": 435446,
+      "reasoning_tokens": 8010,
+      "total_tokens": 450945
+    }
+  },
+  "accounting_error": null,
+  "campaign_stop_required": false,
+  "candidate": {
+    "assertion_marker": "PILOT_ASSERTION_V1",
+    "citation": {
+      "evidence": "    def get_extra_select(self, order_by, select):\n        extra_select = []\n        if self.query.distinct and not self.query.distinct_fields:\n            select_sql = [t[1] for t in select]\n            for expr, (sql, params, is_ref) in order_by:\n                without_ordering = self.ordering_parts.search(sql).group(1)\n                if not is_ref and (without_ordering, params) not in select_sql:\n                    extra_select.append((expr, (without_ordering, params), None))\n        return extra_select",
+      "lines": "365-373",
+      "path": "django/db/models/sql/compiler.py"
+    },
+    "decision": "candidate",
+    "explanation": "On patched A, get_extra_select still uses self.ordering_parts.search(sql) on multiline SQL without converting it to one line, causing ordering parts extraction to be incorrect for multiline RawSQL expressions when distinct=True.",
+    "script": "import django\nfrom django.conf import settings\nif not settings.configured:\n    settings.configure(\n        DATABASES={\n            \"default\": {\n                \"ENGINE\": \"django.db.backends.sqlite3\",\n                \"NAME\": \":memory:\",\n            }\n        },\n        INSTALLED_APPS=[\"django.contrib.contenttypes\"]\n    )\ndjango.setup()\n\nfrom django.db import connection, models\nfrom django.db.models.expressions import RawSQL\n\nclass Item(models.Model):\n    status = models.CharField(max_length=20)\n    class Meta:\n        app_label = \"test_app\"\n\nwith connection.schema_editor() as schema_editor:\n    schema_editor.create_model(Item)\n\nqs = Item.objects.distinct().order_by(\n    RawSQL(\"\\n        case when status = \\x27a\\x27\\n             then 2 else 1 end\", []).desc()\n)\n\ncompiler = qs.query.get_compiler(connection=connection)\ncompiler.pre_sql_setup()\norder_by = compiler.get_order_by()\nextra_select = compiler.get_extra_select(order_by, compiler.select)\nobserved = extra_select[0][1][0]\nassert not observed.strip().startswith(\"then\"), \"PILOT_ASSERTION_V1\"\n",
+    "semantic_assessment": "model_assessed",
+    "stop_reason": "candidate_submitted",
+    "submission_query_index": 28
+  },
+  "failure_code": null,
+  "failure_replay_index": null,
+  "failure_scope": null,
+  "failure_stage": null,
+  "finalization_errors": [],
+  "gate": {
+    "action": "keep_A",
+    "repair_authorized": false,
+    "semantic_assessment": "model_assessed",
+    "status": "untrusted_reproduced_candidate",
+    "structural_gate_passed": true,
+    "trusted_semantic_oracle": false
+  },
+  "image_id": "sha256:68c61032db48a5eef2175532d3555e20acdd426aa5b426ba3acfe34a0ddd83b7",
+  "instance_id": "django__django-11001",
+  "quota_clock_error": null,
+  "rejection_reason": null,
+  "replays": [
+    {
+      "citation_check": {
+        "evidence_found": true,
+        "lines": "365-373",
+        "path": "django/db/models/sql/compiler.py",
+        "reason_code": "citation_matched",
+        "semantic_assessment": "model_assessed"
+      },
+      "command_completed": true,
+      "containment_source": "command_completed",
+      "elapsed_seconds": 0.459544277000532,
+      "exception_info": null,
+      "extra": {
+        "command_index": 3,
+        "elapsed_seconds": 0.459544277000532,
+        "health_consecutive_empty_negative": 0,
+        "validation_accepted": false
+      },
+      "health_reason_code": null,
+      "image_id": "sha256:68c61032db48a5eef2175532d3555e20acdd426aa5b426ba3acfe34a0ddd83b7",
+      "output": "Traceback (most recent call last):\n  File \"/tmp/pilot-repro.py\", line 35, in <module>\n    assert not observed.strip().startswith(\"then\"), \"PILOT_ASSERTION_V1\"\nAssertionError: PILOT_ASSERTION_V1\n",
+      "output_truncated": false,
+      "reason_code": "container_command_error",
+      "replay_index": 1,
+      "replay_status": "reproduced_candidate",
+      "restore_id": "review-pilot-67cff0dec72345599bf327dbc8512eed",
+      "returncode": 1,
+      "script_sha256": "ff917c5cfd6cc139b28b52525a67413dd39442ce255bb959fde12b421177bcc6",
+      "script_unchanged": true,
+      "setup_errors": false,
+      "status": "reproduced_candidate"
+    },
+    {
+      "citation_check": {
+        "evidence_found": true,
+        "lines": "365-373",
+        "path": "django/db/models/sql/compiler.py",
+        "reason_code": "citation_matched",
+        "semantic_assessment": "model_assessed"
+      },
+      "command_completed": true,
+      "containment_source": "command_completed",
+      "elapsed_seconds": 0.3903201369976159,
+      "exception_info": null,
+      "extra": {
+        "command_index": 3,
+        "elapsed_seconds": 0.3903201369976159,
+        "health_consecutive_empty_negative": 0,
+        "validation_accepted": false
+      },
+      "health_reason_code": null,
+      "image_id": "sha256:68c61032db48a5eef2175532d3555e20acdd426aa5b426ba3acfe34a0ddd83b7",
+      "output": "Traceback (most recent call last):\n  File \"/tmp/pilot-repro.py\", line 35, in <module>\n    assert not observed.strip().startswith(\"then\"), \"PILOT_ASSERTION_V1\"\nAssertionError: PILOT_ASSERTION_V1\n",
+      "output_truncated": false,
+      "reason_code": "container_command_error",
+      "replay_index": 2,
+      "replay_status": "reproduced_candidate",
+      "restore_id": "review-pilot-bdb37ee186ae40edaa61dd1758511ea6",
+      "returncode": 1,
+      "script_sha256": "ff917c5cfd6cc139b28b52525a67413dd39442ce255bb959fde12b421177bcc6",
+      "script_unchanged": true,
+      "setup_errors": false,
+      "status": "reproduced_candidate"
+    }
+  ],
+  "review_stop_reason": "candidate_submitted",
+  "runtime_error": null,
+  "stop_reason": "candidate_submitted",
+  "submission_query_index": 28,
+  "submission_stop_reason": "candidate_submitted",
+  "task_budget_summary": {
+    "finalization_slots": 3,
+    "inspection_phase_queries": 27,
+    "invalid_submission_attempts": 0,
+    "logical_queries_remaining": 2,
+    "logical_queries_used": 28,
+    "logical_query_limit": 30,
+    "note": "Unspent task queries are not transferable; logical limits do not cap SDK retries.",
+    "submission_only_phase_queries": 1,
+    "termination_scope": "task",
+    "unspent_queries_transferable": false
+  },
+  "unsubmitted_probe_status": "not_assessed"
+}

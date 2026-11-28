@@ -1,0 +1,7 @@
+2026-11-22 21:02:24,846 - minisweagent - INFO - Loading dataset /mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/prepared/c, split test...
+2026-11-22 21:02:25,238 - minisweagent - INFO - Instance filter: 2 -> 1 instances
+2026-11-22 21:02:25,240 - minisweagent - INFO - Running on 1 instances...
+2026-11-22 21:02:25,242 - minisweagent - INFO - Building agent config from specs: ['/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/config/complete.yaml']
+2026-11-22 21:03:36,354 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-0db7ddee -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.pydata_1776_xarray-4094:latest sleep 48h
+2026-11-22 21:05:48,559 - minisweagent.environment - INFO - Started container minisweagent-0db7ddee with ID 2b3958b2b908c19acd9d36a24dde718537ecb0db30932c84fee4daefd16141ff
+2026-11-22 21:11:36,223 - minisweagent - INFO - Saved trajectory to '/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/c-missing-001/pydata__xarray-4094/pydata__xarray-4094.traj.json'

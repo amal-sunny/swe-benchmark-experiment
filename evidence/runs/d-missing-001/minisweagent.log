@@ -1,0 +1,7 @@
+2026-11-22 21:08:56,923 - minisweagent - INFO - Loading dataset /mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/prepared/d, split test...
+2026-11-22 21:08:57,686 - minisweagent - INFO - Instance filter: 2 -> 1 instances
+2026-11-22 21:08:57,688 - minisweagent - INFO - Running on 1 instances...
+2026-11-22 21:08:57,689 - minisweagent - INFO - Building agent config from specs: ['/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/config/complete.yaml']
+2026-11-22 21:09:30,449 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-1f76ce16 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-12907:latest sleep 48h
+2026-11-22 21:10:10,415 - minisweagent.environment - INFO - Started container minisweagent-1f76ce16 with ID a50c45765a99711ad3734c2217fb2986606c913926bcdda498f2332f2ac24bc8
+2026-11-22 21:14:55,636 - minisweagent - INFO - Saved trajectory to '/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/d-missing-001/astropy__astropy-12907/astropy__astropy-12907.traj.json'

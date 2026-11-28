@@ -1,0 +1,12 @@
+{
+  "scikit-learn__scikit-learn-12471": {
+    "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+    "instance_id": "scikit-learn__scikit-learn-12471",
+    "model_patch": "diff --git a/sklearn/preprocessing/_encoders.py b/sklearn/preprocessing/_encoders.py\nindex 1e05aba59..b0e81332a 100755\n--- a/sklearn/preprocessing/_encoders.py\n+++ b/sklearn/preprocessing/_encoders.py\n@@ -110,6 +110,8 @@ class _BaseEncoder(BaseEstimator, TransformerMixin):\n                     # continue `The rows are marked `X_mask` and will be\n                     # removed later.\n                     X_mask[:, i] = valid_mask\n+                    if Xi.dtype.kind in ('U', 'S'):\n+                        Xi = Xi.astype(object)\n                     Xi = Xi.copy()\n                     Xi[~valid_mask] = self.categories_[i][0]\n             _, encoded = _encode(Xi, self.categories_[i], encode=True)\n"
+  },
+  "psf__requests-1963": {
+    "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+    "instance_id": "psf__requests-1963",
+    "model_patch": "diff --git a/requests/sessions.py b/requests/sessions.py\nindex 425db22..6c9f2de 100755\n--- a/requests/sessions.py\n+++ b/requests/sessions.py\n@@ -180,6 +180,7 @@ class SessionRedirectMixin(object):\n \n             extract_cookies_to_jar(self.cookies, prepared_request, resp.raw)\n \n+            req = prepared_request\n             i += 1\n             yield resp\n \n"
+  }
+}

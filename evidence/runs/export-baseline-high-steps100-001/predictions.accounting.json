@@ -1,0 +1,181 @@
+{
+  "accounting_note": "Unknown cost is not zero or verified free. Dispatch reservations live in shared quota ledgers; logical calls are not reservations. Provider billing/grading are separate.",
+  "actual_eligibility": "unknown",
+  "cohort_sha256": "27a6ed9416670e5570ee266b90df519586103c4e5279a5b3ca29a10b1ac59ec9",
+  "cost_known": true,
+  "cost_usd": 1.20039221,
+  "declared_eligibility": "operator-assumed free tier only; no paid fallback",
+  "denominator": 10,
+  "known_cost_subtotal_usd": 1.20039221,
+  "logical_model_calls": 396,
+  "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+  "overall_budget_enforced_across_processes": false,
+  "overall_budget_usd": 100,
+  "profile_sha256": "339fac340244349d08e0294927caa38459f8171a82b35814c12a9418a38b3247",
+  "schema": 1,
+  "sdk_dispatch_reservations": null,
+  "sources": [
+    {
+      "path": "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/a-baseline-high-steps100-001/preds.json",
+      "sha256": "7fc505ab0dd9c4245c57c082b8bf344b5179bbb3c3abf5c1d5f42bb0400f922d"
+    },
+    {
+      "path": "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/b-baseline-high-steps100-001/preds.json",
+      "sha256": "72f9cb025b45f06b26989b2844c84c5243a49ead68b09dd89d06b417f2298b9d"
+    },
+    {
+      "path": "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/c-baseline-high-steps100-001/preds.json",
+      "sha256": "616b76c1d7da72bbec97ff1eec48beb37a75c49834ee5ac0e94570e0f63abc26"
+    },
+    {
+      "path": "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/d-baseline-high-steps100-001/preds.json",
+      "sha256": "255a99c61842e01411a883c88882a8b73b317f7ec043774511f9691c56c55229"
+    },
+    {
+      "path": "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/e-baseline-high-steps100-001/preds.json",
+      "sha256": "7695fe93a9508c2f8b14c39a1e2c31af7ca38a737d76c4830673ed1b4c77d1a0"
+    }
+  ],
+  "tasks": {
+    "astropy__astropy-12907": {
+      "actual_eligibility": "unknown",
+      "assistant_responses": 29,
+      "cost_known": true,
+      "cost_usd": 0.09022324,
+      "exit_status": "Submitted",
+      "known_cost_subtotal_usd": 0.09022324,
+      "logical_model_calls": 29,
+      "patch_nonempty": true,
+      "prediction_present": true,
+      "provider_responses": 29,
+      "sdk_dispatch_reservations": null,
+      "trajectory_sha256": "b3404d180c3cb24fafef49f5d7f7c7d29ad2c2cf98077dd6a336eb91d0c2c19a"
+    },
+    "django__django-11001": {
+      "actual_eligibility": "unknown",
+      "assistant_responses": 28,
+      "cost_known": true,
+      "cost_usd": 0.0606392,
+      "exit_status": "Submitted",
+      "known_cost_subtotal_usd": 0.0606392,
+      "logical_model_calls": 28,
+      "patch_nonempty": true,
+      "prediction_present": true,
+      "provider_responses": 28,
+      "sdk_dispatch_reservations": null,
+      "trajectory_sha256": "79b0fb4bba857a709f3277c749ffb7221ea54c6811b3939185b00036cd0f6117"
+    },
+    "django__django-11999": {
+      "actual_eligibility": "unknown",
+      "assistant_responses": 53,
+      "cost_known": true,
+      "cost_usd": 0.21760482,
+      "exit_status": "Submitted",
+      "known_cost_subtotal_usd": 0.21760482,
+      "logical_model_calls": 53,
+      "patch_nonempty": true,
+      "prediction_present": true,
+      "provider_responses": 53,
+      "sdk_dispatch_reservations": null,
+      "trajectory_sha256": "04c30b1945dba16f50b9a675d4721425ca4aeb99a07642d3c3a4839dbc4fe59e"
+    },
+    "psf__requests-1963": {
+      "actual_eligibility": "unknown",
+      "assistant_responses": 37,
+      "cost_known": true,
+      "cost_usd": 0.10588754,
+      "exit_status": "Submitted",
+      "known_cost_subtotal_usd": 0.10588754,
+      "logical_model_calls": 37,
+      "patch_nonempty": true,
+      "prediction_present": true,
+      "provider_responses": 37,
+      "sdk_dispatch_reservations": null,
+      "trajectory_sha256": "98c2310766306de2b58a1d21a7dbcaa76622dd19fbe42e982e3d3b3ee40dc52c"
+    },
+    "pydata__xarray-4094": {
+      "actual_eligibility": "unknown",
+      "assistant_responses": 44,
+      "cost_known": true,
+      "cost_usd": 0.12024109999999999,
+      "exit_status": "Submitted",
+      "known_cost_subtotal_usd": 0.12024109999999999,
+      "logical_model_calls": 44,
+      "patch_nonempty": true,
+      "prediction_present": true,
+      "provider_responses": 44,
+      "sdk_dispatch_reservations": null,
+      "trajectory_sha256": "54334dea1e47f54968f924cc6caa677c2f504877491c296f713537f236f279e1"
+    },
+    "pytest-dev__pytest-7168": {
+      "actual_eligibility": "unknown",
+      "assistant_responses": 34,
+      "cost_known": true,
+      "cost_usd": 0.1028888,
+      "exit_status": "Submitted",
+      "known_cost_subtotal_usd": 0.1028888,
+      "logical_model_calls": 34,
+      "patch_nonempty": true,
+      "prediction_present": true,
+      "provider_responses": 34,
+      "sdk_dispatch_reservations": null,
+      "trajectory_sha256": "09356b066e6135b4889a5377d6e6033a9337e08cf4e6197d998ee4e717a08b41"
+    },
+    "scikit-learn__scikit-learn-12471": {
+      "actual_eligibility": "unknown",
+      "assistant_responses": 34,
+      "cost_known": true,
+      "cost_usd": 0.09353568,
+      "exit_status": "Submitted",
+      "known_cost_subtotal_usd": 0.09353568,
+      "logical_model_calls": 34,
+      "patch_nonempty": true,
+      "prediction_present": true,
+      "provider_responses": 34,
+      "sdk_dispatch_reservations": null,
+      "trajectory_sha256": "b893524a3d37b917f0bcf14a10372338e52a12050f98e30d129f82347b96c4e1"
+    },
+    "scikit-learn__scikit-learn-13142": {
+      "actual_eligibility": "unknown",
+      "assistant_responses": 34,
+      "cost_known": true,
+      "cost_usd": 0.09755754,
+      "exit_status": "Submitted",
+      "known_cost_subtotal_usd": 0.09755754,
+      "logical_model_calls": 34,
+      "patch_nonempty": true,
+      "prediction_present": true,
+      "provider_responses": 34,
+      "sdk_dispatch_reservations": null,
+      "trajectory_sha256": "4767ed56a9f04f6ef6798173ad4f76c6500663a75cf5904686218a6b01fc78eb"
+    },
+    "sympy__sympy-14396": {
+      "actual_eligibility": "unknown",
+      "assistant_responses": 51,
+      "cost_known": true,
+      "cost_usd": 0.16966409999999998,
+      "exit_status": "Submitted",
+      "known_cost_subtotal_usd": 0.16966409999999998,
+      "logical_model_calls": 51,
+      "patch_nonempty": true,
+      "prediction_present": true,
+      "provider_responses": 51,
+      "sdk_dispatch_reservations": null,
+      "trajectory_sha256": "ef44a938c2e0dbb3d59e5a8fee5a9da8b183812327484a33cbe8235102ea86d9"
+    },
+    "sympy__sympy-18621": {
+      "actual_eligibility": "unknown",
+      "assistant_responses": 52,
+      "cost_known": true,
+      "cost_usd": 0.14215019,
+      "exit_status": "Submitted",
+      "known_cost_subtotal_usd": 0.14215019,
+      "logical_model_calls": 52,
+      "patch_nonempty": true,
+      "prediction_present": true,
+      "provider_responses": 52,
+      "sdk_dispatch_reservations": null,
+      "trajectory_sha256": "5807018b5253d331dcc2390aa046e21a9e3cb659f9d3dc35810dee08b0e317cb"
+    }
+  }
+}

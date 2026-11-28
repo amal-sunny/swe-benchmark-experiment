@@ -1,0 +1,38 @@
+{
+    "total_instances": 2,
+    "submitted_instances": 2,
+    "completed_instances": 2,
+    "resolved_instances": 1,
+    "unresolved_instances": 1,
+    "infra_failure_instances": 0,
+    "ambiguous_failure_instances": 0,
+    "empty_patch_instances": 0,
+    "error_instances": 0,
+    "completed_ids": [
+        "django__django-11001",
+        "pydata__xarray-4094"
+    ],
+    "incomplete_ids": [],
+    "empty_patch_ids": [],
+    "submitted_ids": [
+        "django__django-11001",
+        "pydata__xarray-4094"
+    ],
+    "resolved_ids": [
+        "django__django-11001"
+    ],
+    "unresolved_ids": [
+        "pydata__xarray-4094"
+    ],
+    "infra_failure_ids": [],
+    "ambiguous_failure_ids": [],
+    "failure_reasons": {},
+    "error_ids": [],
+    "schema_version": 2,
+    "unstopped_instances": 0,
+    "unstopped_containers": [],
+    "unremoved_images": [
+        "swebench/sweb.eval.x86_64.django_1776_django-11001:latest",
+        "swebench/sweb.eval.x86_64.pydata_1776_xarray-4094:latest"
+    ]
+}

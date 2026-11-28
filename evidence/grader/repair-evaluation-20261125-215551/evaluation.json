@@ -1,0 +1,44 @@
+{
+  "command": [
+    "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/bin/python",
+    "-I",
+    "-B",
+    "-m",
+    "swebench.harness.run_evaluation",
+    "--dataset_name",
+    "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/repair-evaluation-20261125-215551/dataset.jsonl",
+    "--split",
+    "test",
+    "--predictions_path",
+    "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/repair-evaluation-20261125-215551/predictions.jsonl",
+    "--instance_ids",
+    "django__django-11001",
+    "pydata__xarray-4094",
+    "--max_workers",
+    "1",
+    "--run_id",
+    "eval-bd934755840a"
+  ],
+  "cwd": "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/repair-evaluation-20261125-215551/evaluation/eval-bd934755840a",
+  "evaluation_wall_seconds": 95.66884260201186,
+  "harness_commit": "02e7a74ffd0b707aab73d203fe87bdc7c76afc8e",
+  "installed_harness": {
+    "direct_url": {
+      "url": "https://github.com/SWE-bench/SWE-bench.git",
+      "vcs_info": {
+        "commit_id": "02e7a74ffd0b707aab73d203fe87bdc7c76afc8e",
+        "requested_revision": "02e7a74ffd0b707aab73d203fe87bdc7c76afc8e",
+        "vcs": "git"
+      }
+    },
+    "python": [
+      3,
+      12,
+      3
+    ],
+    "version": "5.0.2"
+  },
+  "mode": "execute",
+  "returncode": 0,
+  "run_id": "eval-bd934755840a"
+}

@@ -1,0 +1,41 @@
+{
+  "missing": [
+    {
+      "origin_relative_path": ".runtime/config/complete.yaml",
+      "reason": "complete config unavailable; baseline configure can generate it using pinned Mini"
+    },
+    {
+      "origin_relative_path": "benchmark/{LICENSE,COPYING,NOTICE}",
+      "reason": "no root benchmark license present in source; none invented"
+    },
+    {
+      "origin_relative_path": "runs/c-001/pydata__xarray-4094/pydata__xarray-4094.traj.json",
+      "reason": "expected historical trajectory absent; failed/missing is not zero usage"
+    },
+    {
+      "origin_relative_path": "runs/d-001/astropy__astropy-12907/astropy__astropy-12907.traj.json",
+      "reason": "expected historical trajectory absent; failed/missing is not zero usage"
+    },
+    {
+      "origin_relative_path": "runs/a-baseline-high-steps100-001/run-plan.json",
+      "reason": "original run plan unavailable; cohort shard defines expected trajectories"
+    },
+    {
+      "origin_relative_path": "runs/b-baseline-high-steps100-001/run-plan.json",
+      "reason": "original run plan unavailable; cohort shard defines expected trajectories"
+    },
+    {
+      "origin_relative_path": "runs/c-baseline-high-steps100-001/run-plan.json",
+      "reason": "original run plan unavailable; cohort shard defines expected trajectories"
+    },
+    {
+      "origin_relative_path": "runs/d-baseline-high-steps100-001/run-plan.json",
+      "reason": "original run plan unavailable; cohort shard defines expected trajectories"
+    },
+    {
+      "origin_relative_path": "runs/e-baseline-high-steps100-001/run-plan.json",
+      "reason": "original run plan unavailable; cohort shard defines expected trajectories"
+    }
+  ],
+  "policy": "Absence is not zero usage, zero cost or an empty trajectory. No synthetic evidence files are created."
+}

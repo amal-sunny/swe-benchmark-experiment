@@ -1,0 +1,9 @@
+2026-11-26 19:42:35,973 - minisweagent - INFO - Loading dataset /mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/prepared/e, split test...
+2026-11-26 19:42:36,692 - minisweagent - INFO - Running on 2 instances...
+2026-11-26 19:42:36,693 - minisweagent - INFO - Building agent config from specs: ['/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/config/complete.yaml', 'model.model_kwargs.reasoning_effort=high', 'agent.step_limit=100']
+2026-11-26 19:43:09,791 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-ac42e296 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-12471:latest sleep 48h
+2026-11-26 19:43:10,010 - minisweagent.environment - INFO - Started container minisweagent-ac42e296 with ID 913fdff6102ae048fc5da2f4791f64853e33233ee898fdc247fa3022b25ff08a
+2026-11-26 19:46:34,085 - minisweagent - INFO - Saved trajectory to '/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/e-baseline-high-steps100-001/scikit-learn__scikit-learn-12471/scikit-learn__scikit-learn-12471.traj.json'
+2026-11-26 19:46:34,123 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-7e0aa2c4 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.psf_1776_requests-1963:latest sleep 48h
+2026-11-26 19:46:34,417 - minisweagent.environment - INFO - Started container minisweagent-7e0aa2c4 with ID 99b59580536b2c7e8bab7e82a3924cdbc0983ebd3f632c06768977d73bdffec1
+2026-11-26 19:51:35,626 - minisweagent - INFO - Saved trajectory to '/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/e-baseline-high-steps100-001/psf__requests-1963/psf__requests-1963.traj.json'

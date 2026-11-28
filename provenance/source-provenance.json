@@ -1,0 +1,62 @@
+{
+  "benchmark_commit": "4ab5e10abf057d79add14f525be2057d55dca03b",
+  "cost_scope": "Selected-bundle saved usage/accounting only. Excludes other workspace debugging, operational campaigns and other provider use. Not a $100 invoice reconciliation.",
+  "fresh_reproduction": {
+    "commands_from_repository_root": [
+      "python3 -I -B implementation/legacy/baseline.py configure --output .runtime/config/complete.yaml",
+      "python3 -I -B implementation/legacy/baseline.py prepare --download --prepared-dir .runtime/prepared",
+      "python3 -I -B implementation/legacy/baseline.py run --shard a --step-limit 100 --quota-scope PUBLIC_SCOPE --quota-window PUBLIC_RESET_WINDOW --output runs/new-baseline-a",
+      "python3 -I -B implementation/legacy/research/study.py pilot --prepare --bundle runs/new-review --review-context fresh --reasoning-effort high --max-output-tokens 30000"
+    ],
+    "legacy_root": "implementation/legacy",
+    "notes": "The baseline run command only plans unless --execute is explicitly added. Pilot fresh preparation needs NEW native seeds in the legacy runs layout; exported historical bundles are not runnable substitutes. Review --help for selected-mode policy values before running a new experiment. No actual credentials or quota ledger are exported.",
+    "requirements": "External dependencies, explicit dataset download consent, model credentials supplied at runtime, provider quota, and Docker are needed for NEW experiments; none run by this exporter. Install the vendored Mini 2.4.6 source and original dependency metadata. Historical SDK/LiteLLM versions are not fully pinned."
+  },
+  "frozen_bundle_portability": "Frozen manifests/source-audits retain original absolute paths and original hashes. They are archival evidence and cannot be executed after relocation as-is. Redacted derivatives may not pass original artifact hashes. No frozen identity is rewritten. --verify checks only this export.",
+  "grader_runs": [
+    "eval-001",
+    "repair-evaluation-20261125-215551",
+    "grade-baseline-high-20261126-214154"
+  ],
+  "license_status": "Mini LICENSE.md and original attribution/AI footers preserved. Benchmark has no root license file in source; no license grant invented.",
+  "mini_commit": "04d809ceab9df28f9adaed044884180159172930",
+  "mini_version": "2.4.6",
+  "origin_namespaces": {
+    "benchmark/": "/Users/a0s1f2c/AIP/wibey_scratchpad/deepswe_inference_research_20261116/repos/deep-swe-benchmark",
+    "mini-swe-agent/": "/Users/a0s1f2c/AIP/wibey_scratchpad/deepswe_inference_research_20261116/repos/mini-swe-agent",
+    "unprefixed": "relative to source_base"
+  },
+  "redaction_policy": {
+    "credential_patterns": "Known API-key prefixes, bearer literals, private-key blocks; entire values of sensitive JSON keys (including containers and exact token, not token-usage/cache metrics); quoted/unquoted sensitive assignments. Only full-match known placeholders/configuration references are exempt. Independent residual validation scans every export.",
+    "grader_logs": "Only timestamped status lines retained; patch-related lines and all continuation/body lines omitted. Separate grader tree is not a solver input.",
+    "hidden_data": "No dataset.jsonl, prepared/test.jsonl, generated eval.sh, test_output.txt, Docker build context or test-patch files. Explicit gold/reference/test-body JSON fields redacted in any retained record; solver-generated A.patch/submitted.patch/predictions preserved.",
+    "safety": "No network, archive execution, imports of archived source, Docker, actual secret-file reads or quota-ledger reads. Unknown binary/type fails closed. Symlinks excluded without following. No source edits. Fresh owned trees only; deterministic rerun verifies without overwriting."
+  },
+  "redactions": {
+    "grader_log_body_line_omitted": 1127,
+    "sensitive_literal_assignment": 110
+  },
+  "schema": 1,
+  "selected_runs": [
+    "a-001",
+    "b-001",
+    "c-001",
+    "d-001",
+    "e-001",
+    "c-missing-001",
+    "d-missing-001",
+    "review-pilot-high-q30-fresh20261125-161509",
+    "review-pilot-minimal-q30-fresh20261125-174138",
+    "review-pilot-high-q30-history-20261125-190829",
+    "repair-fresh-20261125-215551",
+    "repair-fresh-20261125-225753",
+    "a-baseline-high-steps100-001",
+    "b-baseline-high-steps100-001",
+    "c-baseline-high-steps100-001",
+    "d-baseline-high-steps100-001",
+    "e-baseline-high-steps100-001",
+    "export-baseline-high-steps100-001"
+  ],
+  "source_base": "/Users/a0s1f2c/AIP/wibey_scratchpad/deepswe_inference_research_20261116/repos/deep-swe-benchmark/experiments/swebench_lite_baseline",
+  "unresolved_redaction_issues": []
+}

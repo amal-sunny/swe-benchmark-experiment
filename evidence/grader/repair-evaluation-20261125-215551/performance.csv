@@ -1,0 +1,11 @@
+instance_id,selected,generation_status,generation_completed,grading_status,logical_model_calls,cost_known,cost_usd,known_cost_subtotal_usd,prediction_source
+django__django-11999,False,missing_generation,False,not_selected,,False,,,
+django__django-11001,True,nonempty_patch,True,resolved,,False,,,
+sympy__sympy-14396,False,missing_generation,False,not_selected,,False,,,
+sympy__sympy-18621,False,missing_generation,False,not_selected,,False,,,
+pytest-dev__pytest-7168,False,missing_generation,False,not_selected,,False,,,
+scikit-learn__scikit-learn-13142,False,missing_generation,False,not_selected,,False,,,
+scikit-learn__scikit-learn-12471,False,missing_generation,False,not_selected,,False,,,
+psf__requests-1963,False,missing_generation,False,not_selected,,False,,,
+astropy__astropy-12907,False,missing_generation,False,not_selected,,False,,,
+pydata__xarray-4094,True,nonempty_patch,True,unresolved,,False,,,

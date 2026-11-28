@@ -1,0 +1,6 @@
+{
+  "decision": "abstain",
+  "reason": "No residual failure can be demonstrated on patched A for Poly(domain='RR[y,z]').",
+  "stop_reason": "explicit_abstention",
+  "submission_query_index": 13
+}

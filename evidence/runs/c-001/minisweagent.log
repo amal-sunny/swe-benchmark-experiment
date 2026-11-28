@@ -1,0 +1,26 @@
+2026-11-22 12:25:48,040 - minisweagent - INFO - Loading dataset /mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/prepared/c, split test...
+2026-11-22 12:25:49,557 - minisweagent - INFO - Running on 2 instances...
+2026-11-22 12:25:49,559 - minisweagent - INFO - Building agent config from specs: ['/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/config/complete.yaml']
+2026-11-22 12:27:00,949 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-259ff6aa -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.sympy_1776_sympy-14396:latest sleep 48h
+2026-11-22 12:27:07,498 - minisweagent.environment - INFO - Started container minisweagent-259ff6aa with ID 95a9a7bc79f1c4b348bcf6458d7853ee224d8ca35686247886be34684ce6837c
+2026-11-22 12:37:23,059 - minisweagent - INFO - Saved trajectory to '/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/c-001/sympy__sympy-14396/sympy__sympy-14396.traj.json'
+2026-11-22 12:37:23,102 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-c7320286 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.pydata_1776_xarray-4094:latest sleep 48h
+2026-11-22 12:38:56,695 - minisweagent - ERROR - Error processing instance pydata__xarray-4094: Command '['docker', 'run', '-d', '--name', 'minisweagent-c7320286', '-w', '/testbed', '--rm', 'docker.io/swebench/sweb.eval.x86_64.pydata_1776_xarray-4094:latest', 'sleep', '48h']' returned non-zero exit status 125.
+Traceback (most recent call last):
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/run/benchmarks/swebench.py", line 146, in process_instance
+    env = get_sb_environment(config, instance)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/run/benchmarks/swebench.py", line 88, in get_sb_environment
+    env = get_environment(env_config)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/environments/__init__.py", line 33, in get_environment
+    return get_environment_class(environment_class)(**config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/environments/docker.py", line 59, in __init__
+    self._start_container()
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/environments/docker.py", line 91, in _start_container
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['docker', 'run', '-d', '--name', 'minisweagent-c7320286', '-w', '/testbed', '--rm', 'docker.io/swebench/sweb.eval.x86_64.pydata_1776_xarray-4094:latest', 'sleep', '48h']' returned non-zero exit status 125.

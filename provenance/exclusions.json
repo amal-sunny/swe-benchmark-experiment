@@ -1,0 +1,275 @@
+{
+  "files": [
+    {
+      "bytes": 178843,
+      "origin_relative_path": "runs/eval-001/dataset.jsonl",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 2204,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/astropy__astropy-12907/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 752831,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/astropy__astropy-12907/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 2057,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/django__django-11001/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 1713500,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/django__django-11001/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 1650,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/django__django-11999/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 1726762,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/django__django-11999/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 3230,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/psf__requests-1963/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 109853,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/psf__requests-1963/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 1521,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/pydata__xarray-4094/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 181526,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/pydata__xarray-4094/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 1544,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/pytest-dev__pytest-7168/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 127826,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/pytest-dev__pytest-7168/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 2078,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/scikit-learn__scikit-learn-12471/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 360305,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/scikit-learn__scikit-learn-12471/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 2236,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/sympy__sympy-14396/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 369886,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/sympy__sympy-14396/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 1559,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/sympy__sympy-18621/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 421559,
+      "origin_relative_path": "runs/eval-001/evaluation/eval-bf81cdea63ef/logs/evaluation/eval-bf81cdea63ef/gemini__gemini-3.5-flash-lite/sympy__sympy-18621/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 2204,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/astropy__astropy-12907/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 753361,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/astropy__astropy-12907/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 2057,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/django__django-11001/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 1711027,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/django__django-11001/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 1650,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/django__django-11999/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 1725528,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/django__django-11999/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 3230,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/psf__requests-1963/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 109488,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/psf__requests-1963/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 1521,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/pydata__xarray-4094/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 180479,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/pydata__xarray-4094/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 1544,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/pytest-dev__pytest-7168/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 128010,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/pytest-dev__pytest-7168/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 2078,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/scikit-learn__scikit-learn-12471/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 360270,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/scikit-learn__scikit-learn-12471/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 2657,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/scikit-learn__scikit-learn-13142/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 363752,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/scikit-learn__scikit-learn-13142/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 2236,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/sympy__sympy-14396/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 369353,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/sympy__sympy-14396/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 1559,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/sympy__sympy-18621/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 418388,
+      "origin_relative_path": "runs/grade-baseline-high-20261126-214154/logs/evaluation/baseline-high-20261126-214154/gemini__gemini-3.5-flash-lite/sympy__sympy-18621/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 84272,
+      "origin_relative_path": "runs/repair-evaluation-20261125-215551/dataset.jsonl",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 2057,
+      "origin_relative_path": "runs/repair-evaluation-20261125-215551/evaluation/eval-bd934755840a/logs/evaluation/eval-bd934755840a/gemini__gemini-3.5-flash-lite/django__django-11001/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 1711872,
+      "origin_relative_path": "runs/repair-evaluation-20261125-215551/evaluation/eval-bd934755840a/logs/evaluation/eval-bd934755840a/gemini__gemini-3.5-flash-lite/django__django-11001/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 1521,
+      "origin_relative_path": "runs/repair-evaluation-20261125-215551/evaluation/eval-bd934755840a/logs/evaluation/eval-bd934755840a/gemini__gemini-3.5-flash-lite/pydata__xarray-4094/eval.sh",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 181527,
+      "origin_relative_path": "runs/repair-evaluation-20261125-215551/evaluation/eval-bd934755840a/logs/evaluation/eval-bd934755840a/gemini__gemini-3.5-flash-lite/pydata__xarray-4094/test_output.txt",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 3085,
+      "origin_relative_path": "runs/repair-fresh-20261125-215551/prepared/a/test.jsonl",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 11415,
+      "origin_relative_path": "runs/repair-fresh-20261125-215551/prepared/b/test.jsonl",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 4215,
+      "origin_relative_path": "runs/repair-fresh-20261125-215551/prepared/c/test.jsonl",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 4153,
+      "origin_relative_path": "runs/repair-fresh-20261125-215551/prepared/d/test.jsonl",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 3324,
+      "origin_relative_path": "runs/repair-fresh-20261125-215551/prepared/e/test.jsonl",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 3085,
+      "origin_relative_path": "runs/repair-fresh-20261125-225753/prepared/a/test.jsonl",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 11415,
+      "origin_relative_path": "runs/repair-fresh-20261125-225753/prepared/b/test.jsonl",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 4215,
+      "origin_relative_path": "runs/repair-fresh-20261125-225753/prepared/c/test.jsonl",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 4153,
+      "origin_relative_path": "runs/repair-fresh-20261125-225753/prepared/d/test.jsonl",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    },
+    {
+      "bytes": 3324,
+      "origin_relative_path": "runs/repair-fresh-20261125-225753/prepared/e/test.jsonl",
+      "reason": "dataset/gold/input-test-data/generated-test-body excluded; grader outcomes retained separately"
+    }
+  ],
+  "scope": "Every omitted file encountered in selected trees is listed. All unselected run directories are outside this export; no workspace-wide scan."
+}

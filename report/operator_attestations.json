@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "attested_on": "2026-11-28",
+  "attested_by": "user",
+  "evidence_status": "user_attested",
+  "source": "User clarification via question tool; not independent provider evidence",
+  "scope": {
+    "kind": "selected_export",
+    "selected_runs": [
+      "a-001",
+      "b-001",
+      "c-001",
+      "d-001",
+      "e-001",
+      "c-missing-001",
+      "d-missing-001",
+      "review-pilot-high-q30-fresh20261125-161509",
+      "review-pilot-minimal-q30-fresh20261125-174138",
+      "review-pilot-high-q30-history-20261125-190829",
+      "repair-fresh-20261125-215551",
+      "repair-fresh-20261125-225753",
+      "a-baseline-high-steps100-001",
+      "b-baseline-high-steps100-001",
+      "c-baseline-high-steps100-001",
+      "d-baseline-high-steps100-001",
+      "e-baseline-high-steps100-001",
+      "export-baseline-high-steps100-001"
+    ],
+    "description": "Model-API cash charges for all selected experiment runs, including controls, repeat repair and missing/failed attempts; the derived export adds no API usage.",
+    "outside_scope": "Unselected campaigns, other provider activity and grader/host compute charges; no whole-account or $100 invoice reconciliation."
+  },
+  "charges": {
+    "exact_quote": "no actual charges, but the billed rates are accurate",
+    "currency": "USD",
+    "actual_cash_charges_usd": 0,
+    "saved_bill_equivalent_rates_accurate": true,
+    "rates_status": "user_attested",
+    "independently_invoice_verified": false,
+    "missing_failed_usage": "unknown_not_imputed"
+  },
+  "latency_waiver": {
+    "exact_quote": "Verbal or private guidance",
+    "status": "user_attested",
+    "guidance_type": "verbal_or_private",
+    "public_written_proof": false,
+    "independently_verified": false
+  }
+}

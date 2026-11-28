@@ -1,0 +1,157 @@
+{
+  "accounting_error": null,
+  "actual_eligibility": "unknown",
+  "actual_usage_priced_cost_usd": 0.0281241,
+  "assistant_responses": 5,
+  "billable_retries": null,
+  "billable_retries_reconciled": false,
+  "billing_cost_usd": null,
+  "billing_note": "calculated response pricing, not a reconciled invoice; unknown response costs and failed dispatch billing remain unknown; no cross-process $100 hard guard",
+  "cost_known": true,
+  "cost_usd": 0.0281241,
+  "dispatch_event_attribution": "this model's own durable reservation-linked adapter events; shared-ledger deltas are separate; not HTTP request counts or invoice charges",
+  "elapsed_seconds": 49.74621288100025,
+  "failed_dispatch_billing": "unknown; not discounted by cache scenarios",
+  "format_error_responses": 1,
+  "known_cost_subtotal_usd": 0.0281241,
+  "logical_model_queries": 6,
+  "physical_gate_counters": {
+    "after": {
+      "errors": 16,
+      "reservations": 226,
+      "responses": 210
+    },
+    "attribution": "shared concurrent ledger deltas may include other callers; not pilot-only dispatch counts",
+    "before": {
+      "errors": 15,
+      "reservations": 219,
+      "responses": 204
+    },
+    "delta": {
+      "errors": 1,
+      "reservations": 7,
+      "responses": 6
+    }
+  },
+  "pilot_dispatch_counters": {
+    "errors": 1,
+    "reservations": 7,
+    "responses": 6
+  },
+  "pricing": null,
+  "pricing_source": "native_mini_litellm_response_pricing",
+  "provider_responses_recorded": 6,
+  "quota_clock_summary": {
+    "attribution": "this model's own quota clock events; not shared-ledger or provider counts",
+    "errors": 0,
+    "recoveries": 0,
+    "telemetry_complete": true
+  },
+  "response_accounting_complete": true,
+  "responses": [
+    {
+      "cost_known": true,
+      "cost_usd": 0.0133064,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": null,
+        "completion_tokens": 362,
+        "prompt_tokens": 41338,
+        "reasoning_tokens": 278,
+        "total_tokens": 41700
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.00275344,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 38438,
+        "completion_tokens": 166,
+        "prompt_tokens": 42389,
+        "reasoning_tokens": 26,
+        "total_tokens": 42555
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.00277836,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 40592,
+        "completion_tokens": 300,
+        "prompt_tokens": 43294,
+        "reasoning_tokens": 226,
+        "total_tokens": 43594
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0026742399999999996,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 40918,
+        "completion_tokens": 172,
+        "prompt_tokens": 44307,
+        "reasoning_tokens": 98,
+        "total_tokens": 44479
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0030491499999999996,
+      "format_error": true,
+      "free_tier_eligible": null,
+      "role": "user",
+      "usage": {
+        "cached_tokens": 41105,
+        "completion_tokens": 253,
+        "prompt_tokens": 45050,
+        "reasoning_tokens": 190,
+        "total_tokens": 45303
+      }
+    },
+    {
+      "cost_known": true,
+      "cost_usd": 0.0035625099999999996,
+      "format_error": false,
+      "free_tier_eligible": null,
+      "role": "assistant",
+      "usage": {
+        "cached_tokens": 41097,
+        "completion_tokens": 442,
+        "prompt_tokens": 45179,
+        "reasoning_tokens": 403,
+        "total_tokens": 45621
+      }
+    }
+  ],
+  "sdk_dispatch_reservations": null,
+  "task_budget_summary": {
+    "finalization_slots": 3,
+    "inspection_phase_queries": 6,
+    "invalid_submission_attempts": 0,
+    "logical_queries_remaining": 24,
+    "logical_queries_used": 6,
+    "logical_query_limit": 30,
+    "note": "Unspent task queries are not transferable; logical limits do not cap SDK retries.",
+    "submission_only_phase_queries": 0,
+    "termination_scope": "task",
+    "unspent_queries_transferable": false
+  },
+  "usage": {
+    "cached_tokens": null,
+    "completion_tokens": 1695,
+    "prompt_tokens": 261557,
+    "reasoning_tokens": 1221,
+    "total_tokens": 263252
+  }
+}

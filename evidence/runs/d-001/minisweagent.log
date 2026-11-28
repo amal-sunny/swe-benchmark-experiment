@@ -1,0 +1,252 @@
+2026-11-22 12:33:26,990 - minisweagent - INFO - Loading dataset /mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/prepared/d, split test...
+2026-11-22 12:33:28,647 - minisweagent - INFO - Running on 2 instances...
+2026-11-22 12:33:28,649 - minisweagent - INFO - Building agent config from specs: ['/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/config/complete.yaml']
+2026-11-22 12:35:20,221 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-fcf2de47 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-13142:latest sleep 48h
+2026-11-22 12:36:32,788 - minisweagent.environment - INFO - Started container minisweagent-fcf2de47 with ID 0c3e2d43888d98b53367f5b8ffecbb35850ab81a95ab62ed4d5b69928cdea2ab
+2026-11-22 13:31:47,291 - minisweagent - ERROR - Error processing instance scikit-learn__scikit-learn-13142: litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18h28m12.839787601s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "description": "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-3.5-flash-lite",
+              "location": "global"
+            },
+            "quotaValue": "500"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "66492s"
+      }
+    ]
+  }
+}
+Traceback (most recent call last):
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 4057, in post
+    response: Final = client.post(
+                      ^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1747, in post
+    _raise_masked_sync_error(e, stream)
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 588, in _raise_masked_sync_error
+    raise MaskedHTTPStatusError(e, message=_text, text=_text) from None
+litellm.llms.custom_httpx.http_handler.MaskedHTTPStatusError: Client error '429 Too Many Requests' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3.5-flash-lite:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/main.py", line 6556, in completion
+    response = _complete_vertex_ai_beta(_dispatch_ctx)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/main.py", line 3912, in _complete_vertex_ai_beta
+    return vertex_chat_completion.completion(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 4083, in completion
+    _, (sent_body, first_response) = post_with_fresh_cache_sync(data, rebuild, accepted, log_request)
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/llms/vertex_ai/context_caching/rejected_cache_retry.py", line 77, in post_with_fresh_cache_sync
+    return body, post(body)
+                 ^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/rejected_thought_signature_retry.py", line 222, in post_with_accepted_thought_signatures_sync
+    return body, post(body)
+                 ^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 4063, in post
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18h28m12.839787601s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "description": "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-3.5-flash-lite",
+              "location": "global"
+            },
+            "quotaValue": "500"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "66492s"
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/run/benchmarks/swebench.py", line 154, in process_instance
+    info = agent.run(task)
+           ^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/agents/default.py", line 98, in run
+    self.step()
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/run/benchmarks/utils/common.py", line 17, in step
+    return super().step()
+           ^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/agents/default.py", line 128, in step
+    return self.execute_actions(self.query())
+                                ^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/agents/default.py", line 149, in query
+    message = self.model.query(self.messages)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/models/litellm_model.py", line 82, in query
+    for attempt in retry(logger=logger, abort_exceptions=self.abort_exceptions):
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 514, in __iter__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 440, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 482, in exc_check
+    retry_exc.reraise()
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 216, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/models/litellm_model.py", line 84, in query
+    response = self._query(self._prepare_messages_for_api(messages), **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/free_tier_model.py", line 132, in _query
+    for attempt in Retrying(
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 514, in __iter__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 440, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 462, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/free_tier_model.py", line 143, in _query
+    response = super()._query(messages, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/models/litellm_model.py", line 66, in _query
+    return litellm.completion(
+           ^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/chat_completions/dispatch.py", line 118, in completion
+    return _DISPATCH.run(
+           ^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/rust_bridge/dispatch.py", line 72, in run
+    return python(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/utils.py", line 2373, in wrapper
+    raise e
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/utils.py", line 2208, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/main.py", line 6637, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2925, in exception_type
+    raise e  # it's already mapped
+    ^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2733, in exception_type
+    _map_vertex_exception(
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1372, in _map_vertex_exception
+    raise RateLimitError(
+litellm.exceptions.RateLimitError: litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18h28m12.839787601s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "description": "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-3.5-flash-lite",
+              "location": "global"
+            },
+            "quotaValue": "500"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "66492s"
+      }
+    ]
+  }
+}
+
+2026-11-22 13:31:47,517 - minisweagent - INFO - Saved trajectory to '/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/d-001/scikit-learn__scikit-learn-13142/scikit-learn__scikit-learn-13142.traj.json'
+2026-11-22 13:31:47,568 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-cb6c95fb -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-12907:latest sleep 48h
+2026-11-22 13:31:47,591 - minisweagent - ERROR - Error processing instance astropy__astropy-12907: Command '['docker', 'run', '-d', '--name', 'minisweagent-cb6c95fb', '-w', '/testbed', '--rm', 'docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-12907:latest', 'sleep', '48h']' died with <Signals.SIGSEGV: 11>.
+Traceback (most recent call last):
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/run/benchmarks/swebench.py", line 146, in process_instance
+    env = get_sb_environment(config, instance)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/run/benchmarks/swebench.py", line 88, in get_sb_environment
+    env = get_environment(env_config)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/environments/__init__.py", line 33, in get_environment
+    return get_environment_class(environment_class)(**config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/environments/docker.py", line 59, in __init__
+    self._start_container()
+  File "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/lib/python3.12/site-packages/minisweagent/environments/docker.py", line 91, in _start_container
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['docker', 'run', '-d', '--name', 'minisweagent-cb6c95fb', '-w', '/testbed', '--rm', 'docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-12907:latest', 'sleep', '48h']' died with <Signals.SIGSEGV: 11>.

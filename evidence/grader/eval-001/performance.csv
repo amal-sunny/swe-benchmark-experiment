@@ -1,0 +1,11 @@
+instance_id,selected,generation_status,generation_completed,grading_status,logical_model_calls,cost_known,cost_usd,known_cost_subtotal_usd,prediction_source
+django__django-11999,True,nonempty_patch,True,resolved,35,True,0.07806895999999999,0.07806895999999999,/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/a-001/preds.json
+django__django-11001,True,nonempty_patch,True,unresolved,27,True,0.02774538,0.02774538,/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/b-001/preds.json
+sympy__sympy-14396,True,nonempty_patch,True,resolved,81,True,0.13785105,0.13785105,/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/c-001/preds.json
+sympy__sympy-18621,True,nonempty_patch,True,unresolved,201,True,0.36644814,0.36644814,/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/a-001/preds.json
+pytest-dev__pytest-7168,True,nonempty_patch,True,resolved,26,True,0.04223403,0.04223403,/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/b-001/preds.json
+scikit-learn__scikit-learn-13142,True,missing_generation,False,not_graded,439,False,,0.71190029,/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/d-001/preds.json
+scikit-learn__scikit-learn-12471,True,nonempty_patch,True,resolved,45,True,0.06127923,0.06127923,/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/e-001/preds.json
+psf__requests-1963,True,nonempty_patch,True,unresolved,32,True,0.05657888,0.05657888,/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/e-001/preds.json
+astropy__astropy-12907,True,nonempty_patch,True,resolved,47,True,0.10575037,0.10575037,/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/d-missing-001/preds.json
+pydata__xarray-4094,True,nonempty_patch,True,unresolved,63,True,0.09910174,0.09910174,/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/c-missing-001/preds.json

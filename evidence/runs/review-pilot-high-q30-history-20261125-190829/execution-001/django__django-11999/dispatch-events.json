@@ -1,0 +1,64 @@
+[
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 1,
+    "reservation": 184
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 1,
+    "reservation": 184
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 2,
+    "reservation": 185
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 2,
+    "reservation": 185
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 3,
+    "reservation": 186
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 3,
+    "reservation": 186
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 4,
+    "reservation": 187
+  },
+  {
+    "attempt_number": 1,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 4,
+    "reservation": 187,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 2,
+    "event": "reservation",
+    "query_index": 4,
+    "reservation": 188
+  },
+  {
+    "attempt_number": 2,
+    "event": "response",
+    "query_index": 4,
+    "reservation": 188
+  }
+]

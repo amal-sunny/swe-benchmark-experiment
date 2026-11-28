@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="660" viewBox="0 0 1040 660" role="img" aria-labelledby="title desc">
+<title id="title">Completed-patch success by total query cap</title>
+<desc id="desc">Discrete replay points, ten tasks at every cap. Only submitted final patches within the total per-task cap receive their patch-bound grade. No interpolation. Cache prices, when shown, are hypothetical.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, sans-serif" fill="#202b33">
+<text x="36" y="35" font-size="23" font-weight="600">Completed-patch success by total query cap</text>
+<text x="36" y="62" font-size="15">Retrospective fixed-trace replay; not observed new runs or budget-aware behavior</text>
+<text x="36" y="87" font-size="14">Same denominator: 10 tasks. Marker labels = total per-task query cap B.</text>
+<line x1="88" y1="480.00" x2="928" y2="480.00" stroke="#e4e8eb"/>
+<text x="73" y="485.00" text-anchor="end" font-size="13">0</text>
+<line x1="88" y1="445.00" x2="928" y2="445.00" stroke="#e4e8eb"/>
+<text x="73" y="450.00" text-anchor="end" font-size="13">1</text>
+<line x1="88" y1="410.00" x2="928" y2="410.00" stroke="#e4e8eb"/>
+<text x="73" y="415.00" text-anchor="end" font-size="13">2</text>
+<line x1="88" y1="375.00" x2="928" y2="375.00" stroke="#e4e8eb"/>
+<text x="73" y="380.00" text-anchor="end" font-size="13">3</text>
+<line x1="88" y1="340.00" x2="928" y2="340.00" stroke="#e4e8eb"/>
+<text x="73" y="345.00" text-anchor="end" font-size="13">4</text>
+<line x1="88" y1="305.00" x2="928" y2="305.00" stroke="#e4e8eb"/>
+<text x="73" y="310.00" text-anchor="end" font-size="13">5</text>
+<line x1="88" y1="270.00" x2="928" y2="270.00" stroke="#e4e8eb"/>
+<text x="73" y="275.00" text-anchor="end" font-size="13">6</text>
+<line x1="88" y1="235.00" x2="928" y2="235.00" stroke="#e4e8eb"/>
+<text x="73" y="240.00" text-anchor="end" font-size="13">7</text>
+<line x1="88" y1="200.00" x2="928" y2="200.00" stroke="#e4e8eb"/>
+<text x="73" y="205.00" text-anchor="end" font-size="13">8</text>
+<line x1="88" y1="165.00" x2="928" y2="165.00" stroke="#e4e8eb"/>
+<text x="73" y="170.00" text-anchor="end" font-size="13">9</text>
+<line x1="88" y1="130.00" x2="928" y2="130.00" stroke="#e4e8eb"/>
+<text x="73" y="135.00" text-anchor="end" font-size="13">10</text>
+<line x1="181.75" y1="130" x2="181.75" y2="480" stroke="#eef0f2"/>
+<text x="181.75" y="504" text-anchor="middle" font-size="13">20</text>
+<line x1="228.62" y1="130" x2="228.62" y2="480" stroke="#eef0f2"/>
+<text x="228.62" y="504" text-anchor="middle" font-size="13">30</text>
+<line x1="322.38" y1="130" x2="322.38" y2="480" stroke="#eef0f2"/>
+<text x="322.38" y="504" text-anchor="middle" font-size="13">50</text>
+<line x1="439.56" y1="130" x2="439.56" y2="480" stroke="#eef0f2"/>
+<text x="439.56" y="504" text-anchor="middle" font-size="13">75</text>
+<line x1="556.75" y1="130" x2="556.75" y2="480" stroke="#eef0f2"/>
+<text x="556.75" y="504" text-anchor="middle" font-size="13">100</text>
+<line x1="697.37" y1="130" x2="697.37" y2="480" stroke="#eef0f2"/>
+<text x="697.37" y="504" text-anchor="middle" font-size="13">130</text>
+<line x1="838.00" y1="130" x2="838.00" y2="480" stroke="#eef0f2"/>
+<text x="838.00" y="504" text-anchor="middle" font-size="13">160</text>
+<path d="M88,130 V480 H928" fill="none" stroke="#46545f"/>
+<text x="508.0" y="532" text-anchor="middle" font-size="15">Total logical-query cap B per task (all stages combined)</text>
+<text transform="translate(25 305.0) rotate(-90)" text-anchor="middle" font-size="15">Resolved completed patches / 10</text>
+<g><title>B=20; Provider-default baseline; 0/10; 200 consumed queries; $0.28881455; frontier=True</title><circle cx="181.75" cy="480.00" r="4.5" fill="#2563a6"/></g>
+<g><title>B=20; High reasoning baseline; 0/10; 200 consumed queries; $0.50905489; frontier=False</title><rect x="176.75" y="475.00" width="10" height="10" fill="#9b392b"/></g>
+<g><title>B=20; High fresh review + primary repair; 0/10; 200 consumed queries; $0.28881455; frontier=True</title><path d="M181.75,473.00 L188.75,485.00 L174.75,485.00 Z" fill="none" stroke="#357c41" stroke-width="2"/></g>
+<g><title>B=30; Provider-default baseline; 1/10; 293 consumed queries; $0.44821998; frontier=True</title><circle cx="228.62" cy="445.00" r="4.5" fill="#2563a6"/></g>
+<g><title>B=30; High reasoning baseline; 2/10; 297 consumed queries; $0.84111976; frontier=False</title><rect x="223.62" y="405.00" width="10" height="10" fill="#9b392b"/></g>
+<g><title>B=30; High fresh review + primary repair; 1/10; 300 consumed queries; $0.45727329; frontier=False</title><path d="M228.62,438.00 L235.62,450.00 L221.62,450.00 Z" fill="none" stroke="#357c41" stroke-width="2"/></g>
+<g><title>B=50; Provider-default baseline; 4/10; 412 consumed queries; $0.64786365; frontier=True</title><circle cx="322.38" cy="340.00" r="4.5" fill="#2563a6"/></g>
+<g><title>B=50; High reasoning baseline; 6/10; 390 consumed queries; $1.18215647; frontier=True</title><rect x="317.38" y="265.00" width="10" height="10" fill="#9b392b"/></g>
+<g><title>B=50; High fresh review + primary repair; 4/10; 490 consumed queries; $0.80846426; frontier=False</title><path d="M322.38,333.00 L329.38,345.00 L315.38,345.00 Z" fill="none" stroke="#357c41" stroke-width="2"/></g>
+<g><title>B=75; Provider-default baseline; 4/10; 500 consumed queries; $0.79486857; frontier=False</title><circle cx="439.56" cy="340.00" r="4.5" fill="#2563a6"/></g>
+<g><title>B=75; High reasoning baseline; 9/10; 396 consumed queries; $1.20039221; frontier=True</title><rect x="434.56" y="160.00" width="10" height="10" fill="#9b392b"/></g>
+<g><title>B=75; High fresh review + primary repair; 5/10; 647 consumed queries; $1.11003947; frontier=False</title><path d="M439.56,298.00 L446.56,310.00 L432.56,310.00 Z" fill="none" stroke="#357c41" stroke-width="2"/></g>
+<g><title>B=100; Provider-default baseline; 5/10; 556 consumed queries; $0.88503415; frontier=True</title><circle cx="556.75" cy="305.00" r="4.5" fill="#2563a6"/></g>
+<g><title>B=100; High reasoning baseline; 9/10; 396 consumed queries; $1.20039221; frontier=True</title><rect x="551.75" y="160.00" width="10" height="10" fill="#9b392b"/></g>
+<g><title>B=100; High fresh review + primary repair; 6/10; 738 consumed queries; $1.28755817; frontier=False</title><path d="M556.75,263.00 L563.75,275.00 L549.75,275.00 Z" fill="none" stroke="#357c41" stroke-width="2"/></g>
+<g><title>B=130; Provider-default baseline; 5/10; 556 consumed queries; $0.88503415; frontier=True</title><circle cx="697.37" cy="305.00" r="4.5" fill="#2563a6"/></g>
+<g><title>B=130; High reasoning baseline; 9/10; 396 consumed queries; $1.20039221; frontier=True</title><rect x="692.37" y="160.00" width="10" height="10" fill="#9b392b"/></g>
+<g><title>B=130; High fresh review + primary repair; 6/10; 739 consumed queries; $1.28979864; frontier=False</title><path d="M697.37,263.00 L704.37,275.00 L690.37,275.00 Z" fill="none" stroke="#357c41" stroke-width="2"/></g>
+<g><title>B=160; Provider-default baseline; 5/10; 556 consumed queries; $0.88503415; frontier=True</title><circle cx="838.00" cy="305.00" r="4.5" fill="#2563a6"/></g>
+<g><title>B=160; High reasoning baseline; 9/10; 396 consumed queries; $1.20039221; frontier=True</title><rect x="833.00" y="160.00" width="10" height="10" fill="#9b392b"/></g>
+<g><title>B=160; High fresh review + primary repair; 6/10; 739 consumed queries; $1.28979864; frontier=False</title><path d="M838.00,263.00 L845.00,275.00 L831.00,275.00 Z" fill="none" stroke="#357c41" stroke-width="2"/></g>
+<rect x="40" y="561" width="13" height="13" fill="#2563a6"/>
+<text x="60" y="573" font-size="13">Provider-default baseline</text>
+<rect x="368" y="561" width="13" height="13" fill="#9b392b"/>
+<text x="388" y="573" font-size="13">High reasoning baseline</text>
+<rect x="696" y="561" width="13" height="13" fill="#357c41"/>
+<text x="716" y="573" font-size="13">High fresh review + primary repair</text>
+<text x="36" y="609" font-size="13">Recorded prefixes only; consumed partial stages charged. No invoice or latency estimate.</text>
+<text x="36" y="634" font-size="13">Unconnected markers: discrete replay samples only; no interpolation or new policy execution claimed.</text>
+</g></svg>

@@ -1,0 +1,9 @@
+2026-11-26 19:20:05,396 - minisweagent - INFO - Loading dataset /mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/prepared/a, split test...
+2026-11-26 19:20:05,988 - minisweagent - INFO - Running on 2 instances...
+2026-11-26 19:20:05,989 - minisweagent - INFO - Building agent config from specs: ['/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/config/complete.yaml', 'model.model_kwargs.reasoning_effort=high', 'agent.step_limit=100']
+2026-11-26 19:21:26,219 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-93941b5e -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.django_1776_django-11999:latest sleep 48h
+2026-11-26 19:21:26,645 - minisweagent.environment - INFO - Started container minisweagent-93941b5e with ID ee327c0fd196907283fa941f2de64fbf0bb8c16e50299024cdb8b01a7980004d
+2026-11-26 19:30:43,041 - minisweagent - INFO - Saved trajectory to '/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/a-baseline-high-steps100-001/django__django-11999/django__django-11999.traj.json'
+2026-11-26 19:30:43,087 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-ca33c652 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.sympy_1776_sympy-18621:latest sleep 48h
+2026-11-26 19:30:43,377 - minisweagent.environment - INFO - Started container minisweagent-ca33c652 with ID ed11f17f99378800a73dfda4056551c606f0b14e8b968f4070f67b54549a8794
+2026-11-26 19:37:33,376 - minisweagent - INFO - Saved trajectory to '/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/a-baseline-high-steps100-001/sympy__sympy-18621/sympy__sympy-18621.traj.json'

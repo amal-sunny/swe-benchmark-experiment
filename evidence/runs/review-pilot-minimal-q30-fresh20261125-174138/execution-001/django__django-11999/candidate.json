@@ -1,0 +1,6 @@
+{
+  "decision": "abstain",
+  "reason": "Patched A successfully allows overriding get_FIELD_display and get_next_by_FIELD/get_previous_by_FIELD methods on models, solving the issue correctly.",
+  "stop_reason": "explicit_abstention",
+  "submission_query_index": 5
+}

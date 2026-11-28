@@ -1,0 +1,58 @@
+{
+  "cohort_sha256": "27a6ed9416670e5570ee266b90df519586103c4e5279a5b3ca29a10b1ac59ec9",
+  "dataset": {
+    "name": "SWE-bench/SWE-bench_Lite",
+    "revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+    "split": "test"
+  },
+  "safe_fields": [
+    "instance_id",
+    "repo",
+    "base_commit",
+    "version",
+    "problem_statement"
+  ],
+  "schema": 1,
+  "shards": {
+    "a": {
+      "datafile": "test.jsonl",
+      "instance_ids": [
+        "django__django-11999",
+        "sympy__sympy-18621"
+      ],
+      "sha256": "be2bf04c647acc856cd6e727532145c4d62683e6e1fe3b00a329b3ddf5a038ce"
+    },
+    "b": {
+      "datafile": "test.jsonl",
+      "instance_ids": [
+        "django__django-11001",
+        "pytest-dev__pytest-7168"
+      ],
+      "sha256": "dba2dfad669cb5eb7985857d250608872ba4d0829d571c5687922cc175a5ab02"
+    },
+    "c": {
+      "datafile": "test.jsonl",
+      "instance_ids": [
+        "sympy__sympy-14396",
+        "pydata__xarray-4094"
+      ],
+      "sha256": "ccdde17335970f9da23fe830feb3ef9cf7dc9b42face3f4ed00763dabbcd2894"
+    },
+    "d": {
+      "datafile": "test.jsonl",
+      "instance_ids": [
+        "scikit-learn__scikit-learn-13142",
+        "astropy__astropy-12907"
+      ],
+      "sha256": "112099efd1400234ff957f3888e07e0a56912d8f1177536076fcc67bab3b2515"
+    },
+    "e": {
+      "datafile": "test.jsonl",
+      "instance_ids": [
+        "scikit-learn__scikit-learn-12471",
+        "psf__requests-1963"
+      ],
+      "sha256": "84f7adadf94e167a852d4198d97aefbea9fa79eda0b3f8129ee47be891883e43"
+    }
+  }
+}

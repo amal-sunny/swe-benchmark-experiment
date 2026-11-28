@@ -1,0 +1,14 @@
+{
+  "assertion_marker": "PILOT_ASSERTION_V1",
+  "citation": {
+    "evidence": "        # pull variables out of datarray\n        data_dict = {}\n        for k in variables:\n            sub = self.sel({variable_dim: k})\n            if dim in sub.dims:\n                sub = sub.squeeze(drop=True)\n            if dim in sub.coords:\n                sub = sub.drop_vars(dim)\n            if variable_dim in sub.coords:\n                sub = sub.drop_vars(variable_dim)\n            data_dict[k] = sub\n\n        # unstacked dataset\n        return Dataset(data_dict)",
+    "lines": "1961-1974",
+    "path": "xarray/core/dataarray.py"
+  },
+  "decision": "candidate",
+  "explanation": "On patched A, unstacking a dataset with mixed variable dimensions via to_unstacked_dataset incorrectly reshapes and pads single-dimension variables into multi-dimensional arrays, violating roundtrip identity.",
+  "script": "import numpy as np\nimport pandas as pd\nimport xarray as xr\n\nx = xr.DataArray(np.arange(10), dims=[\"x\"], coords={\"x\": np.arange(10)})\ny = xr.DataArray(np.arange(5), dims=[\"y\"], coords={\"y\": np.arange(5)})\na = x * y\nb = x\nD = xr.Dataset({\"a\": a, \"b\": b})\nstacked = D.to_stacked_array(\"features\", sample_dims=[\"x\"])\nunstacked = stacked.to_unstacked_dataset(\"features\")\nassert unstacked.identical(D), \"PILOT_ASSERTION_V1\"",
+  "semantic_assessment": "model_assessed",
+  "stop_reason": "candidate_submitted",
+  "submission_query_index": 19
+}

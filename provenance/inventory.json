@@ -1,0 +1,139 @@
+{
+  "runs": [
+    {
+      "bytes": 2052197,
+      "files": 7,
+      "role": "solver_evidence",
+      "run": "a-001"
+    },
+    {
+      "bytes": 402417,
+      "files": 7,
+      "role": "solver_evidence",
+      "run": "b-001"
+    },
+    {
+      "bytes": 694431,
+      "files": 6,
+      "role": "solver_evidence",
+      "run": "c-001"
+    },
+    {
+      "bytes": 2420231,
+      "files": 6,
+      "role": "solver_evidence",
+      "run": "d-001"
+    },
+    {
+      "bytes": 719549,
+      "files": 7,
+      "role": "solver_evidence",
+      "run": "e-001"
+    },
+    {
+      "bytes": 512591,
+      "files": 6,
+      "role": "solver_evidence",
+      "run": "c-missing-001"
+    },
+    {
+      "bytes": 735282,
+      "files": 6,
+      "role": "solver_evidence",
+      "run": "d-missing-001"
+    },
+    {
+      "bytes": 11188261,
+      "files": 155,
+      "role": "solver_evidence",
+      "run": "review-pilot-high-q30-fresh20261125-161509"
+    },
+    {
+      "bytes": 8043075,
+      "files": 153,
+      "role": "solver_evidence",
+      "run": "review-pilot-minimal-q30-fresh20261125-174138"
+    },
+    {
+      "bytes": 17290294,
+      "files": 153,
+      "role": "solver_evidence",
+      "run": "review-pilot-high-q30-history-20261125-190829"
+    },
+    {
+      "bytes": 23377521,
+      "files": 266,
+      "role": "solver_evidence",
+      "run": "repair-fresh-20261125-215551"
+    },
+    {
+      "bytes": 23501073,
+      "files": 265,
+      "role": "solver_evidence",
+      "run": "repair-fresh-20261125-225753"
+    },
+    {
+      "bytes": 2692358,
+      "files": 5,
+      "role": "solver_evidence",
+      "run": "a-baseline-high-steps100-001"
+    },
+    {
+      "bytes": 1536016,
+      "files": 5,
+      "role": "solver_evidence",
+      "run": "b-baseline-high-steps100-001"
+    },
+    {
+      "bytes": 2562484,
+      "files": 5,
+      "role": "solver_evidence",
+      "run": "c-baseline-high-steps100-001"
+    },
+    {
+      "bytes": 2057634,
+      "files": 5,
+      "role": "solver_evidence",
+      "run": "d-baseline-high-steps100-001"
+    },
+    {
+      "bytes": 1918508,
+      "files": 5,
+      "role": "solver_evidence",
+      "run": "e-baseline-high-steps100-001"
+    },
+    {
+      "bytes": 17467,
+      "files": 2,
+      "role": "solver_evidence",
+      "run": "export-baseline-high-steps100-001"
+    },
+    {
+      "bytes": 8283987,
+      "files": 54,
+      "role": "grader",
+      "run": "eval-001"
+    },
+    {
+      "bytes": 2809957,
+      "files": 19,
+      "role": "grader",
+      "run": "repair-evaluation-20261125-215551"
+    },
+    {
+      "bytes": 6414055,
+      "files": 52,
+      "role": "grader",
+      "run": "grade-baseline-high-20261126-214154"
+    }
+  ],
+  "summary": {
+    "candidate_bytes": 106329677,
+    "candidate_files": 1262,
+    "excluded_bytes": 14134995,
+    "excluded_files": 54,
+    "grader_runs": 3,
+    "max_total_bytes": 268435456,
+    "selected_runs": 18
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "decision": "abstain",
+  "reason": "Frozen patch A correctly resolves the session redirect method selection issue and exhibits no residual public-contract failures.",
+  "stop_reason": "explicit_abstention",
+  "submission_query_index": 23
+}

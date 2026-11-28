@@ -1,0 +1,14 @@
+{
+  "experiment": "sparse_archived_review_repair",
+  "new_grading_calls": 0,
+  "new_review_queries": 0,
+  "original_review_repair_authorized": false,
+  "post_submission_checks": 0,
+  "routing": "accepted_for_repair only after consistent native candidate and two restored A replays; all other rows keep A or missing",
+  "schema": 2,
+  "selection": "exact native Submitted text; changed submissions select B, including empty/invalid text; no submission keeps A",
+  "semantic_assessment": "model_assessed",
+  "settings": "explicit repair settings shared by both arms; no reviewer override inheritance",
+  "submission_policy": "native_submission_no_post_checks",
+  "trusted_semantic_oracle": false
+}

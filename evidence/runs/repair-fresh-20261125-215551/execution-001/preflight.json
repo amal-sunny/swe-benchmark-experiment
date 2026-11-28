@@ -1,0 +1,57 @@
+{
+  "blockers": [],
+  "bundle": "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/repair-fresh-20261125-215551",
+  "cohort_count": 10,
+  "execution_output": "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/repair-fresh-20261125-215551/execution-001",
+  "images": {
+    "django__django-11001": "sha256:68c61032db48a5eef2175532d3555e20acdd426aa5b426ba3acfe34a0ddd83b7",
+    "pydata__xarray-4094": "sha256:6bcd1fe581af0796691ac3527b940d43e5e1bfd6539adeecebb12f3e4b25dc2c"
+  },
+  "manifest_sha256": "8c900dd3cc0830cbbfdd4487178bdc948f403d9e5476cef1fdb0535128221ae8",
+  "max_new_logical_queries": 60,
+  "mode": "execute_preflight",
+  "new_grading_calls": 0,
+  "new_model_calls": 0,
+  "note": "Only changed selected B is exported for later grading. No review reruns. Logical caps do not bound retries, spending or elapsed time; no cross-process financial hard guard.",
+  "repair_ids": [
+    "django__django-11001",
+    "pydata__xarray-4094"
+  ],
+  "requires_live_preflight": false,
+  "retry_settings": {
+    "MINI_MAX_ATTEMPTS": "90",
+    "MINI_RETRY_WAIT_SECONDS": "10",
+    "MSWEA_MODEL_RETRY_STOP_AFTER_ATTEMPT": "1"
+  },
+  "review_context": "fresh",
+  "runtime_verified": true,
+  "settings": {
+    "model_overrides": {
+      "max_output_tokens": 16384,
+      "reasoning_effort": "high"
+    },
+    "query_limit": 30
+  },
+  "shared_quota": {
+    "allowance": 450,
+    "event": "metadata",
+    "ledger": "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/quota/project-d-flash-lite/quota-26-11.jsonl",
+    "min_interval_seconds": 4.0,
+    "remaining_last_known": 450,
+    "reservations_last_known": 0,
+    "scope": "project-d-flash-lite",
+    "snapshot_note": "shared concurrent snapshot, not a reservation or own dispatch count",
+    "version": 1,
+    "window": "quota-26-11"
+  },
+  "skip_ids": [
+    "django__django-11999",
+    "sympy__sympy-14396",
+    "sympy__sympy-18621",
+    "pytest-dev__pytest-7168",
+    "scikit-learn__scikit-learn-13142",
+    "scikit-learn__scikit-learn-12471",
+    "psf__requests-1963",
+    "astropy__astropy-12907"
+  ]
+}

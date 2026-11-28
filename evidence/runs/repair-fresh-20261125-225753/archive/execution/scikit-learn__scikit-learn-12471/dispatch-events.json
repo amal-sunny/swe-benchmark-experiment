@@ -1,0 +1,1208 @@
+[
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 1,
+    "reservation": 224
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 1,
+    "reservation": 224
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 2,
+    "reservation": 225
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 2,
+    "reservation": 225
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 3,
+    "reservation": 226
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 3,
+    "reservation": 226
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 4,
+    "reservation": 227
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 4,
+    "reservation": 227
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 5,
+    "reservation": 228
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 5,
+    "reservation": 228
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 6,
+    "reservation": 229
+  },
+  {
+    "attempt_number": 1,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 6,
+    "reservation": 229,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 2,
+    "event": "reservation",
+    "query_index": 6,
+    "reservation": 230
+  },
+  {
+    "attempt_number": 2,
+    "event": "response",
+    "query_index": 6,
+    "reservation": 230
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 7,
+    "reservation": 231
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 7,
+    "reservation": 231
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 8,
+    "reservation": 232
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 8,
+    "reservation": 232
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 9,
+    "reservation": 233
+  },
+  {
+    "attempt_number": 1,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 9,
+    "reservation": 233,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 2,
+    "event": "reservation",
+    "query_index": 9,
+    "reservation": 234
+  },
+  {
+    "attempt_number": 2,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 9,
+    "reservation": 234,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 3,
+    "event": "reservation",
+    "query_index": 9,
+    "reservation": 235
+  },
+  {
+    "attempt_number": 3,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 9,
+    "reservation": 235,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 4,
+    "event": "reservation",
+    "query_index": 9,
+    "reservation": 236
+  },
+  {
+    "attempt_number": 4,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 9,
+    "reservation": 236,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 5,
+    "event": "reservation",
+    "query_index": 9,
+    "reservation": 237
+  },
+  {
+    "attempt_number": 5,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 9,
+    "reservation": 237,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 6,
+    "event": "reservation",
+    "query_index": 9,
+    "reservation": 238
+  },
+  {
+    "attempt_number": 6,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 9,
+    "reservation": 238,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 7,
+    "event": "reservation",
+    "query_index": 9,
+    "reservation": 239
+  },
+  {
+    "attempt_number": 7,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 9,
+    "reservation": 239,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 8,
+    "event": "reservation",
+    "query_index": 9,
+    "reservation": 240
+  },
+  {
+    "attempt_number": 8,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 9,
+    "reservation": 240,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 9,
+    "event": "reservation",
+    "query_index": 9,
+    "reservation": 241
+  },
+  {
+    "attempt_number": 9,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 9,
+    "reservation": 241,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 10,
+    "event": "reservation",
+    "query_index": 9,
+    "reservation": 242
+  },
+  {
+    "attempt_number": 10,
+    "event": "response",
+    "query_index": 9,
+    "reservation": 242
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 10,
+    "reservation": 243
+  },
+  {
+    "attempt_number": 1,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 10,
+    "reservation": 243,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 2,
+    "event": "reservation",
+    "query_index": 10,
+    "reservation": 244
+  },
+  {
+    "attempt_number": 2,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 10,
+    "reservation": 244,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 3,
+    "event": "reservation",
+    "query_index": 10,
+    "reservation": 245
+  },
+  {
+    "attempt_number": 3,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 10,
+    "reservation": 245,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 4,
+    "event": "reservation",
+    "query_index": 10,
+    "reservation": 246
+  },
+  {
+    "attempt_number": 4,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 10,
+    "reservation": 246,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 5,
+    "event": "reservation",
+    "query_index": 10,
+    "reservation": 247
+  },
+  {
+    "attempt_number": 5,
+    "event": "response",
+    "query_index": 10,
+    "reservation": 247
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 11,
+    "reservation": 248
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 11,
+    "reservation": 248
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 12,
+    "reservation": 249
+  },
+  {
+    "attempt_number": 1,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 12,
+    "reservation": 249,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 2,
+    "event": "reservation",
+    "query_index": 12,
+    "reservation": 250
+  },
+  {
+    "attempt_number": 2,
+    "event": "response",
+    "query_index": 12,
+    "reservation": 250
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 251
+  },
+  {
+    "attempt_number": 1,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 251,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 2,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 252
+  },
+  {
+    "attempt_number": 2,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 252,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 3,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 253
+  },
+  {
+    "attempt_number": 3,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 253,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 4,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 254
+  },
+  {
+    "attempt_number": 4,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 254,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 5,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 255
+  },
+  {
+    "attempt_number": 5,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 255,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 6,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 256
+  },
+  {
+    "attempt_number": 6,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 256,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 7,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 257
+  },
+  {
+    "attempt_number": 7,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 257,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 8,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 258
+  },
+  {
+    "attempt_number": 8,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 258,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 9,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 259
+  },
+  {
+    "attempt_number": 9,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 259,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 10,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 260
+  },
+  {
+    "attempt_number": 10,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 260,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 11,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 261
+  },
+  {
+    "attempt_number": 11,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 261,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 12,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 262
+  },
+  {
+    "attempt_number": 12,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 262,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 13,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 263
+  },
+  {
+    "attempt_number": 13,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 263,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 14,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 264
+  },
+  {
+    "attempt_number": 14,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 264,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 15,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 265
+  },
+  {
+    "attempt_number": 15,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 265,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 16,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 266
+  },
+  {
+    "attempt_number": 16,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 266,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 17,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 267
+  },
+  {
+    "attempt_number": 17,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 267,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 18,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 268
+  },
+  {
+    "attempt_number": 18,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 268,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 19,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 269
+  },
+  {
+    "attempt_number": 19,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 13,
+    "reservation": 269,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 20,
+    "event": "reservation",
+    "query_index": 13,
+    "reservation": 270
+  },
+  {
+    "attempt_number": 20,
+    "event": "response",
+    "query_index": 13,
+    "reservation": 270
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 14,
+    "reservation": 271
+  },
+  {
+    "attempt_number": 1,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 14,
+    "reservation": 271,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 2,
+    "event": "reservation",
+    "query_index": 14,
+    "reservation": 272
+  },
+  {
+    "attempt_number": 2,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 14,
+    "reservation": 272,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 3,
+    "event": "reservation",
+    "query_index": 14,
+    "reservation": 273
+  },
+  {
+    "attempt_number": 3,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 14,
+    "reservation": 273,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 4,
+    "event": "reservation",
+    "query_index": 14,
+    "reservation": 274
+  },
+  {
+    "attempt_number": 4,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 14,
+    "reservation": 274,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 5,
+    "event": "reservation",
+    "query_index": 14,
+    "reservation": 275
+  },
+  {
+    "attempt_number": 5,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 14,
+    "reservation": 275,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 6,
+    "event": "reservation",
+    "query_index": 14,
+    "reservation": 276
+  },
+  {
+    "attempt_number": 6,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 14,
+    "reservation": 276,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 7,
+    "event": "reservation",
+    "query_index": 14,
+    "reservation": 277
+  },
+  {
+    "attempt_number": 7,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 14,
+    "reservation": 277,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 8,
+    "event": "reservation",
+    "query_index": 14,
+    "reservation": 278
+  },
+  {
+    "attempt_number": 8,
+    "event": "response",
+    "query_index": 14,
+    "reservation": 278
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 15,
+    "reservation": 279
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 15,
+    "reservation": 279
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 16,
+    "reservation": 280
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 16,
+    "reservation": 280
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 17,
+    "reservation": 281
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 17,
+    "reservation": 281
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 18,
+    "reservation": 282
+  },
+  {
+    "attempt_number": 1,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 18,
+    "reservation": 282,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 2,
+    "event": "reservation",
+    "query_index": 18,
+    "reservation": 283
+  },
+  {
+    "attempt_number": 2,
+    "event": "response",
+    "query_index": 18,
+    "reservation": 283
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 19,
+    "reservation": 284
+  },
+  {
+    "attempt_number": 1,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 19,
+    "reservation": 284,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 2,
+    "event": "reservation",
+    "query_index": 19,
+    "reservation": 285
+  },
+  {
+    "attempt_number": 2,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 19,
+    "reservation": 285,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 3,
+    "event": "reservation",
+    "query_index": 19,
+    "reservation": 286
+  },
+  {
+    "attempt_number": 3,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 19,
+    "reservation": 286,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 4,
+    "event": "reservation",
+    "query_index": 19,
+    "reservation": 287
+  },
+  {
+    "attempt_number": 4,
+    "event": "response",
+    "query_index": 19,
+    "reservation": 287
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 20,
+    "reservation": 288
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 20,
+    "reservation": 288
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 21,
+    "reservation": 289
+  },
+  {
+    "attempt_number": 1,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 21,
+    "reservation": 289,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 2,
+    "event": "reservation",
+    "query_index": 21,
+    "reservation": 290
+  },
+  {
+    "attempt_number": 2,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 21,
+    "reservation": 290,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 3,
+    "event": "reservation",
+    "query_index": 21,
+    "reservation": 291
+  },
+  {
+    "attempt_number": 3,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 21,
+    "reservation": 291,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 4,
+    "event": "reservation",
+    "query_index": 21,
+    "reservation": 292
+  },
+  {
+    "attempt_number": 4,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 21,
+    "reservation": 292,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 5,
+    "event": "reservation",
+    "query_index": 21,
+    "reservation": 293
+  },
+  {
+    "attempt_number": 5,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 21,
+    "reservation": 293,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 6,
+    "event": "reservation",
+    "query_index": 21,
+    "reservation": 294
+  },
+  {
+    "attempt_number": 6,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 21,
+    "reservation": 294,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 7,
+    "event": "reservation",
+    "query_index": 21,
+    "reservation": 295
+  },
+  {
+    "attempt_number": 7,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 21,
+    "reservation": 295,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 8,
+    "event": "reservation",
+    "query_index": 21,
+    "reservation": 296
+  },
+  {
+    "attempt_number": 8,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 21,
+    "reservation": 296,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 9,
+    "event": "reservation",
+    "query_index": 21,
+    "reservation": 297
+  },
+  {
+    "attempt_number": 9,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 21,
+    "reservation": 297,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 10,
+    "event": "reservation",
+    "query_index": 21,
+    "reservation": 298
+  },
+  {
+    "attempt_number": 10,
+    "event": "response",
+    "query_index": 21,
+    "reservation": 298
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 22,
+    "reservation": 299
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 22,
+    "reservation": 299
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 23,
+    "reservation": 300
+  },
+  {
+    "attempt_number": 1,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 23,
+    "reservation": 300,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 2,
+    "event": "reservation",
+    "query_index": 23,
+    "reservation": 301
+  },
+  {
+    "attempt_number": 2,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 23,
+    "reservation": 301,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 3,
+    "event": "reservation",
+    "query_index": 23,
+    "reservation": 302
+  },
+  {
+    "attempt_number": 3,
+    "event": "response",
+    "query_index": 23,
+    "reservation": 302
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 24,
+    "reservation": 303
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 24,
+    "reservation": 303
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 25,
+    "reservation": 304
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 25,
+    "reservation": 304
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 26,
+    "reservation": 305
+  },
+  {
+    "attempt_number": 1,
+    "event": "response",
+    "query_index": 26,
+    "reservation": 305
+  },
+  {
+    "attempt_number": 1,
+    "event": "reservation",
+    "query_index": 27,
+    "reservation": 306
+  },
+  {
+    "attempt_number": 1,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 27,
+    "reservation": 306,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 2,
+    "event": "reservation",
+    "query_index": 27,
+    "reservation": 307
+  },
+  {
+    "attempt_number": 2,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 27,
+    "reservation": 307,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 3,
+    "event": "reservation",
+    "query_index": 27,
+    "reservation": 308
+  },
+  {
+    "attempt_number": 3,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 27,
+    "reservation": 308,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 4,
+    "event": "reservation",
+    "query_index": 27,
+    "reservation": 309
+  },
+  {
+    "attempt_number": 4,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 27,
+    "reservation": 309,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 5,
+    "event": "reservation",
+    "query_index": 27,
+    "reservation": 310
+  },
+  {
+    "attempt_number": 5,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 27,
+    "reservation": 310,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 6,
+    "event": "reservation",
+    "query_index": 27,
+    "reservation": 311
+  },
+  {
+    "attempt_number": 6,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 27,
+    "reservation": 311,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 7,
+    "event": "reservation",
+    "query_index": 27,
+    "reservation": 312
+  },
+  {
+    "attempt_number": 7,
+    "error_type": "ServiceUnavailableError",
+    "event": "error",
+    "query_index": 27,
+    "reservation": 312,
+    "retry_after_seconds": 0.0
+  },
+  {
+    "attempt_number": 8,
+    "event": "reservation",
+    "query_index": 27,
+    "reservation": 313
+  },
+  {
+    "attempt_number": 8,
+    "event": "response",
+    "query_index": 27,
+    "reservation": 313
+  }
+]

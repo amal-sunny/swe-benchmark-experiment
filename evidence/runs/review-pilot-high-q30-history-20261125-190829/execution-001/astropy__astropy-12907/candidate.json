@@ -1,0 +1,6 @@
+{
+  "decision": "abstain",
+  "reason": "I can't demonstrate a residual failure on A.",
+  "stop_reason": "explicit_abstention",
+  "submission_query_index": 10
+}

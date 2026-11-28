@@ -1,0 +1,20 @@
+[
+  {
+    "image_id": "sha256:6bcd1fe581af0796691ac3527b940d43e5e1bfd6539adeecebb12f3e4b25dc2c",
+    "kind": "local_image",
+    "succeeded": true
+  },
+  {
+    "A_applied": true,
+    "A_sha256": "2de5c2dfde88c4b0a82e5d3d5279878f21f29d2ce8a5ce4e8faca926731ef08e",
+    "base_commit": "a64cf2d5476e7bbda099b34c40b7be1880dbd39a",
+    "clean_base": true,
+    "kind": "restore_A",
+    "succeeded": true
+  },
+  {
+    "kind": "cleanup",
+    "succeeded": true,
+    "synchronous": true
+  }
+]

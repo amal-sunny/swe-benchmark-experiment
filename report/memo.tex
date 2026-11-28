@@ -1,0 +1,215 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,margin=18mm]{geometry}
+\usepackage{amsmath,booktabs,xcolor,pgfplots}
+\usepackage[hidelinks]{hyperref}
+\pgfplotsset{compat=1.18}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\textfloatsep}{8pt}
+\setlength{\intextsep}{8pt}
+\newcommand{\heading}[1]{\par\medskip\noindent\textbf{#1.}\enspace}
+\newcommand{\artifact}[1]{\nolinkurl{#1}}
+\pagestyle{plain}
+
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Counterexample Review versus More Generation}\par
+\smallskip
+{\large An exploratory study of inference-time compute for software repair}\par
+\smallskip
+{\small Ten fixed SWE-bench Lite tasks \enspace$\cdot$\enspace 28 November 2026}
+\end{center}
+
+\textbf{Finding.} Fresh-context review followed by selective, history-retaining repair
+improves the default baseline from \textbf{5/10 to 6/10}, but independent high-reasoning
+generation achieves \textbf{9/10 at lower recorded response price and fewer queries}.
+This is a negative result for the tested review configuration, not evidence that review
+never helps. No training or fine-tuning is used.
+
+\heading{Question and hypothesis}
+Can a fresh reviewer find counterexamples that make additional coding-agent compute
+more useful than simply allocating it to generation? We separate fault discovery from
+correction: a fresh context should challenge the solver's commitment to its patch,
+while retained solving history should reduce reconstruction during repair.
+\begin{center}
+\fbox{\begin{tabular}{c}
+Generate and freeze A $\longrightarrow$ fresh-context counterexample review\\
+$\longrightarrow$ public replay gate $\longrightarrow$ sparse repair retaining A's solving history
+\end{tabular}}
+\end{center}
+Only routed tasks receive repair. The gate checks evidence structure and independent
+public reproduction against restored A; it does \emph{not} certify the expectation's
+semantic correctness. Native changed-B submission selects B without a post-submission
+public-check gate. Official grades never select a branch or revert B to A.
+
+\heading{Benchmark and implementation}
+We use ten fixed tasks across seven repositories from \artifact{SWE-bench/SWE-bench_Lite},
+test split, dataset revision \artifact{b0dde1093fe417d83b7184254edf8199c1f0dff5}.
+This alternative to DeepSWE supplies public issues, pinned base commits and objective
+official Docker grading. Historical feasibility, cost and cross-model disagreement
+informed selection: the cohort is not random or representative. Mini SWE-agent 2.4.6,
+commit \artifact{04d809ceab9df28f9adaed044884180159172930}, uses
+\artifact{gemini/gemini-3.5-flash-lite}. Solver, reviewer and repair inputs exclude gold
+patches and hidden grader material. Public repository source/tests remain available.
+
+\heading{Main comparison}
+Table~\ref{tab:main} uses a retrospective 100-query A cap, at most 30 review queries and
+30 repair queries. SymPy-18621 and scikit-learn-13142 do not submit within A's cap and
+remain DNF in the fixed ten-task denominator; eight A patches qualify for review.
+The independent high baseline is a separate solve with high reasoning and a native
+100-step ceiling, not a replay of default A.
+\begin{table}[h!]
+\centering
+\caption{Ten-task totals. USD means recorded bill-equivalent response prices,
+not invoices; the last row is a hypothetical sensitivity scenario.}
+\label{tab:main}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Policy & USD & Queries & Resolved\\
+\midrule
+\input{figures/summary_rows.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\heading{Controls and research basis}
+On eight eligible tasks, default/minimal fresh review costs \$0.18311939 over 143 calls,
+finds no candidate and retains A at 5/10. Minimal is the user-reported provider default,
+requested by omitting a reasoning override, not ``thinking off.'' History review
+costs \$0.20800649 over 73 calls; it submits a Django candidate but has no repair B or
+observed final policy outcome. It changes the role to reviewer and explicitly forbids
+continued solving: it is \emph{not ordinary solver continuation}. Fresh high review
+costs \$0.33811094 over 155 calls and routes two tasks. Self-Refine~[1] and Reflexion~[2]
+motivate critique and feedback-conditioned retries, not causal superiority of our design.
+
+\newpage
+\section*{Budget trade-offs and the strongest negative finding}
+
+\heading{Shared-query replay}
+We derive $B\in\{20,30,50,75,100,130,160\}$ from saved trajectories, not new model runs.
+Each task shares $B$ across A, review and repair, subject to stage caps 100/30/30.
+No A submission means DNF; incomplete review/repair retains submitted A while charging
+all consumed responses. Only completed submissions have grade-linked outcomes.
+Recorded prompts, cache hits and response prices stay fixed. These are matched query
+caps, \emph{not matched dollar ceilings or newly budget-aware behavior}.
+
+\begin{figure}[h!]
+\centering
+\input{figures/budget_curves.tex}
+\caption{Discrete fixed-trace budget samples. Left: recorded-prefix response price
+versus successes. Right: successes versus per-task total query cap. All counts use the
+same ten tasks. Co-located samples remain; no interpolation or confidence band is
+implied. Cache savings are not included. Source: \artifact{results/budget_policies.csv}.}
+\label{fig:curves}
+\end{figure}
+
+\heading{Frontier and resource choice}
+Across the supplied grid, positive-success nondominated points are default A at
+$B=30,50,100$ and high generation at $B=50,75$; larger-cap ties remain.
+Review/repair is dominated or tied. Default A at $B=50$ obtains four successes for
+\$0.64786365; high generation at $B=75$ obtains nine for \$1.20039221. High's
+$B=50\rightarrow75$ increase adds three submitted successes for \$0.01823574, while
+A gains none. These are discrete submission boundaries, not smooth returns. The
+zero-success $B=20$ frontier is relative to this positive-budget grid: doing nothing
+costs less. Plateaus beyond stage caps do not prove arbitrary extra compute useless.
+
+\heading{Selection boundaries and repair diagnosis}
+Django's recovery completes at 64 queries ($27+28+9$); Xarray's B needs 101
+($63+19+19$). At $B=100$, Xarray keeps A after 18 repair queries, giving a pipeline
+price of \$1.28755817, versus \$1.28979864 with all 739 calls. Both its A and B are
+unresolved. Primary \artifact{repair-fresh-20261125-215551} officially graded only
+two byte-changed B patches: Django resolves and Xarray does not. The reported 6/10
+composes these with provenance-matched unchanged-A grades, not a fresh full-cohort regrade.
+Xarray B has identical source hunks/blob IDs to A; only the diff index-line mode changes
+from 100755 to 100644. This is not a demonstrated chmod correction. All 19 calls and
+\$0.05220589 remain counted and B stays selected. Repeat \artifact{225753} uses the same
+30-call cap; identical Django B and fallback Xarray A are not another observed six-success
+policy or separate official grading result.
+
+\heading{Hypothetical cache sensitivity}
+Only consumed new repair inputs receive extra modeled cache credit. Let $P$ be repair
+prompt tokens, $C$ effective existing cached tokens, and $E$ full final-A prompt tokens:
+7,498 for Django and 27,210 for Xarray. Assuming aligned leading cache,
+\[
+ H=\min\!\bigl(P-C,\,\max(0,E-C)\bigr),\qquad
+ \Delta\mathrm{USD}=\frac{(0.30-0.03)\sum H}{10^6}.
+\]
+Rates per million tokens are \$0.30 uncached input, \$0.03 cached input and \$2.50 output,
+reconciled to saved prices and user-attested accurate. Credit is \$0.01080864;
+repair becomes \$0.05584491 and the normalized pipeline \$1.27899000, with unchanged
+6/10 and 739 calls. Aggregate token counts do not prove prefix overlap, cache eligibility,
+TTL or actual financial savings. Raw evidence is never repriced.
+
+\newpage
+\section*{Interpretation, spending boundary and next experiment}
+
+\heading{Principal limitation: expensive, weakly verified review}
+Fresh high review spends \$0.33811094 before \$0.06665355 of repair for one net gain:
+detection costs about five times repair. A history Django proposal identifies the same
+\artifact{get_extra_select} omission as fresh review but forbids a substring across the
+whole SQL statement, incorrectly rejecting legitimate CASE text. Fresh review instead
+checks the first extra SELECT expression does not start with \artifact{then}.
+Repeated failure is not a sound oracle; these are not independent defect discoveries.
+Official success confirms the selected Django patch's benchmark result, not every
+reviewer assertion. History review's missing repair also prevents a final-policy comparison.
+
+\heading{Accounting and the \$100 boundary}
+The selected historical A subtotal is \$1.68695807; all nine fresh reviews plus primary
+repair yield \$2.15681867. The scoped ledger includes controls and repeat repair:
+\textbf{\$3.94140068 across 1,904 unique response IDs}, excluding repeated A history.
+Its boundary is 18 exported run directories and three grading campaigns, not all project
+or account activity. On 2026-11-28 the user attested \textbf{\$0 actual selected-run API
+charges} and accurate bill-equivalent rates; this is not independent invoice verification.
+Failed sklearn has 438 saved prices over 439 calls; two initial failure trajectories
+and unsaved failed usage/prices remain unknown, not zero. Unselected campaigns and
+host/grader compute are outside scope. Infrastructure-only replacements are excluded
+only from normalized policy cost; format errors, unfinished work and unsuccessful
+repairs remain priced. See \artifact{report/operations.md} and
+\artifact{report/operator_attestations.json}.
+
+\heading{Operational time, not intrinsic speed}
+Logs recover 20/22 generation dispatch-to-save bounds, all 31 saved review/repair phase
+durations and 21 grader lifecycle bounds. Source coordinates and missing reasons are
+in \artifact{results/operational_intervals.csv}. Overlapping intervals are not summed.
+Free-tier quota pacing, retries and tools confound intrinsic speed; provider latency,
+budget-prefix runtime and whole-policy elapsed time are not established. The latency
+waiver is user-reported verbal/private guidance, not public written proof; the original
+challenge remains unchanged. Fewer calls alone do not establish faster completion.
+
+\heading{Cheapest falsification, not yet run}
+Without new model calls, replay each frozen public check against A and fresh B; inspect
+its assertion against the public contract, especially Django's SQL scope. Checks that
+fail both or pass both cannot distinguish the alleged defect from its correction and
+would weaken the claimed mechanism even if official success stays six. Then predeclare
+a lower-review-budget comparison against generation at the same total resource caps;
+current traces do not establish the smallest useful review allowance.
+
+\heading{Two-week research bet}
+Week 1: freeze tasks, prompts, source/configuration pins, replay rules and dollar safeguards;
+randomize repeated comparisons of high generation, ordinary continuation, fresh
+review/repair and history review/repair at matched caps. Keep retries, failures, actual
+prices, wall time and grade-independent selections. Audit narrower checks before paying
+for long reviews. Week 2: replicate on held-out tasks and a wider objectively graded
+benchmark; report variation rather than the best seed. Continue only if gated repair
+beats high generation at matched resources and valid oracles survive independent replay;
+otherwise prefer generation and use review diagnostically. Larger-budget candidate
+portfolios (Agentless/CodeT), branching search (SWE-Search) and reflection memory remain
+\emph{proposals only}, described in \artifact{report/related_work.md}.
+
+\heading{Reliability and replication}
+Feasibility selection, repeated cohort inspection and evolving effort/prompts preclude
+causal context/effort claims or population generalization. The repository preserves
+selected runtime prompts, tool outputs, patches, grade bindings and redacted evidence;
+the implementation-assistant session outside the workspace is unavailable. Fresh-host
+instructions/planner are offline checked, not live-validated. The preserved pilot requires
+exactly nine eligible seeds and four-second pacing, stopping on a cap-excluded tenth task;
+SDK resolution, images and provider compatibility remain external. See
+\artifact{implementation/REPRODUCE.md} and \artifact{report/replication.md}.
+
+\smallskip
+{\small\textbf{References.}
+[1] Self-Refine: Iterative Refinement with Self-Feedback, \href{https://arxiv.org/abs/2303.17651}{arXiv:2303.17651}.
+[2] Reflexion: Language Agents with Verbal Reinforcement Learning, \href{https://arxiv.org/abs/2303.11366}{arXiv:2303.11366}.
+See \artifact{report/related_work.md} for source verification and remaining related work.}
+\end{document}

@@ -1,0 +1,24 @@
+[
+  {
+    "attempt_number": 1,
+    "event": "clock_recovered",
+    "monotonic_wait_seconds": 0.5005506760062417,
+    "operation": "reservation",
+    "query_index": 13,
+    "reason_code": "clock_caught_up",
+    "recovery_timeout_seconds": 30.0,
+    "reservation": 248,
+    "wall_delta_seconds": -0.49979591369628906
+  },
+  {
+    "attempt_number": 4,
+    "event": "clock_recovered",
+    "monotonic_wait_seconds": 0.9049398770002881,
+    "operation": "outcome",
+    "query_index": 16,
+    "reason_code": "clock_caught_up",
+    "recovery_timeout_seconds": 30.0,
+    "reservation": 254,
+    "wall_delta_seconds": -0.897843599319458
+  }
+]

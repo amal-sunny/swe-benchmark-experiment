@@ -1,0 +1,6 @@
+{
+  "decision": "abstain",
+  "reason": "Patched A successfully fixes the OneHotEncoder ignore unknown error when categories are strings. No residual failure can be demonstrated.",
+  "stop_reason": "explicit_abstention",
+  "submission_query_index": 10
+}

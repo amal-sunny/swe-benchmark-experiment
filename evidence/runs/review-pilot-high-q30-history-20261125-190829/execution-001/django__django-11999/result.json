@@ -1,0 +1,176 @@
+{
+  "A_sha256": "bb79e474116faee7e977fd2c6c0235533b83f84aa13659cd3ae1af62e17c8ef5",
+  "accounting": {
+    "accounting_error": null,
+    "actual_eligibility": "unknown",
+    "actual_usage_priced_cost_usd": 0.01859421,
+    "assistant_responses": 4,
+    "billable_retries": null,
+    "billable_retries_reconciled": false,
+    "billing_cost_usd": null,
+    "billing_note": "calculated response pricing, not a reconciled invoice; unknown response costs and failed dispatch billing remain unknown; no cross-process $100 hard guard",
+    "cost_known": true,
+    "cost_usd": 0.01859421,
+    "dispatch_event_attribution": "this model's own durable reservation-linked adapter events; shared-ledger deltas are separate; not HTTP request counts or invoice charges",
+    "elapsed_seconds": 41.274526412998966,
+    "failed_dispatch_billing": "unknown; not discounted by cache scenarios",
+    "format_error_responses": 0,
+    "known_cost_subtotal_usd": 0.01859421,
+    "logical_model_queries": 4,
+    "physical_gate_counters": {
+      "after": {
+        "errors": 12,
+        "reservations": 188,
+        "responses": 176
+      },
+      "attribution": "shared concurrent ledger deltas may include other callers; not pilot-only dispatch counts",
+      "before": {
+        "errors": 11,
+        "reservations": 183,
+        "responses": 172
+      },
+      "delta": {
+        "errors": 1,
+        "reservations": 5,
+        "responses": 4
+      }
+    },
+    "pilot_dispatch_counters": {
+      "errors": 1,
+      "reservations": 5,
+      "responses": 4
+    },
+    "pricing": null,
+    "pricing_source": "native_mini_litellm_response_pricing",
+    "provider_responses_recorded": 4,
+    "quota_clock_summary": {
+      "attribution": "this model's own quota clock events; not shared-ledger or provider counts",
+      "errors": 0,
+      "recoveries": 0,
+      "telemetry_complete": true
+    },
+    "response_accounting_complete": true,
+    "responses": [
+      {
+        "cost_known": true,
+        "cost_usd": 0.0120845,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": null,
+          "completion_tokens": 26,
+          "prompt_tokens": 40065,
+          "reasoning_tokens": null,
+          "total_tokens": 40091
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.0019392499999999998,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 38535,
+          "completion_tokens": 23,
+          "prompt_tokens": 40954,
+          "reasoning_tokens": null,
+          "total_tokens": 40977
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.0021605599999999997,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 38532,
+          "completion_tokens": 26,
+          "prompt_tokens": 41664,
+          "reasoning_tokens": null,
+          "total_tokens": 41690
+        }
+      },
+      {
+        "cost_known": true,
+        "cost_usd": 0.0024099,
+        "format_error": false,
+        "free_tier_eligible": null,
+        "role": "assistant",
+        "usage": {
+          "cached_tokens": 38530,
+          "completion_tokens": 39,
+          "prompt_tokens": 42385,
+          "reasoning_tokens": null,
+          "total_tokens": 42424
+        }
+      }
+    ],
+    "sdk_dispatch_reservations": null,
+    "task_budget_summary": {
+      "finalization_slots": 3,
+      "inspection_phase_queries": 4,
+      "invalid_submission_attempts": 0,
+      "logical_queries_remaining": 26,
+      "logical_queries_used": 4,
+      "logical_query_limit": 30,
+      "note": "Unspent task queries are not transferable; logical limits do not cap SDK retries.",
+      "submission_only_phase_queries": 0,
+      "termination_scope": "task",
+      "unspent_queries_transferable": false
+    },
+    "usage": {
+      "cached_tokens": null,
+      "completion_tokens": 114,
+      "prompt_tokens": 165068,
+      "reasoning_tokens": null,
+      "total_tokens": 165182
+    }
+  },
+  "accounting_error": null,
+  "campaign_stop_required": false,
+  "candidate": {
+    "decision": "abstain",
+    "reason": "I can't demonstrate a residual failure on A.",
+    "stop_reason": "explicit_abstention",
+    "submission_query_index": 4
+  },
+  "failure_code": null,
+  "failure_replay_index": null,
+  "failure_scope": null,
+  "failure_stage": null,
+  "finalization_errors": [],
+  "gate": {
+    "action": "keep_A",
+    "repair_authorized": false,
+    "semantic_assessment": "model_assessed",
+    "status": "abstain_keep_A",
+    "structural_gate_passed": false,
+    "trusted_semantic_oracle": false
+  },
+  "image_id": "sha256:3c7e7f035f611b17f2093ee6409364bc28cce8b9bac266b9590db762d197607e",
+  "instance_id": "django__django-11999",
+  "quota_clock_error": null,
+  "rejection_reason": null,
+  "replays": [],
+  "review_stop_reason": "explicit_abstention",
+  "runtime_error": null,
+  "stop_reason": "explicit_abstention",
+  "submission_query_index": 4,
+  "submission_stop_reason": "explicit_abstention",
+  "task_budget_summary": {
+    "finalization_slots": 3,
+    "inspection_phase_queries": 4,
+    "invalid_submission_attempts": 0,
+    "logical_queries_remaining": 26,
+    "logical_queries_used": 4,
+    "logical_query_limit": 30,
+    "note": "Unspent task queries are not transferable; logical limits do not cap SDK retries.",
+    "submission_only_phase_queries": 0,
+    "termination_scope": "task",
+    "unspent_queries_transferable": false
+  },
+  "unsubmitted_probe_status": "not_assessed"
+}

@@ -1,0 +1,5 @@
+{
+  "instance_id": "psf__requests-1963",
+  "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+  "model_patch": "diff --git a/requests/sessions.py b/requests/sessions.py\nindex 425db22..a4e4b85 100755\n--- a/requests/sessions.py\n+++ b/requests/sessions.py\n@@ -88,7 +88,7 @@ class SessionRedirectMixin(object):\n         i = 0\n \n         while resp.is_redirect:\n-            prepared_request = req.copy()\n+            prepared_request = resp.request.copy()\n \n             resp.content  # Consume socket so it can be released\n \n@@ -99,7 +99,7 @@ class SessionRedirectMixin(object):\n             resp.close()\n \n             url = resp.headers['location']\n-            method = req.method\n+            method = resp.request.method\n \n             # Handle redirection without scheme (see: RFC 1808 Section 4)\n             if url.startswith('//'):\n"
+}

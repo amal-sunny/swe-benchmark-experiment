@@ -1,0 +1,12 @@
+{
+  "django__django-11001": {
+    "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+    "instance_id": "django__django-11001",
+    "model_patch": "diff --git a/django/db/models/sql/compiler.py b/django/db/models/sql/compiler.py\nindex 7649c39262..57150f96dc 100755\n--- a/django/db/models/sql/compiler.py\n+++ b/django/db/models/sql/compiler.py\n@@ -32,7 +32,7 @@ class SQLCompiler:\n         self.select = None\n         self.annotation_col_map = None\n         self.klass_info = None\n-        self.ordering_parts = re.compile(r'(.*)\\s(ASC|DESC)(.*)')\n+        self.ordering_parts = re.compile(r'(.*)\\s(ASC|DESC)(.*)', re.DOTALL)\n         self._meta_ordering = None\n \n     def setup_query(self):\n"
+  },
+  "pytest-dev__pytest-7168": {
+    "model_name_or_path": "gemini/gemini-3.5-flash-lite",
+    "instance_id": "pytest-dev__pytest-7168",
+    "model_patch": "diff --git a/src/_pytest/_io/saferepr.py b/src/_pytest/_io/saferepr.py\nindex 23af4d0bb..4504b9912 100755\n--- a/src/_pytest/_io/saferepr.py\n+++ b/src/_pytest/_io/saferepr.py\n@@ -19,8 +19,16 @@ def _format_repr_exception(exc: BaseException, obj: Any) -> str:\n         raise\n     except BaseException as exc:\n         exc_info = \"unpresentable exception ({})\".format(_try_repr_or_str(exc))\n+\n+    try:\n+        class_name = type(obj).__name__\n+    except (KeyboardInterrupt, SystemExit):\n+        raise\n+    except BaseException:\n+        class_name = \"<unknown>\"\n+\n     return \"<[{} raised in repr()] {} object at 0x{:x}>\".format(\n-        exc_info, obj.__class__.__name__, id(obj)\n+        exc_info, class_name, id(obj)\n     )\n \n \n"
+  }
+}

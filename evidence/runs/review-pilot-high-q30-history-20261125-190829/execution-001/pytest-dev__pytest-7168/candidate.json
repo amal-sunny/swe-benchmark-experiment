@@ -1,0 +1,6 @@
+{
+  "decision": "abstain",
+  "reason": "Patched A correctly resolves the issue; no residual failure is observed.",
+  "stop_reason": "explicit_abstention",
+  "submission_query_index": 7
+}

@@ -1,0 +1,6 @@
+{
+  "dataset": "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/eval-001/dataset.jsonl",
+  "split": "test",
+  "task_repo": null,
+  "created_at": "2026-11-22T21:35:53+00:00"
+}

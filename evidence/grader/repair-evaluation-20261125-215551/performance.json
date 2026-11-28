@@ -1,0 +1,401 @@
+{
+  "accounting": {
+    "all_source_attempts": {
+      "attempt_count": 2,
+      "cost_known": false,
+      "cost_usd": null,
+      "known_cost_subtotal_usd": null,
+      "logical_model_calls": null
+    },
+    "selected_candidates": {
+      "attempt_count": 2,
+      "cost_known": false,
+      "cost_usd": null,
+      "known_cost_subtotal_usd": null,
+      "logical_model_calls": null
+    },
+    "selected_task_all_attempts": {
+      "attempt_count": 2,
+      "cost_known": false,
+      "cost_usd": null,
+      "known_cost_subtotal_usd": null,
+      "logical_model_calls": null
+    }
+  },
+  "bundle": "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/repair-evaluation-20261125-215551",
+  "cohort_denominator": 10,
+  "counts": {
+    "empty_patch": 0,
+    "grading_infra_error": 0,
+    "not_graded": 0,
+    "resolved": 1,
+    "unresolved": 1
+  },
+  "evaluation": {
+    "command": [
+      "/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/venv/bin/python",
+      "-I",
+      "-B",
+      "-m",
+      "swebench.harness.run_evaluation",
+      "--dataset_name",
+      "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/repair-evaluation-20261125-215551/dataset.jsonl",
+      "--split",
+      "test",
+      "--predictions_path",
+      "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/repair-evaluation-20261125-215551/predictions.jsonl",
+      "--instance_ids",
+      "django__django-11001",
+      "pydata__xarray-4094",
+      "--max_workers",
+      "1",
+      "--run_id",
+      "eval-bd934755840a"
+    ],
+    "cwd": "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/repair-evaluation-20261125-215551/evaluation/eval-bd934755840a",
+    "evaluation_wall_seconds": 95.66884260201186,
+    "harness_commit": "02e7a74ffd0b707aab73d203fe87bdc7c76afc8e",
+    "installed_harness": {
+      "direct_url": {
+        "url": "https://github.com/SWE-bench/SWE-bench.git",
+        "vcs_info": {
+          "commit_id": "02e7a74ffd0b707aab73d203fe87bdc7c76afc8e",
+          "requested_revision": "02e7a74ffd0b707aab73d203fe87bdc7c76afc8e",
+          "vcs": "git"
+        }
+      },
+      "python": [
+        3,
+        12,
+        3
+      ],
+      "version": "5.0.2"
+    },
+    "mode": "execute",
+    "returncode": 0,
+    "run_id": "eval-bd934755840a"
+  },
+  "evaluation_sha256": "5d6ba2d8497ac05a4e87608225221dd48cf5f7073b290735c944715a12c415bf",
+  "full_cohort_observed_resolved_rate": 0.1,
+  "full_cohort_rate_kind": "lower_bound_pipeline_metric",
+  "generation_counts": {
+    "empty_patch": 0,
+    "missing_generation": 0,
+    "nonempty_patch": 2
+  },
+  "manifest_sha256": "3f406dae02d73c1e1eb77de454588c1082830a6463ced6ac00668fe4be7c5b77",
+  "observed_resolved_rate": 0.5,
+  "observed_resolved_rate_kind": "complete_selected_accuracy",
+  "reports": [
+    {
+      "path": "/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/repair-evaluation-20261125-215551/evaluation/eval-bd934755840a/logs/evaluation/eval-bd934755840a/results.json",
+      "sha256": "ebc244a8169e9f60b3c2c8bccfa8d5740c8113c099fdf3bb01f82efe106ed748"
+    }
+  ],
+  "resolved_rate_among_valid_graded": 0.5,
+  "schema": 1,
+  "selected_denominator": 2,
+  "tasks": [
+    {
+      "all_attempts": {
+        "attempt_count": 1,
+        "cost_known": false,
+        "cost_usd": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null
+      },
+      "generation_completed": false,
+      "generation_status": "missing_generation",
+      "grading_status": "not_selected",
+      "harness_detail": null,
+      "instance_id": "django__django-11999",
+      "selected": false,
+      "selected_candidate": {
+        "assistant_responses": null,
+        "cost_known": false,
+        "cost_usd": null,
+        "exit_status": null,
+        "failed_dispatch_billing_unknown": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null,
+        "patch_nonempty": false,
+        "prediction_present": false,
+        "provider_responses": null,
+        "responses": [],
+        "sdk_dispatch_reservations": null,
+        "trajectory_present": false
+      }
+    },
+    {
+      "all_attempts": {
+        "attempt_count": 1,
+        "cost_known": false,
+        "cost_usd": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null
+      },
+      "generation_completed": true,
+      "generation_status": "nonempty_patch",
+      "grading_status": "resolved",
+      "harness_detail": null,
+      "instance_id": "django__django-11001",
+      "selected": true,
+      "selected_candidate": {
+        "assistant_responses": null,
+        "cost_known": false,
+        "cost_usd": null,
+        "exit_status": "Submitted",
+        "failed_dispatch_billing_unknown": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null,
+        "patch_nonempty": true,
+        "prediction_present": true,
+        "provider_responses": null,
+        "responses": [],
+        "sdk_dispatch_reservations": null,
+        "trajectory_present": false
+      }
+    },
+    {
+      "all_attempts": {
+        "attempt_count": 1,
+        "cost_known": false,
+        "cost_usd": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null
+      },
+      "generation_completed": false,
+      "generation_status": "missing_generation",
+      "grading_status": "not_selected",
+      "harness_detail": null,
+      "instance_id": "sympy__sympy-14396",
+      "selected": false,
+      "selected_candidate": {
+        "assistant_responses": null,
+        "cost_known": false,
+        "cost_usd": null,
+        "exit_status": null,
+        "failed_dispatch_billing_unknown": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null,
+        "patch_nonempty": false,
+        "prediction_present": false,
+        "provider_responses": null,
+        "responses": [],
+        "sdk_dispatch_reservations": null,
+        "trajectory_present": false
+      }
+    },
+    {
+      "all_attempts": {
+        "attempt_count": 1,
+        "cost_known": false,
+        "cost_usd": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null
+      },
+      "generation_completed": false,
+      "generation_status": "missing_generation",
+      "grading_status": "not_selected",
+      "harness_detail": null,
+      "instance_id": "sympy__sympy-18621",
+      "selected": false,
+      "selected_candidate": {
+        "assistant_responses": null,
+        "cost_known": false,
+        "cost_usd": null,
+        "exit_status": null,
+        "failed_dispatch_billing_unknown": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null,
+        "patch_nonempty": false,
+        "prediction_present": false,
+        "provider_responses": null,
+        "responses": [],
+        "sdk_dispatch_reservations": null,
+        "trajectory_present": false
+      }
+    },
+    {
+      "all_attempts": {
+        "attempt_count": 1,
+        "cost_known": false,
+        "cost_usd": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null
+      },
+      "generation_completed": false,
+      "generation_status": "missing_generation",
+      "grading_status": "not_selected",
+      "harness_detail": null,
+      "instance_id": "pytest-dev__pytest-7168",
+      "selected": false,
+      "selected_candidate": {
+        "assistant_responses": null,
+        "cost_known": false,
+        "cost_usd": null,
+        "exit_status": null,
+        "failed_dispatch_billing_unknown": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null,
+        "patch_nonempty": false,
+        "prediction_present": false,
+        "provider_responses": null,
+        "responses": [],
+        "sdk_dispatch_reservations": null,
+        "trajectory_present": false
+      }
+    },
+    {
+      "all_attempts": {
+        "attempt_count": 1,
+        "cost_known": false,
+        "cost_usd": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null
+      },
+      "generation_completed": false,
+      "generation_status": "missing_generation",
+      "grading_status": "not_selected",
+      "harness_detail": null,
+      "instance_id": "scikit-learn__scikit-learn-13142",
+      "selected": false,
+      "selected_candidate": {
+        "assistant_responses": null,
+        "cost_known": false,
+        "cost_usd": null,
+        "exit_status": null,
+        "failed_dispatch_billing_unknown": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null,
+        "patch_nonempty": false,
+        "prediction_present": false,
+        "provider_responses": null,
+        "responses": [],
+        "sdk_dispatch_reservations": null,
+        "trajectory_present": false
+      }
+    },
+    {
+      "all_attempts": {
+        "attempt_count": 1,
+        "cost_known": false,
+        "cost_usd": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null
+      },
+      "generation_completed": false,
+      "generation_status": "missing_generation",
+      "grading_status": "not_selected",
+      "harness_detail": null,
+      "instance_id": "scikit-learn__scikit-learn-12471",
+      "selected": false,
+      "selected_candidate": {
+        "assistant_responses": null,
+        "cost_known": false,
+        "cost_usd": null,
+        "exit_status": null,
+        "failed_dispatch_billing_unknown": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null,
+        "patch_nonempty": false,
+        "prediction_present": false,
+        "provider_responses": null,
+        "responses": [],
+        "sdk_dispatch_reservations": null,
+        "trajectory_present": false
+      }
+    },
+    {
+      "all_attempts": {
+        "attempt_count": 1,
+        "cost_known": false,
+        "cost_usd": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null
+      },
+      "generation_completed": false,
+      "generation_status": "missing_generation",
+      "grading_status": "not_selected",
+      "harness_detail": null,
+      "instance_id": "psf__requests-1963",
+      "selected": false,
+      "selected_candidate": {
+        "assistant_responses": null,
+        "cost_known": false,
+        "cost_usd": null,
+        "exit_status": null,
+        "failed_dispatch_billing_unknown": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null,
+        "patch_nonempty": false,
+        "prediction_present": false,
+        "provider_responses": null,
+        "responses": [],
+        "sdk_dispatch_reservations": null,
+        "trajectory_present": false
+      }
+    },
+    {
+      "all_attempts": {
+        "attempt_count": 1,
+        "cost_known": false,
+        "cost_usd": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null
+      },
+      "generation_completed": false,
+      "generation_status": "missing_generation",
+      "grading_status": "not_selected",
+      "harness_detail": null,
+      "instance_id": "astropy__astropy-12907",
+      "selected": false,
+      "selected_candidate": {
+        "assistant_responses": null,
+        "cost_known": false,
+        "cost_usd": null,
+        "exit_status": null,
+        "failed_dispatch_billing_unknown": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null,
+        "patch_nonempty": false,
+        "prediction_present": false,
+        "provider_responses": null,
+        "responses": [],
+        "sdk_dispatch_reservations": null,
+        "trajectory_present": false
+      }
+    },
+    {
+      "all_attempts": {
+        "attempt_count": 1,
+        "cost_known": false,
+        "cost_usd": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null
+      },
+      "generation_completed": true,
+      "generation_status": "nonempty_patch",
+      "grading_status": "unresolved",
+      "harness_detail": null,
+      "instance_id": "pydata__xarray-4094",
+      "selected": true,
+      "selected_candidate": {
+        "assistant_responses": null,
+        "cost_known": false,
+        "cost_usd": null,
+        "exit_status": "Submitted",
+        "failed_dispatch_billing_unknown": null,
+        "known_cost_subtotal_usd": null,
+        "logical_model_calls": null,
+        "patch_nonempty": true,
+        "prediction_present": true,
+        "provider_responses": null,
+        "responses": [],
+        "sdk_dispatch_reservations": null,
+        "trajectory_present": false
+      }
+    }
+  ],
+  "valid_graded_count": 2
+}

@@ -1,0 +1,17 @@
+{
+  "billable_retries": null,
+  "billable_retries_reconciled": false,
+  "cost_known": true,
+  "cost_usd": 0.40320705,
+  "known_cost_subtotal_usd": 0.40320705,
+  "logical_model_queries": 184,
+  "sdk_dispatch_reservations": null,
+  "sum_phase_elapsed_seconds": 4083.6105064550065,
+  "usage": {
+    "cached_tokens": null,
+    "completion_tokens": 52173,
+    "prompt_tokens": 2266606,
+    "reasoning_tokens": 30251,
+    "total_tokens": 2318779
+  }
+}

@@ -1,0 +1,49 @@
+diff --git a/sklearn/mixture/base.py b/sklearn/mixture/base.py
+index bd34333c0..1b9d7c472 100755
+--- a/sklearn/mixture/base.py
++++ b/sklearn/mixture/base.py
+@@ -222,7 +222,8 @@ class BaseMixture(DensityMixin, BaseEstimator, metaclass=ABCMeta):
+         n_init = self.n_init if do_init else 1
+ 
+         max_lower_bound = -np.infty
+-        self.converged_ = False
++        best_converged = False
++        best_init = 0
+ 
+         random_state = check_random_state(self.random_state)
+ 
+@@ -235,6 +236,7 @@ class BaseMixture(DensityMixin, BaseEstimator, metaclass=ABCMeta):
+ 
+             lower_bound = (-np.infty if do_init else self.lower_bound_)
+ 
++            self.converged_ = False
+             for n_iter in range(1, self.max_iter + 1):
+                 prev_lower_bound = lower_bound
+ 
+@@ -256,6 +258,13 @@ class BaseMixture(DensityMixin, BaseEstimator, metaclass=ABCMeta):
+                 max_lower_bound = lower_bound
+                 best_params = self._get_parameters()
+                 best_n_iter = n_iter
++                best_converged = self.converged_
++                best_init = init
++
++        self._set_parameters(best_params)
++        self.n_iter_ = best_n_iter
++        self.lower_bound_ = max_lower_bound
++        self.converged_ = best_converged
+ 
+         # Always do a final e-step to guarantee that the labels returned by
+         # fit_predict(X) are always consistent with fit(X).predict(X)
+@@ -267,11 +276,7 @@ class BaseMixture(DensityMixin, BaseEstimator, metaclass=ABCMeta):
+                           'Try different init parameters, '
+                           'or increase max_iter, tol '
+                           'or check for degenerate data.'
+-                          % (init + 1), ConvergenceWarning)
+-
+-        self._set_parameters(best_params)
+-        self.n_iter_ = best_n_iter
+-        self.lower_bound_ = max_lower_bound
++                          % (best_init + 1), ConvergenceWarning)
+ 
+         return log_resp.argmax(axis=1)
+ 

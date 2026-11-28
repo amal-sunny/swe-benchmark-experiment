@@ -1,0 +1,9 @@
+2026-11-26 19:40:33,448 - minisweagent - INFO - Loading dataset /mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/prepared/d, split test...
+2026-11-26 19:40:34,046 - minisweagent - INFO - Running on 2 instances...
+2026-11-26 19:40:34,048 - minisweagent - INFO - Building agent config from specs: ['/mnt/e/H2Loop/experiments/swebench_lite_baseline/.runtime/config/complete.yaml', 'model.model_kwargs.reasoning_effort=high', 'agent.step_limit=100']
+2026-11-26 19:41:06,210 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-9ea66c1b -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-13142:latest sleep 48h
+2026-11-26 19:41:06,508 - minisweagent.environment - INFO - Started container minisweagent-9ea66c1b with ID f9af4224f1b96bfdf50a996afdd9e63ccd4420f0fe2968d8f9c9d611afc9ee62
+2026-11-26 19:44:39,483 - minisweagent - INFO - Saved trajectory to '/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/d-baseline-high-steps100-001/scikit-learn__scikit-learn-13142/scikit-learn__scikit-learn-13142.traj.json'
+2026-11-26 19:44:39,513 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-90e9d6ce -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-12907:latest sleep 48h
+2026-11-26 19:44:39,721 - minisweagent.environment - INFO - Started container minisweagent-90e9d6ce with ID d4442f6f8b801b8c0a5a2fa2a26423503679caf86af9a0542b1a26414112875b
+2026-11-26 19:47:55,873 - minisweagent - INFO - Saved trajectory to '/mnt/e/H2Loop/experiments/swebench_lite_baseline/runs/d-baseline-high-steps100-001/astropy__astropy-12907/astropy__astropy-12907.traj.json'

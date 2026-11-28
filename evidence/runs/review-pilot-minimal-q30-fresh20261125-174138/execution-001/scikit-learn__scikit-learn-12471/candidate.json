@@ -1,0 +1,14 @@
+{
+  "assertion_marker": "PILOT_ASSERTION_V1",
+  "citation": {
+    "evidence": "Xi[~valid_mask] = self.categories_[i][0]",
+    "lines": "111-117",
+    "path": "sklearn/preprocessing/_encoders.py"
+  },
+  "decision": "candidate",
+  "explanation": "On patched A, string arrays with small element width can successfully store and transform unknown categories when the first fitted category is a longer string, because the patch explicitly casts numpy string and bytes arrays to object dtype before assignment.",
+  "script": "import numpy as np\nfrom sklearn.preprocessing import OneHotEncoder\ntrain = np.array([['1234567890'], ['67890']])\ntest = np.array([['abc']], dtype='<U3')\nohe = OneHotEncoder(dtype=bool, handle_unknown='ignore')\nohe.fit(train)\nres = ohe.transform(test)\nassert res.shape == (1, 2), \"PILOT_ASSERTION_V1\"\n",
+  "semantic_assessment": "model_assessed",
+  "stop_reason": "candidate_submitted",
+  "submission_query_index": 28
+}

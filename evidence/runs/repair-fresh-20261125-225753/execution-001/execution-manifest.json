@@ -1,0 +1,26 @@
+{
+  "artifacts": {
+    "changed-preds.json": {
+      "bytes": 1571,
+      "sha256": "151265b70aa149a311d19035519cb3816bdcd2f5167d1a2d8d3b304f2b0d46f4"
+    },
+    "final-preds.json": {
+      "bytes": 11930,
+      "sha256": "169b5f5b66267588ebec519bf2238801508c4422a43e98298ca517a4f7bd920d"
+    },
+    "final-selection.json": {
+      "bytes": 70362,
+      "sha256": "8502613c44d3f96f2de5583dc916fad22b1a7f02e6525536a85e8b6e32111f8e"
+    },
+    "final-selection.sha256": {
+      "bytes": 65,
+      "sha256": "531685303aea3dd886a38d25e22ca34b64f5d4952cf1c09d2c543ed611cfe4de"
+    },
+    "preflight.json": {
+      "bytes": 2064,
+      "sha256": "18075bc052607b5e4eda647d0edd80eeafe57363f4e116eddfaa98c02f469867"
+    }
+  },
+  "repair_manifest_sha256": "8c900dd3cc0830cbbfdd4487178bdc948f403d9e5476cef1fdb0535128221ae8",
+  "schema": 1
+}

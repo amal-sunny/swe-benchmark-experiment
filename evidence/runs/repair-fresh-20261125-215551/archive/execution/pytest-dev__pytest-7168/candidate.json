@@ -1,0 +1,6 @@
+{
+  "decision": "abstain",
+  "reason": "Patch A successfully resolves the INTERNALERROR caused by custom __getattribute__ raising during exception formatting in saferepr, and no residual public-contract failure can be demonstrated on patched A.",
+  "stop_reason": "explicit_abstention",
+  "submission_query_index": 14
+}

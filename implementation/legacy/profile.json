@@ -1,0 +1,49 @@
+{
+  "mini": {
+    "version": "2.4.6",
+    "commit": "04d809ceab9df28f9adaed044884180159172930"
+  },
+  "model": {
+    "model_name": "gemini/gemini-3.5-flash-lite",
+    "model_class": "free_tier_model.FreeTierModel",
+    "cost_tracking": "ignore_errors",
+    "model_kwargs": {
+      "drop_params": true,
+      "num_retries": 0,
+      "timeout": 300
+    }
+  },
+  "agent": {
+    "step_limit": 0,
+    "cost_limit": 0,
+    "wall_time_limit_seconds": 0
+  },
+  "environment": {
+    "environment_class": "docker",
+    "cwd": "/testbed",
+    "timeout": 180,
+    "pull_timeout": 3600,
+    "container_timeout": "48h",
+    "forward_env": []
+  },
+  "retry": {
+    "max_attempts": 90,
+    "wait_seconds": 10,
+    "min_interval_seconds": 4,
+    "allowance": 450
+  },
+  "provenance": {
+    "known_model_class": "minisweagent.models.litellm_model.LitellmModel",
+    "known_mini_version": "2.4.6",
+    "known_effective_model_kwargs": {"drop_params": true, "num_retries": 0, "timeout": 10},
+    "known_cost_tracking": "ignore_errors",
+    "successful_integration_runs": [
+      "jobs/2026-11-15__22-20-03/etree-xml-diff-patch__vo5Nq6W",
+      "jobs/2026-11-16__14-15-07/clack-async-autocomplete-options__duichsY",
+      "jobs/2026-11-18__17-58-41/ts-pattern-match-each__LVa6YmF"
+    ],
+    "evidence": "All three recorded Gemini/Mini tool execution, nonempty Submitted patches and positive usage/cost totals; all three verifier rewards were zero. The final run supplies the explicit timeout/num_retries overrides. No current provider price or exact historical LiteLLM/SDK version is asserted.",
+    "merge_policy": "Preserve the native SWE-bench benchmark template and merge these model_kwargs into its existing mapping. Do not replace the mapping wholesale, set drop_params=false, or introduce unproven temperature/reasoning/output-token parameters.",
+    "new_boundaries": "Native Mini Docker environment for Lite, explicit pacing/quota adapter and relaxed deadlines. No repeat model-routing/tool-call/pricing integration campaign is required."
+  }
+}
