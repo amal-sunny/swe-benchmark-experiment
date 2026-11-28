@@ -91,20 +91,58 @@ class LatexRealEvidenceTests(unittest.TestCase):
         plots = re.findall(r'\\addplot\[([^\]]+)\] coordinates \{(.*?)\};',
                            self.content['budget_curves.tex'], flags=re.S)
         self.assertEqual(len(plots), 6)
-        for index, (style, text) in enumerate(plots):
+        for index, (_, text) in enumerate(plots):
             policy = latex.POLICIES[index % 3]
             rows = re.findall(r'\(([^,]+),(\d+)\) % (\w+); B=(\d+)', text)
             self.assertEqual(len(rows), 7)
             for (x, y, actual_policy, cap), budget in zip(rows, (20, 30, 50, 75, 100, 130, 160)):
                 row = self.points[policy, budget]
                 self.assertEqual((actual_policy, cap, y), (policy, str(budget), row['resolved']))
-                self.assertEqual(Decimal(x), Decimal(row['plot_cost_usd'] if index < 3 else cap))
-            self.assertIn('only marks', style)
+                expected_x = format(Decimal(row['plot_cost_usd']), '.8f') if index < 3 else cap
+                self.assertEqual(x, expected_x)
         # High's final four samples are deliberately co-located, not collapsed.
         self.assertEqual(plots[1][1].count('(1.20039221,9)'), 4)
         self.assertNotIn('hypothetical_cache', self.content['budget_curves.tex'])
         self.assertNotIn('const plot', self.content['budget_curves.tex'])
         self.assertNotIn('smooth', self.content['budget_curves.tex'])
+
+    def test_all_six_series_and_shared_legend_use_matching_dotted_straight_guides(self):
+        figure = self.content['budget_curves.tex']
+        styles = re.findall(r'\\addplot\[([^\]]+)\] coordinates', figure)
+        legends = re.findall(r'\\draw\[([^\]]+)\] plot\[mark indices=\{2\}\] '
+                             r'coordinates \{([^}]+)\};', figure)
+        self.assertEqual(len(styles), 6)
+        self.assertEqual(len(legends), 3)
+        for index, style in enumerate(styles):
+            with self.subTest(series=index):
+                for option in ('sharp plot', 'dotted', 'thick'):
+                    self.assertIn(option, style.split(','))
+                legend_style, coordinates = legends[index % 3]
+                self.assertEqual(legend_style, style)
+                # A real connecting segment with one central marker, not a marks-only swatch.
+                self.assertEqual(coordinates, '(0,0) (0.3,0) (0.6,0)')
+        self.assertNotIn('only marks', figure)
+        self.assertNotIn('smooth', figure)
+        self.assertIn('% Dotted straight connections are visual guides, '
+                      'not new observations or estimated performance.', figure)
+        self.assertIn('markers are discrete samples', figure)
+
+    def test_visible_filled_diamond_is_distinct_from_circle_and_square_in_both_panels_and_legend(self):
+        figure = self.content['budget_curves.tex']
+        styles = re.findall(r'\\(?:addplot|draw)\[([^\]]+)\]', figure)
+        expected = (('blue!75!black', '*'), ('red!75!black', 'square*'),
+                    ('green!45!black', 'diamond*'))
+        self.assertEqual(len(styles), 9)  # Six series plus three shared-legend swatches.
+        for index, style in enumerate(styles):
+            with self.subTest(series_or_legend=index):
+                color, marker = expected[index % 3]
+                options = style.split(',')
+                self.assertIn(f'color={color}', options)
+                self.assertIn(f'mark={marker}', options)
+                self.assertIn('mark size=3pt', options)
+                # Dotted guides must not make the filled marker outlines dotted as well.
+                self.assertIn('mark options={solid}', options)
+        self.assertNotIn('triangle', figure)
 
     def test_fragment_layout_legends_and_fonts_remain_readable_vector_only(self):
         figure = self.content['budget_curves.tex']

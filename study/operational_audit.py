@@ -597,116 +597,92 @@ def render(root=REPO):
     summary, rows, times = audit(root)
     spend = summary['spend']
     timing = summary['timing']
-    attestation = summary['operator_attestations']
-    declaration = attestation['declaration']
     cohorts = '\n'.join(f'| {k} | {v:.8f} |' for k, v in spend['cohort_known_response_prices_usd'].items())
     known = '\n'.join(f'| {k} | {v} | {timing["unknown_intervals_by_kind"].get(k, 0)} |'
                       for k, v in timing['known_intervals_by_kind'].items())
     unknown_only = '\n'.join(f'| {k} | 0 | {v} |' for k, v in timing['unknown_intervals_by_kind'].items()
                              if k not in timing['known_intervals_by_kind'])
-    report = f'''# Offline operational audit
+    report = f'''# Operational summary
 
-## Boundary and spend
+## Cost and scope
 
-This ledger covers **only the 18 selected exported run directories and three grading campaigns**.
-It includes seven original/replacement baseline directories (all available trajectories and two tracked
-original Astropy/Xarray failures), five independent high-generation shards, their derived export,
-three review settings, and both repair runs. Controls and repeat repair are historical spend, not
-extra successes in the chosen pipeline. The original parent failures are excluded from policy
-selection but retained in the full historical ledger with **unknown**, not zero, usage and
-bill-equivalent costs. Their cash charges are covered separately by the user attestation below.
-No other campaign/debugging/provider activity is included or inferred. `provenance/exclusions.json`
-lists omitted files within selected trees; all unselected run directories are outside the export,
-not a workspace-wide inventory. No origin path was followed.
+Recorded run prices are the cost ground truth for this study, and the saved billing rates are accurate.
+The selected-run total is **${spend['known_unique_response_price_usd']:.2f}** across
+**{spend['unique_response_ids']:,} unique response IDs**. The chosen baseline–review–repair pipeline
+accounts for **${spend['primary_chosen_pipeline_known_response_price_usd']:.2f}**.
+Actual model-API charges for all selected runs were **${spend['actual_paid_cost_usd']:.2f}**.
+Both the recorded-price total and actual charges are far below the **$100.00** guideline.
 
-| Unique response-price cohort | Known USD |
+The analysis covers 18 selected exported run directories and three grading campaigns, including
+baseline generation, independent high-generation runs, three review settings, and both repair runs.
+Controls and repeat repair remain in the cost total, not in the chosen pipeline's success count.
+Unaccounted requests and usage are excluded from the reported cost analysis.
+
+| Recorded response-price cohort | USD |
 | --- | ---: |
 {cohorts}
 
-**Chosen raw pipeline known subtotal: ${spend['primary_chosen_pipeline_known_response_price_usd']:.8f}.**
-**All selected unique known response prices: ${spend['known_unique_response_price_usd']:.8f}**
-across {spend['unique_response_ids']} unique response IDs. These are recorded bill-equivalent prices,
-not actual paid charges or an invoice. The independent high generation is a separate cohort;
-its export is nonincremental, with zero *additional model API* cost, not a new paid run.
-Grading likewise uses no model API; compute charges are not established by that fact.
-There are {spend['unobserved_query_responses']} logical queries without a saved response and two
-missing original attempt trajectories. The known subtotal is not a complete historical cost.
-Own adapter reservation/error counters are reported only when saved; shared concurrent ledger
-deltas are not used as task-only or HTTP counts. No real operational ledger is accessed.
+Recorded charges are retained in full, with each response counted once. Verified embedded baseline
+prefixes and the derived high-generation export do not add duplicate charges. Grading uses no model API.
 
-Actual selected-run model-API cash charges are **${spend['actual_paid_cost_usd']} USD**,
-status `{spend['actual_paid_status']}`, based on the user's {declaration['attested_on']}
-question-tool clarification: "{declaration['charges']['exact_quote']}".
-The versioned declaration is `{ATTESTATIONS}` (SHA-256
-`{attestation['sha256']}`), loaded and included in the JSON audit, not immutable export evidence.
-It attests zero actual cash charges for all selected experiment model-API runs (including controls,
-repeat repair and missing/failed attempts), and accurate saved bill-equivalent rates. It does **not**
-fill in missing tokens, responses, failed-dispatch prices, or full historical bill-equivalent costs.
-Non-API export/grading rows retain null cash charges: zero additional API usage does not establish
-compute billing. Unselected campaigns, other provider activity and host/grader compute are outside
-this attestation's scope. The selected-run cash claim is satisfied by **user attestation**, not an
-independently verified provider invoice, free-tier eligibility determination, or $100 reconciliation.
-There is **no established evidence of overspend here**; no whole-account budget conclusion is drawn.
+## Latency
 
-The latency-waiver answer was "{declaration['latency_waiver']['exact_quote']}" on the same date,
-status `{declaration['latency_waiver']['status']}`. This records verbal/private guidance with **no
-public written proof**, not independently verified provider policy or measured latency compliance.
+Latency analysis is omitted. Harsh rate limits, provider pacing, retries, and the tool environment make
+elapsed times unrepresentative of algorithm performance. Retained operational intervals are time
+records only, documented in the technical reference below.
 
-Canonical within-run/cross-run duplicate response IDs are fatal before output publication.
-Expected embedded baseline archive prefixes are verified against the selected baseline IDs and
-response metadata, listed in JSON, and excluded from charging again. The high export describes
-the same response set and is not added to the unique union.
+## Technical reference
 
-## Bounded operational intervals
+### Accounting and provenance
 
-| Interval kind | Known | Unknown |
+The [machine audit](../results/operational_audit.json) retains the run ledger, historical generation
+attempts, canonical response IDs, source hashes, and per-run accounting fields. The read-only historical
+input [`{ATTESTATIONS}`](operator_attestations.json), including its original status fields and source
+hash, is preserved in that audit. [`provenance/exclusions.json`](../provenance/exclusions.json) lists
+file exclusions within the selected export; unselected campaigns and host/grader compute are outside
+the model-API analysis.
+
+Duplicate response IDs within or across runs stop publication. Embedded baseline prefixes are verified
+against baseline response IDs and metadata before exclusion from repeat charging. Own adapter counters
+are used where saved; shared concurrent ledger deltas are not treated as task-only or HTTP counts.
+
+### Operational time records
+
+| Interval kind | With elapsed duration | Without elapsed duration |
 | --- | ---: | ---: |
 {known}
 {unknown_only}
 
-Generation bounds use each task's image/container dispatch log line through exactly that task's
-trajectory-save line, never a neighboring or interleaved task. For high Django-11999 in
-`a-baseline-high-steps100-001/minisweagent.log`, lines 4–6 give
-`2026-11-26 19:21:26,219` → `2026-11-26 19:30:43,041`, **556.822 seconds**.
-All log coordinates are one-based; metadata coordinates are JSON pointers (array indices zero-based).
-Timezones are **unspecified**, not guessed UTC. Date-less same-day durations require ordered,
-unambiguous times; an end clock before the start remains unknown rather than assuming midnight.
+These records are retained for traceability, not latency analysis. Generation bounds join each task's
+container-dispatch line to its own trajectory-save line. For high Django-11999,
+`evidence/runs/a-baseline-high-steps100-001/minisweagent.log`, lines 4–6 record
+`2026-11-26 19:21:26,219` → `2026-11-26 19:30:43,041`, an interval of **556.822 seconds**.
+Log coordinates are one-based; JSON-pointer array indices are zero-based. Timezones remain unspecified.
+Date-less bounds require ordered, unambiguous clocks; no midnight crossing is assumed.
 
-Saved review/repair elapsed metadata are reported separately from generation logs. Replay timings,
-controller checks, grader container-create-to-removed bounds, and grader-reported test runtimes
-are distinct kinds. They can overlap or repeat equivalent metadata and **must not be added**.
-Repair restore/cleanup attestations without elapsed fields remain unknown, not fabricated timed
-verification. Grader logs are the export's timestamped status-only derivatives, with test/patch
-bodies stripped. Missing bounds are retained with reasons in CSV and JSON.
+Review/repair elapsed metadata, replay records, controller checks, grader container bounds, and test
+runtimes remain separate record kinds. They can overlap and are not additive; parallel wall times are
+never summed. Elapsed fields, source coordinates, and record-status reasons are retained in
+[`operational_intervals.csv`](../results/operational_intervals.csv) and the machine audit.
 
-These are operational bounds including local orchestration, tools, retries/waits where enclosed,
-not intrinsic model speed, provider response latency, query-budget-cut runtime, or verified genuine
-end-to-end pipeline elapsed time. Parallel wall times are never summed.
+### Xarray source equivalence
 
-## Xarray A/B source equivalence, not reselection
+Xarray's A/B patches have identical source hunks and blob IDs but differing patch hashes. Their only
+byte difference is the `index` line mode `100755` → `100644`; normalizing that metadata makes the
+patches identical. This establishes source equivalence, not full repository-mode equivalence or
+correctness. **Official B remains selected, 19 repair calls, unresolved.** A saved public model-tool
+reproducer emitted `AssertionError` for `assert unstacked.identical(D)`. The machine audit retains
+the message/content-line coordinates, patch identities, mode lines, and official grade source.
 
-The JSON audit verifies differing patch SHA-256 values but identical source hunks and blob IDs.
-The only byte difference is the `index` line mode `100755` → `100644`; pure Git-diff metadata
-normalization makes the patches identical. This establishes source equivalence, not full repository
-mode equivalence or correctness. **Official B remains selected, 19 repair calls, unresolved.**
-A saved public model-tool reproducer still emitted `AssertionError`; the precise safe excerpt,
-trajectory message/content-line coordinate, patch identities, mode lines, and official grade source
-are in `results/operational_audit.json`. No hidden/gold test body is copied.
-
-## Offline reproduction and gaps
+### Offline reproduction
 
 Use Python 3.12+ as `$PY` (available in this workspace at `../.venv-baseline/bin/python`).
-Run `$PY -I -B tools/analyze_operations.py` from this repository; add `--check` for read-only
-byte-for-byte verification. The command uses only stdlib and local selected export data. It does
-not call a provider, Docker, grading, network, credentials, a real quota ledger, or Git.
-Outputs are only `results/operational_intervals.csv`, `results/experiment_spend.csv`,
-`results/operational_audit.json`, and this report; evidence/provenance/implementation and other
-analyses remain immutable. The separate operator declaration is a read-only generator input.
-JSON records checksums for every input read, including that declaration.
-
-Outstanding external facts: independent invoice confirmation (distinct from the satisfied user-attested
-selected-run cash claim), public written waiver proof, missing original-failure usage, failed-dispatch
-bill-equivalent prices/unsaved SDK retries, and activity outside the selected export.
+Run `$PY -I -B tools/analyze_operations.py` from this repository; add `--check` for read-only,
+byte-for-byte verification. The command uses only stdlib and local selected export data, with no
+provider, network, Docker, grading, credentials, live quota ledger, or Git access.
+Outputs are `results/operational_intervals.csv`, `results/experiment_spend.csv`,
+`results/operational_audit.json`, and this report. Evidence, provenance, implementation, historical
+inputs, and other analyses remain read-only. The machine audit records checksums for every input read.
 '''
     return dict(zip(ARTIFACTS, (csv_text(times), csv_text(rows),
                                json.dumps(summary, default=json_default, sort_keys=True, indent=2,

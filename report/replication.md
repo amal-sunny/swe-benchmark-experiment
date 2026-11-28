@@ -1,8 +1,8 @@
-# Fresh-host replication recipe (not a live validation)
+# Fresh-host replication recipe
 
-This is a **prospective, separately authorized external-host recipe**, not a claim that a fresh run has completed or will reproduce historical scores. The offline planner only prints/writes JSON; it has **no `--execute` option**, imports no legacy/Mini modules, reads no environment/credential values, and calls no shell, subprocess, provider, Docker or installer. Commands embedded in its output are instructions, not actions performed by the planner.
+This recipe restarts the experiments in a new writable workspace using the preserved source and pinned inputs. It has not been executed on a fresh host. Live steps require a configured provider account, prepared Docker images and authorization to run them; historical scores are outcomes to compare, not promised results.
 
-The preserved source, evidence and vendored Mini remain read-only. Do not transplant old frozen bundles, rewrite absolute source paths/hashes, manufacture previous grades, or edit `profile.json` to pass checks. A fresh copy of the trusted source is made under a **new writable workspace**, with its own `legacy/runs/` and `legacy/.runtime/`. That copy, not `implementation/legacy/`, receives new artifacts.
+The offline planner prints or writes JSON and has **no `--execute` option**. It does not import the experiment runtime or start provider, Docker or installation work. Keep the preserved source and evidence read-only. New artifacts go into the writable copy's `legacy/runs/` and `legacy/.runtime/`, while new bundles record the current source paths and hashes.
 
 ## 1. Offline planning and source binding
 
@@ -33,9 +33,9 @@ show workspace
 
 The `workspace` command displayed by `show` is a complete Python entry point: it verifies source hashes, exclusively creates `W`, and copies **only code plus `cohort.json`/`profile.json`**, excluding old runs, runtime inputs, frozen audits, caches and grades. After separate authorization on the external host, copy/paste that displayed command. Do not run the entire plan through `eval`, a shell pipe, or an unattended loop. Its remaining IDs cover every stage in the sequence below, including five explicit disjoint shard commands per baseline.
 
-## 2. Provisioning boundary: real VCS installs and local Docker images
+## 2. External prerequisites and pinned VCS installs
 
-**Stop here without explicit external-host provisioning authorization.** Network access, Git (for pip's VCS backend), package/model downloads, an available Python 3.12, Docker daemon access, sufficient disk, and preparation of the ten pinned task images are external prerequisites. None was installed, pulled, started or tested in this change. The generated plan does not pull/build Docker images. The image tags are constructed by the native runner; record the actual local immutable image IDs and stop if unavailable or mismatched. Review/repair require local images and do not authorize pulls. Provider model-route availability and compatibility also remain external facts; there is no local model download implicit in the offline plan.
+Provision Python 3.12, Git for pip's VCS backend, provider access, Docker daemon access, sufficient disk and the ten pinned task images on the execution host before the live stages. These dependencies are not supplied or provisioned by the offline planner. The native runner constructs image tags; record the local immutable image IDs and stop if required images are unavailable or mismatched. Review/repair use local images without pulling them.
 
 After the `workspace` step only, these are the installation commands (also available as `show venv install-mini verify-mini harness-venv install-harness`). Use real `pip` VCS requirements, **not** `pip install ./implementation/mini-swe-agent`, a tarball, an editable directory, or a fabricated `direct_url.json`.
 
@@ -60,7 +60,7 @@ The pinned Mini `pyproject.toml` declares Python `>=3.10` and these runtime depe
 - `litellm >= 1.75.5, != 1.82.7, != 1.82.8` (retain the compromised-version exclusions);
 - `openai != 1.100.0, != 1.100.1`.
 
-The build backend is `setuptools`. Installing the pinned VCS package resolves these declared dependencies; no `[full]`/development/cloud extras are required for this Docker path. These ranges **are not an exact SDK lock**. Historical LiteLLM/provider SDK versions, original host state, cache/pacing state and current model behavior remain unresolved. `configure` records the actually installed dependency inventory in `complete.dependencies.json`; retain it and interpreter/harness provenance for this fresh run. Request the missing historical inventory only if bit-for-bit historical environment reconstruction is required. Do not invent compatible-looking historical pins or claim live validation.
+The build backend is `setuptools`. Installing the pinned VCS package resolves these declared dependencies; no `[full]`/development/cloud extras are required for this Docker path. These ranges do not lock the historical SDK versions. `configure` records the newly installed inventory in `complete.dependencies.json`; retain it with interpreter, harness and provider settings for the fresh experiment.
 
 ## 3. Configure natively and sanitize the public solver dataset
 
@@ -84,11 +84,13 @@ export XDG_CACHE_HOME="$B/.runtime/cache"
 
 `configure` merges the preserved profile into the installed native benchmark template, retaining prompts, observation templates, native tool kwargs and `BASH_ENV`; it records config/template/dependency provenance. `prepare` selects the exact ten cohort IDs/base commits from the Lite **test** split at dataset commit `b0dde1093fe417d83b7184254edf8199c1f0dff5`. It writes five two-task shard directories, each with **only** `test.jsonl`, and allowlists `instance_id`, `repo`, `base_commit`, `version`, `problem_statement`. Full grader fields must never enter those directories, native prompts, reviewer contexts or container mounts. Public repository source/tests inside the task image are available; hidden grader snapshots are not.
 
-## 4. Runtime quota/credential boundary (public quota identity only)
+## 4. Shared quota configuration
 
-Do **not** read, print, copy or check credential values as part of this recipe. A separately authorized operator supplies provider access out of band in the execution environment. The tool does not request it. No `.env` is read for this setup; never place one in the Mini config directory or task inputs.
+Supply provider credentials out of band in the execution environment. Keep credential values out of plans, logs, Mini config directories and task inputs; this setup disables `.env` loading.
 
-Before any live command, the operator must supply the **real shared** `MINI_QUOTA_SCOPE`, `MINI_QUOTA_WINDOW`, `MINI_REQUEST_ALLOWANCE` and `MINI_MIN_INTERVAL_SECONDS` in the runtime environment. Scope/window are nonsecret lower-case slugs (1..64 characters). Allowance must be a positive integer at most 450; interval must be **exactly 4 seconds throughout this recipe**, matching the fixed profile. `baseline.run` overwrites the inherited interval from that profile, whereas native high/review/repair inherit the supplied interval (their adapter permits >=4); a larger supplied value therefore creates a ledger-policy mismatch, not a compatible slower run. **Stop if the authoritative shared policy/ledger requires anything other than 4 seconds**; do not lower that policy, reset, replace or split ledgers to fit this recipe. The planner statically rejects a non-four-second source profile, and every emitted generation/review/repair command first checks the supplied interval and any existing ledger header read-only. The allowance is the same fixed effective allowance for **all stages and other users of this ledger**, accounting for requests consumed outside it; never subtract it twice, increase it mid-window, split identities by shard, or relabel windows to gain calls. The preserved tooling is not a cross-process dollar hard guard: arrange real metered-spend safeguards separately. Retain unknown prices/retry billing as unknown.
+Before live execution, set the shared `MINI_QUOTA_SCOPE`, `MINI_QUOTA_WINDOW`, `MINI_REQUEST_ALLOWANCE` and `MINI_MIN_INTERVAL_SECONDS`. Scope/window are nonsecret lower-case slugs (1..64 characters); allowance is a fixed positive integer at most 450, shared across stages and other users of the ledger. Account for external reservations once and retain the same identity until the actual provider reset.
+
+The interval must be **exactly 4 seconds throughout this recipe**, matching the fixed profile. `baseline.run` overwrites the inherited interval from that profile, while high/review/repair inherit the supplied interval. A larger interval therefore causes a ledger-policy mismatch. If the authoritative shared policy differs, stop rather than changing it. The planner rejects a non-four-second source profile; each generation/review/repair command checks the supplied interval and existing ledger header read-only.
 
 ```bash
 # These expansions concern public quota labels, never a credential.
@@ -119,7 +121,7 @@ PY
 check_interval || exit 1
 ```
 
-This exact ledger location is required to agree with `baseline.run`'s constructed ledger; native high generation, review and repair inherit the same location/identity/allowance. It must be the **authoritative ledger**, not an empty replacement. On a genuinely new provider window with no prior shared reservations there, the adapter can initialize it on the first real reservation. If the same scope/window already has an authoritative ledger elsewhere, **stop**: do not create a second one, copy a stale snapshot, symlink around path checks, truncate/reset, or fabricate reservations. Establish exclusive, auditable continuity with the operator before proceeding (or wait for a genuinely new provider window). A fresh workspace alone does not grant a fresh quota. Pause when the real quota is exhausted; only an actual provider reset justifies advancing the window for subsequent work. Record each actual window and preserve earlier ledgers.
+This ledger location must agree with `baseline.run`'s constructed path; high generation, review and repair inherit the same location, identity and allowance. Use the authoritative shared ledger. If it exists elsewhere, resolve continuity before proceeding rather than initializing a second ledger. In a genuinely new provider window with no prior reservations, the adapter initializes the ledger on its first reservation. Pause at quota exhaustion, advance the window only after the provider reset, and preserve earlier ledgers.
 
 ## 5. Generation: default A and independent high, five explicit shards each
 
@@ -260,7 +262,7 @@ Eligibility requires ordinary native `Submitted` A, a nonempty consistent patch,
 
 There is also a preparation trap: `pilot.prepare` catches its tenth-seed cap exception and still writes a bundle; it does **not** reject all-ten-success preparation. `cohort-status.json` is a **list of ten task rows**, with Boolean `eligible`, nullable `reason`, `instance_id`, `selected_attempt` and `runtime_verified`. If all ten qualify, the tenth is silently marked ineligible with `reason: "ValueError: too many eligible seeds"`, while the manifest says nine eligible. The mandatory bridge checks the hash-bound status list, requires exactly nine eligible and rejects **any** row containing that cap-exclusion reason, even when the count is nine. A successful preparation/count of nine alone is insufficient.
 
-On either unsupported outcome, stop and preserve the complete cohort/statuses. Do not edit frozen source, statuses or hashes, drop a successful tenth task, invent a DNF, or change the cohort to fit. Supporting naturally non-nine or all-ten-qualifying fresh results would require an explicitly declared, separately authorized **versioned implementation-adaptation experiment**, not execution under this preserved pilot or a claim of equivalent replication.
+On either unsupported outcome, stop and retain the complete cohort/statuses. Supporting a count other than nine, or ten qualifying tasks, requires a separately versioned implementation adaptation. The preserved pilot and cohort remain unchanged for this recipe.
 
 Review has 30 logical queries/eligible task including three finalization slots, native single-step continuation, and independent public reproduction replays before repair eligibility. A candidate claim is not confirmation. No successful review/repair count from the archive is promised for new generation. Preflight is local planning, not Docker/provider readiness validation; execute probes local prerequisites and starts live work only when preflight permits it.
 
@@ -290,12 +292,12 @@ Repair has an independent 30-query allowance, not leftover review queries. It re
 
 Only changed B predictions are newly graded. With no changed B, preparation needs no full dataset and grading/collection retain the empty-change semantics; do not fabricate an official grading execution or grade. The report reuses unchanged A **only from provenance-matched fresh `eval-default`**, not historical `eval-001`, high-generation results or a copied performance summary. Missing/unverified A grade provenance remains `reuse_pending`/unknown. Keep full source/hash/installed-pin/report bindings intact.
 
-## Validation and remaining external facts
+## Offline checks and execution record
 
-The new tests are stdlib-only and synthetic: deterministic plan/check, no execution entry point, no subprocess/network calls by the planner, static parser/CLI AST contracts, real VCS requirement shape, ordered native high overrides, five disjoint shard commands, source binding, shell-argument quoting including staged inherited-variable unsets, fixed-profile preservation, manifest bridge, exact-nine/no-cap-exclusion review preflight, four-second profile/supplied-interval/ledger-header mismatch guards, exports and grade composition. Planner-authored read-only bridges are exercised only against synthetic status/ledger fixtures; no preserved evidence script is executed. Run only this trusted workspace test suite, without legacy discovery:
+The stdlib-only synthetic checks cover deterministic plan/check behavior, source and CLI bindings, command ordering/quoting, five disjoint shards per baseline, installed VCS requirements, review preflight, four-second pacing compatibility, exports and grade composition. They do not execute the preserved evidence scripts or start provider/Docker work. Run them from the trusted workspace without legacy discovery:
 
 ```bash
 python3.12 -I -B -m unittest discover -s "$SRC/tests" -p 'test_replication_plan.py'
 ```
 
-This validates construction, **not** fresh-host success. Actual dependency resolution, historical SDK versions, model availability/reasoning semantics/prices, provider authorization and real shared quota continuity, installed harness VCS metadata, Docker/image availability and immutable identity, live submissions, review eligibility/routing, official grades, spend and elapsed time remain external/unobserved. Preserve those unknowns and label bounded/output-cap variants before comparing against the archived experiment.
+For a fresh experiment, record the resolved dependencies, model/provider settings and prices, shared quota windows, harness VCS metadata, immutable Docker image IDs, native submissions, review/repair routing, selected patches and official grades. Label bounded/output-cap variants when comparing them with the historical results. Raw timestamps may be retained as operational metadata; latency analysis is omitted because severe provider limits, pacing, retries, tool execution and environment setup confound comparisons.

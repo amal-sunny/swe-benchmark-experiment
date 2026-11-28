@@ -407,7 +407,9 @@ class SelectedExportIntegrationTests(unittest.TestCase):
                 self.assertNotEqual(attestation['sha256'], self.summary['operator_attestations']['sha256'])
                 self.assertEqual(summary['spend']['known_unique_response_price_usd'], '3.94140068')
                 self.assertEqual(summary['spend']['actual_paid_cost_usd'], '0')
-                self.assertIn(attestation['sha256'], changed['report/operations.md'])
+                report = changed['report/operations.md']
+                self.assertNotIn(attestation['sha256'], report)
+                self.assertIn('[machine audit](../results/operational_audit.json)', report)
                 before = {name: (REPO / name).read_bytes() for name in ARTIFACTS}
                 with self.assertRaisesRegex(EvidenceError, 'stale'):
                     generate(check=True)
@@ -469,6 +471,58 @@ class SelectedExportIntegrationTests(unittest.TestCase):
             if row['policy_role'] in ('control', 'repeat'):
                 self.assertIsNotNone(row['adapter_dispatch_reservations'])
                 self.assertIsNotNone(row['adapter_dispatch_errors'])
+
+    def test_report_states_cost_facts_and_scopes_unaccounted_usage_once(self):
+        report = render()['report/operations.md']
+        main, technical = report.split('## Technical reference', 1)
+        self.assertIn('Recorded run prices are the cost ground truth', main)
+        self.assertIn('the saved billing rates are accurate', main)
+        self.assertIn('selected-run total is **$3.94**', main)
+        self.assertIn('**1,904 unique response IDs**', main)
+        self.assertIn('accounts for **$2.16**', main)
+        self.assertIn('Actual model-API charges for all selected runs were **$0.00**', main)
+        self.assertIn('far below the **$100.00** guideline', main)
+        self.assertEqual(report.count(
+            'Unaccounted requests and usage are excluded from the reported cost analysis.'), 1)
+        self.assertIn('Recorded charges are retained in full', main)
+        self.assertIn('Controls and repeat repair remain in the cost total', main)
+        for value in self.summary['spend']['cohort_known_response_prices_usd'].values():
+            self.assertIn(f'| {value:.8f} |', main)
+        self.assertNotIn('$3.94140068', report)
+        self.assertNotIn('$2.15681867', report)
+        for phrase in ('user-provided', 'user-reported', 'user-attested', 'user attestation',
+                       'question-tool', 'invoice', 'overspend', 'waiver', 'public written proof',
+                       'outstanding external facts', 'missing original', 'failed-dispatch'):
+            with self.subTest(phrase=phrase):
+                self.assertNotIn(phrase, report.lower())
+        for run in self.summary['boundary']['selected_runs']:
+            self.assertNotIn(run, main)
+        for digest in self.summary['sources_sha256'].values():
+            self.assertNotIn(digest, report)
+        self.assertNotIn(ATTESTATIONS, main)
+        self.assertIn(ATTESTATIONS, technical)
+        self.assertIn('[machine audit](../results/operational_audit.json)', technical)
+
+    def test_report_omits_latency_analysis_and_keeps_time_records_in_backmatter(self):
+        report = render()['report/operations.md']
+        main, technical = report.split('## Technical reference', 1)
+        self.assertIn('Latency analysis is omitted.', main)
+        for reason in ('Harsh rate limits', 'provider pacing', 'retries', 'tool environment'):
+            self.assertIn(reason, main)
+        self.assertIn('unrepresentative of algorithm performance', main)
+        self.assertIn('time\nrecords only', main)
+        self.assertNotIn('Interval kind', main)
+        self.assertNotIn('556.822', main)
+        self.assertIn('### Operational time records', technical)
+        self.assertIn('| container_dispatch_to_task_trajectory_save | 20 | 2 |', technical)
+        self.assertIn('not latency analysis', technical)
+        self.assertIn('not additive', technical)
+        self.assertIn('parallel wall times are\nnever summed', technical)
+        self.assertIn('a-baseline-high-steps100-001/minisweagent.log', technical)
+        self.assertIn('lines 4–6', technical)
+        self.assertIn('**556.822 seconds**', technical)
+        self.assertIn('Official B remains selected, 19 repair calls, unresolved.', technical)
+        self.assertIn('assert unstacked.identical(D)', technical)
 
     def test_deterministic_render_and_checked_publication(self):
         content = render()

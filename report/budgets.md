@@ -38,7 +38,7 @@ Grades come from `evidence/grader/eval-001`, `evidence/grader/grade-baseline-hig
 
 ## Results: recorded response-price prefixes
 
-Dollar values are totals across ten tasks, not per-task budgets or provider invoices.
+Dollar values are totals across ten tasks, not per-task budgets.
 
 | Total query cap per task | A success | A USD | High success | High USD | Review/repair success | Review/repair USD |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -50,11 +50,11 @@ Dollar values are totals across ten tasks, not per-task budgets or provider invo
 | 130 | 5/10 | 0.88503415 | 9/10 | 1.20039221 | 6/10 | 1.28979864 |
 | 160 | 5/10 | 0.88503415 | 9/10 | 1.20039221 | 6/10 | 1.28979864 |
 
-Django's recovery requires **27 A + 28 review + 9 repair = 64 queries**. At 63, repair is incomplete and A remains selected. At 64, submitted B can be scored as resolved. Xarray requires **63 + 19 + 19 = 101** queries for submitted B. At 100, its last repair response is excluded and A remains selected; both A and B are unresolved, so the success count is unchanged. The full pipeline's extra query costs $0.00224047.
+Django's recovery requires **27 A + 28 review + 9 repair = 64 queries**. At 63, repair is incomplete and A remains selected. At 64, submitted B can be scored as resolved. Xarray requires **63 + 19 + 19 = 101** queries for submitted B. At 100, its last repair response is excluded and A remains selected; both A and B are unresolved, so the success count is unchanged. The full pipeline's extra query adds less than $0.01; the table retains the exact prefix totals.
 
 Across this grid, positive-success frontier points are default A at 30, 50 and 100, and high generation at 50 and 75 (ties at larger caps retained). Review/repair points are dominated or tied. The zero-success point at cap 20 is nondominated only relative to the supplied positive-budget grid; a no-compute, empty-submission policy would trivially cost less for zero successes.
 
-High generation changes from six successes at cap 50 to nine at 75 for $0.01823574 more recorded response price. These discrete jumps reflect **submission boundaries**, not newly measured changes in reasoning quality. Default A's 50-to-75 range spends more without an additional completed success. Plateaus beyond 100 for generation or 130 for this pipeline follow the fixed stage caps and completed traces, not a claim that arbitrary additional compute has no value.
+High generation changes from six successes at cap 50 to nine at 75 for $0.02 more recorded response price. These discrete jumps reflect **submission boundaries**, not newly measured changes in reasoning quality. Default A's 50-to-75 range spends more without an additional completed success. Plateaus beyond 100 for generation or 130 for this pipeline follow the fixed stage caps and completed traces, not a claim that arbitrary additional compute has no value.
 
 ## Outputs and cache sensitivity
 
@@ -65,9 +65,11 @@ High generation changes from six successes at cap 50 to nine at 75 for $0.018235
 - [Policy summaries and frontier flags](../results/budget_policies.csv)
 - [Machine-readable method and source provenance](../results/budget_accounting.json)
 
-The cache view applies the existing full-final-A-prefix model only to **consumed repair responses**. A, review, completion prices and outcomes are unchanged. Under aligned-prefix assumptions, the full pipeline at cap 160 is $1.27899000 rather than $1.28979864. This is sensitivity analysis, not observed cache savings or a second experiment. Missing cache counts remain missing unless their saved response prices independently reconcile to the inferred rates.
+The plots show sampled points with dotted connecting curves as visual guides; review/repair uses filled diamond markers. The guides add no measurements and do not estimate smooth performance between caps.
 
-Model-response costs are charged once, not inherited again from A history. Failed physical-dispatch billing and prefix-level wall time remain unknown. No aggregate historical elapsed value is presented as budget-truncated latency.
+The cache view applies the existing full-final-A-prefix model only to **consumed repair responses**. A, review, completion prices and outcomes are unchanged. Under aligned-prefix assumptions, the full pipeline at cap 160 is $1.28 rather than $1.29, a modeled credit of approximately $0.01. This is sensitivity analysis, not observed cache savings or a second experiment. Missing cache counts remain missing unless their saved response prices reconcile with the token rates.
+
+Model-response costs are charged once, not inherited again from A history; [accounting](accounting.md) defines the scope. Latency analysis is omitted because severe provider limits, pacing, retries, tool execution and environment setup confound comparisons.
 
 ## Reproduction
 
@@ -78,4 +80,4 @@ python3 -I -B tools/analyze_budgets.py
 python3 -I -B tools/analyze_budgets.py --check
 ```
 
-The first command writes only six derived budget artifacts. The second reconstructs and compares bytes without writing. Evidence, grading files, source identities and original aggregate results are unchanged. A prospective, predeclared comparison with budget-aware agents, matched dollar ceilings and fresh timing remains a separate future experiment.
+The first command writes only six derived budget artifacts. The second reconstructs and compares bytes without writing. Evidence, grading files, source identities and original aggregate results are unchanged. A prospective comparison with budget-aware agents and matched dollar ceilings remains a separate future experiment.

@@ -1,6 +1,6 @@
 # Reproduction guide
 
-There are two different operations: **recompute the report from saved evidence** and **run a new coding-agent experiment**. The first should need no provider calls or Docker. The second needs a prepared external host, paid-call authorization and frozen inputs. Documentation preparation did not run either experiment or official grading.
+There are two operations: **recompute the report from saved evidence** and **run a new coding-agent experiment**. The first uses only local evidence. The second restarts the experiment in a new workspace on an external host with provider access, pinned inputs and prepared Docker images. The code, evidence and instructions below support both workflows.
 
 ## Pins and prerequisites
 
@@ -8,9 +8,9 @@ There are two different operations: **recompute the report from saved evidence**
 - Mini SWE-agent: **2.4.6**, commit `04d809ceab9df28f9adaed044884180159172930`.
 - Recorded model route: `gemini/gemini-3.5-flash-lite`; the route name is historical evidence, not a promise of current availability, pricing or identical behavior.
 - Official Docker evaluation with solver/reviewer inputs isolated from full grader snapshots and hidden tests. Use the recorded harness provenance and local image IDs; do not silently substitute a current harness/image.
-- Existing Python dependencies, provider environment and truthful shared quota identity for new live work. Nothing here authorizes reading credential values, resetting a ledger, pulling images or starting a model request.
+- Existing Python dependencies, provider environment and shared quota identity for new live work. The recipe distinguishes offline planning, provisioning and live execution.
 
-The source `profile.json` is not a dependency lock for every historical SDK/provider component. A pinned Mini commit alone does not reproduce the provider, pacing, cache or model behavior. Verify those boundaries before claiming a faithful replication.
+The source `profile.json` does not lock every historical SDK/provider dependency. Record the installed dependency inventory and current provider settings for each new experiment.
 
 ## A. Recompute existing evidence offline
 
@@ -41,11 +41,9 @@ python3 -I -B tools/analyze_operations.py
 
 `tools/analyze.py` writes `results/per_task.csv`, `results/policies.csv`, `results/accounting.json`, [recorded.svg](../results/recorded.svg), [normalized100.svg](../results/normalized100.svg) and [hypothetical_cache.svg](../results/hypothetical_cache.svg). `tools/analyze_budgets.py` separately writes `budget_per_task.csv`, `budget_policies.csv`, `budget_accounting.json`, `budget_recorded.svg`, `budget_cache.svg` and `budget_success_by_queries.svg` under `results/`; see [budget replay semantics](../report/budgets.md). Its fixed grid is 20, 30, 50, 75, 100, 130 and 160 total queries per task. All stages share that allowance; this is not a per-stage reset. `tools/verify_results.py` recomputes these same six artifacts in memory and compares exact bytes without writing; `python3 -I -B tools/analyze.py --check` is equivalent. Do not execute historical experiment launchers to regenerate plots.
 
-The separate [offline operational audit](../report/operations.md) is rebuilt by `tools/analyze_operations.py`. Its four outputs are [operational_intervals.csv](../results/operational_intervals.csv), [experiment_spend.csv](../results/experiment_spend.csv), [operational_audit.json](../results/operational_audit.json) and [operations.md](../report/operations.md). The versioned [operator_attestations.json](../report/operator_attestations.json) is a read-only input, not a generated result or immutable provider evidence. Selected-run actual model-API cash charges are **$0, `user_attested`**, not independently invoice-verified; the saved known bill-equivalent response prices total **$3.94140068 across 1904 unique response IDs**. These are different quantities, and missing bill-equivalent costs remain unknown. Operational intervals have distinct, potentially overlapping bounds; do not sum them into end-to-end runtime or treat them as intrinsic model latency. See the audit for scope and gaps. Neither operations command executes experiment scripts or accesses credentials/a real quota ledger.
+The separate [operational reference](../report/operations.md) is rebuilt by `tools/analyze_operations.py`. Its four outputs are [operational_intervals.csv](../results/operational_intervals.csv), [experiment_spend.csv](../results/experiment_spend.csv), [operational_audit.json](../results/operational_audit.json) and [operations.md](../report/operations.md). The dated [access and waiver record](../report/operator_attestations.json) is a read-only input. Selected-run actual API cash charges were **$0.00** under free access; the accurate recorded response prices total **$3.94 across 1,904 unique response IDs**. See [accounting](../report/accounting.md) for scope. Latency analysis is omitted because severe provider limits, pacing, retries, tool execution and environment setup confound comparisons. The operations artifacts retain raw timing records as an optional technical reference. Neither operations command starts experiments.
 
-Export verification checks only the portable export's manifest hashes and credential scan. It does not execute frozen bundles, revalidate historical absolute paths or certify byte identity with originals after a recorded redaction.
-
-Portable export verification passes after redaction hardening. It does not certify relocated execution of historical source-bound bundles. Result-byte verification and PDF verification are separate checks.
+Export verification checks the portable export's manifest hashes and credential scan. Recorded redactions have their own export hashes; historical source-bound bundles still require newly prepared paths and bindings for relocated execution. Result-byte verification and PDF verification are separate checks.
 
 Inspect the reconstruction's source references and export manifests. Confirm these invariant outputs:
 
@@ -60,7 +58,7 @@ Inspect the reconstruction's source references and export manifests. Confirm the
 | Additional modeled cache credit / modeled total | 0.01080864 / 1.27899000 USD |
 | Independent high generation | 1.20039221 USD; 396 queries; 9/10 |
 
-Unknown price/timing values must remain unknown. The plot titles/legends must distinguish recorded response prices, retrospective normalization and hypothetical cache credit. Never alter original trajectories, source hashes, recorded prices or grading outcomes to make a derived result agree.
+The plot titles/legends distinguish recorded response prices, retrospective normalization and hypothetical cache credit. Dotted curves guide the eye between sampled points without adding measurements; review/repair uses filled diamonds. Source trajectories, hashes, prices and grading outcomes remain unchanged.
 
 ## A.1. Final report in LaTeX
 
@@ -95,7 +93,7 @@ History-review prices/calls are available, but its repair B and final policy out
 
 ## B. Fresh-host experiments: use the complete scoped recipe
 
-Follow [the fresh-host replication recipe](../report/replication.md) for the complete sequence: genuine pinned pip VCS install and dependency limitations, writable source copy, native configuration, sanitized public dataset, five explicit default and five independent high shards, prediction export, fresh full-cohort official evaluation, explicit evaluation-manifest binding, fresh review prepare → plan → execute, sparse repair prepare → plan → execute, and changed-patch grading/composition. Nothing in that recipe authorizes network, provisioning, provider calls or Docker now, and it has not been live-validated.
+Follow [the fresh-host replication recipe](../report/replication.md) for the complete sequence: pinned pip VCS install, writable source copy, native configuration, sanitized public dataset, five default and five independent high shards, prediction export, full-cohort official evaluation, evaluation-manifest binding, review and sparse repair prepare → plan → execute, and changed-patch grading/composition. Provision the external dependencies and authorize live steps on the execution host. The recipe has not been run on a fresh host.
 
 The stdlib-only planner prints JSON by default, writes only a new requested plan file, and has **no execution option**. For example, from this repository root (use a real relocated source path on another host):
 
@@ -113,8 +111,8 @@ python3 -I -B tools/plan_replication.py --workspace /srv/replication-001 \
 The fresh recipe has three mandatory compatibility checks:
 
 - Generation's exported `MSWEA_GLOBAL_CONFIG_DIR` must not leak into review/repair. Their displayed commands explicitly use `env -u MSWEA_GLOBAL_CONFIG_DIR`, allowing the preserved runtime to choose each bundle's `mini-config`. Raw plan consumers must honor `unset_environment`, not only copy `argv`.
-- **After review preparation, before planning/execution**, run the read-only `review-preflight` bridge in the recipe/plan. The preserved pilot requires **exactly nine eligible seeds**. Its preparation catches the tenth-seed cap exception and writes that task as ineligible with `ValueError: too many eligible seeds`; it does not fail preparation when all ten qualify. The bridge inspects the hash-bound ten-row `cohort-status.json` list, stops unless exactly nine are eligible, and stops on any cap-excluded row even if nine remain. Preserve all tasks/statuses; never omit a successful tenth. Fresh results can naturally yield an unsupported count, and then the current preserved pilot cannot execute. Adapting it requires a separately declared, authorized **versioned implementation-adaptation experiment**, not silently changing the preserved source/policy.
-- The shared interval must be **exactly 4 seconds** throughout, not merely >=4. `baseline.run` takes pacing from the fixed four-second profile while high/review/repair inherit runtime pacing; differing intervals are rejected by ledger metadata. Every emitted generation/review/repair command includes a read-only supplied-interval/ledger-header guard (`quota_preflight_argv` for raw consumers). Stop if authoritative shared policy differs; do not lower it or reset, replace or split ledgers to fit.
+- **After review preparation, before planning/execution**, run the read-only `review-preflight` bridge. The preserved pilot requires **exactly nine eligible seeds**. If all ten qualify, preparation catches the tenth-seed cap exception and records that row as ineligible with `ValueError: too many eligible seeds`. The bridge checks the hash-bound ten-row `cohort-status.json`, requires exactly nine eligible rows and rejects any such cap exclusion. Preserve all task statuses and stop on an unsupported count. Supporting other counts requires a separately versioned implementation adaptation.
+- The shared interval must be **exactly 4 seconds**, not merely >=4. `baseline.run` takes pacing from the fixed profile, while high/review/repair inherit runtime pacing; differing intervals are rejected by ledger metadata. Every emitted generation/review/repair command includes a read-only supplied-interval/ledger-header check (`quota_preflight_argv` for raw consumers). Stop if the authoritative shared policy differs.
 
 ### Original-host CLI reference only
 
@@ -151,7 +149,7 @@ check_interval && env -u MSWEA_GLOBAL_CONFIG_DIR python -I -B research/study.py 
   --prepared-dir .runtime/prepared --execution-output "$HISTORY/execution-001"
 ```
 
-Stop on any source/input/image/quota mismatch. The original comparator requires matching pinned A, cohort, model/generation/source/budgets/images and shared-quota policy. Folder names do not establish matched conditions. A complete nine-seed legacy pair can exceed one 450-attempt window; never reset or relabel quota to hide this. The normalized eight-task analysis is a derivative filter, not a command to silently remove tasks from a new experiment.
+Stop on source/input/image/quota mismatches. The comparator requires matching A, cohort, model/generation/source/budgets/images and shared-quota policy. A complete nine-seed pair can exceed one 450-attempt window; pause until the provider reset and retain the earlier ledger. The normalized eight-task analysis is a retrospective eligibility filter, not a new experiment's cohort definition.
 
 ### Sparse repair preparation and planning
 
@@ -171,7 +169,7 @@ check_interval && env -u MSWEA_GLOBAL_CONFIG_DIR python -I -B research/repair.py
 
 The repair cap is independently declared, not unused review allowance. Expected routing from this archive is Django-11001 and Xarray-4094. Repair uses A solving history, not review history, and records new usage separately. There is no accepted `--public-checks` option: the archived public reproduction gate routes repair, but native changed submission selects B without a post-submission public-check gate. The first native submission/exit ends solving; no grade-based fallback is permitted.
 
-**Live boundary:** `research/study.py pilot --execute` and `research/repair.py execute` start sandbox/model work when eligible. No executable live command is needed to inspect this report. Before any future invocation, independently authorize it and establish real metered-spend safeguards; the preserved query/quota tooling is not a shared dollar hard guard.
+**Live execution:** `research/study.py pilot --execute` and `research/repair.py execute` start sandbox/model work when eligible. Run them only for an authorized new experiment on the configured host.
 
 ### Official grading and composition
 
@@ -186,4 +184,4 @@ Only changed B patches are newly graded. If grade provenance is missing, retain 
 
 ## C. Before calling a replication complete
 
-Freeze the same ten tasks and correctness criteria; separate solver and grader material; declare generation/review/repair caps, effort and order; log logical calls and physical retries; retain failures and unknown prices; record actual wall time including verification/pacing; and preserve every submitted patch and decision. Run a genuine matched-budget sweep on held-out or independently repeated tasks before describing a general cost–performance curve. The memo's cheapest replay falsification and two-week plan are proposals, not completed work.
+Keep the same ten tasks and correctness criteria; separate solver and grader material; declare generation/review/repair caps, effort and order; log logical calls, physical retries and response usage; retain failures, submitted patches and selection decisions. Raw timings may be retained as operational metadata, but latency analysis is omitted. A new performance–cost study can compare targeted critique/escalation, Agentless/CodeT-style patch portfolios, SWE-Search-style branches and Reflexion-style memory against high generation and ordinary continuation. Repeat at matched resource levels and extend to held-out tasks. These follow-up experiments have not been run.

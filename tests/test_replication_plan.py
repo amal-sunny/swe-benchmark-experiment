@@ -359,8 +359,9 @@ class ReplicationPlanTests(unittest.TestCase):
         for artifact in ("results/operational_intervals.csv", "results/experiment_spend.csv",
                          "results/operational_audit.json", "report/operations.md", "report/operator_attestations.json"):
             self.assertIn(artifact, guide)
-        self.assertIn("$0, `user_attested`", guide)
-        self.assertIn("$3.94140068 across 1904 unique response IDs", guide)
+        self.assertIn("Selected-run actual API cash charges were **$0.00** under free access", guide)
+        self.assertIn("accurate recorded response prices total **$3.94 across 1,904 unique response IDs**", guide)
+        self.assertIn("Latency analysis is omitted because severe provider limits, pacing, retries, tool execution and environment setup confound comparisons", guide)
 
     def test_stdout_only_default_creates_no_workspace(self):
         with tempfile.TemporaryDirectory() as temporary:

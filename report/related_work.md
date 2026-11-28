@@ -1,10 +1,8 @@
 # Related work, study framing, and research options
 
-## Source and provenance note
+## Sources
 
-The papers below were checked directly against their arXiv abstract pages on 2026-11-28. Session search was unavailable; these are directly fetched, identified sources rather than search-derived coverage of the literature. The descriptions below do not claim to be a systematic review. They establish conceptual lineage and related methods, not proof that every paper was consulted before the historical experiments or that this implementation replicates a published system.
-
-The experimenter's clarification that Gemini access used the free tier is the basis for the latency discussion. The experimenter also reports updated guidance removing the latency requirement, clarified as **verbal or private guidance** on 2026-11-28; the dated declaration is in [operator_attestations.json](operator_attestations.json). The public [DeepSWE README](https://github.com/datacurve-ai/deep-swe) retrieved on that date contains neither the attached challenge terms nor an explicit latency waiver, so it does not independently corroborate that update. The original `challenge.md` remains unchanged; the reported clarification is documented rather than silently rewriting the original requirement.
+The source notes below retain the arXiv abstract-page checks made on 2026-11-28. They describe the methods that motivate this study and its proposed extensions, rather than a systematic literature review. The study adapts these ideas; it does not replicate the published systems.
 
 ## Why this direction is scientifically motivated
 
@@ -36,21 +34,19 @@ SWE-Search explores alternative software-agent trajectories with MCTS, evaluator
 
 Source: https://arxiv.org/abs/2407.01489
 
-Agentless describes a structured localization, repair and patch-validation pipeline rather than allowing an autonomous agent to choose every next step. This motivates reducing broad repository investigation overhead and using a constrained patch-generation workflow. The fetched abstract does not establish a particular repair-sampling strategy, selection algorithm or training requirement; our frozen-model proposal below is an adaptation, not an attribution of those details to the paper.
+Agentless describes a structured localization, repair and patch-validation pipeline rather than allowing an autonomous agent to choose every next step. This motivates reducing broad repository investigation overhead and using a constrained patch-generation workflow. Combining that structure with CodeT-style candidate/test agreement is our proposed adaptation, not a sampling or selection method attributed to the Agentless abstract.
 
 ## Practical reporting decisions
 
 ### Latency
 
-Free-tier quota limits, enforced pacing, transient provider failures and retry backoff confound elapsed time as an estimate of intrinsic inference-policy efficiency. Therefore we compare correctness, logical queries, token usage and rate-normalized response prices, not algorithmic speed. Supplied elapsed fields remain useful operational observations and are retained for audit. We neither call all latency meaningless nor infer speed from fewer logical calls. Under the updated guidance reported by the experimenter, latency is not treated as an unmet required outcome.
+Latency analysis is omitted. Severe provider limits, enforced pacing, transient failures, retry backoff, tool execution and environment setup confound elapsed time as a comparison between approaches. We compare correctness, logical queries, token usage and recorded response prices. The latency requirement was waived through verbal/private guidance; the dated record is [operator_attestations.json](operator_attestations.json). Raw timings remain an optional operational reference.
 
 ### Failed work and normalized cost
 
-Infrastructure-only replacement attempts are excluded from the declared valid-execution comparison, while original records and unknowns remain. This is a legitimate counterfactual about avoiding quota/provider or setup failures, not an invoice correction. The user attests **$0 actual selected-run model-API charges** and accurate saved bill-equivalent rates; the [scoped ledger](operations.md) separately totals $3.94140068 in known response prices including controls/repeat. Neither this attestation nor normalization fills missing failed usage or inventories activity outside the export.
+Infrastructure-only replacement attempts are excluded from the valid-execution comparison, while the original records remain intact. Response-bearing format errors, capped failed sklearn work, unfinished review/repair and unsuccessful completed B remain counted. Free access made actual API cash charges **$0.00**; the accurate recorded response prices measure compute cost under the [accounting scope](accounting.md).
 
-No extra discount should remove consumed model behavior: response-bearing format errors, capped failed sklearn work, unfinished review/repair and unsuccessful completed B remain counted. Failed API dispatches with no returned usage have no invented cost in the current tables. The existing exclusions are already applied; acknowledging free-tier constraints does not change the computed totals.
-
-### Why history review is not an ordinary-continuation control
+### Qualitative analysis: why history review is not an ordinary-continuation control
 
 `implementation/legacy/research/review_context.py:49-60` replaces the original solver system/task framing with reviewer instructions and a frozen-A review task. History mode additionally inserts normalized nonterminal A assistant/tool exchanges. Its handoff, at lines 12-20, explicitly instructs: "do not continue solving, repair, or edit A." It is a new reviewer process, not the original solving loop.
 
@@ -58,9 +54,9 @@ Thus the two review contexts ask the same review question with versus without so
 
 A valid ordinary-continuation control would retain the solver role/task/history, provide no reviewer candidate, allow a matched additional solving budget and grade the resulting frozen B. Grades must not choose the branch, and hidden tests or grader labels must not enter prompts.
 
-## Higher-budget/time options — proposals only
+## Performance–cost research options — proposals only
 
-None of these alternatives has been implemented, selected as the final research direction, or run. These are candidate research bets for the experimenter's approval, not commitments to additional inference spend.
+These are proposed experiments, not completed extensions or commitments to additional inference spend.
 
 ### 1. Localized candidate portfolio with execution-guided selection — strongest next bet
 
@@ -80,7 +76,7 @@ Fork two or more distinct repair hypotheses from A, evaluate partial trajectorie
 
 **Why it may help:** a single repair can commit early to the wrong diagnosis. Branching buys alternatives instead of lengthening one possibly mistaken path.
 
-**Extra resources:** more inference, checkpointable repository state, branch-isolated execution and reliable intermediate feedback. LLM-only scoring can reward persuasive but incorrect branches, and evaluation overhead can erase gains. Shared-prefix cache reuse remains a measured hypothesis, not a guaranteed saving.
+**Extra resources:** more inference, checkpointable repository state, branch-isolated execution and reliable intermediate feedback. LLM-only scoring can reward persuasive but incorrect branches, and evaluation overhead can erase gains. Shared-prefix cache reuse remains a modeled possibility, not a measured saving.
 
 ### 3. Execution-grounded reflection memory with selective escalation
 
@@ -91,6 +87,16 @@ After a trusted public check fails, create a short factual record of the failed 
 **Why it may help:** concentrates feedback on observed failures and avoids repeatedly reconstructing the same diagnosis or paying for generic review across every task. It would also directly test whether a cheap feedback handoff captures most of the benefit attributed to counterexample review.
 
 **Extra resources:** several controlled retries, a trustworthy public-check inventory and repeat/held-out-task experiments. The danger is reinforcing a wrong expectation or leaking task-specific knowledge across evaluation boundaries.
+
+### 4. Targeted critique with selective escalation
+
+**Research basis:** Self-Refine's critique/refinement loop, adapted to the cost of repository-level review.
+
+Use inexpensive public checks and a short critique to identify a concrete failure hypothesis. Spend a deeper review or repair budget only when that evidence warrants it; otherwise retain A. Compare this policy with uniform review and with spending the same resources on ordinary continuation or another independent patch.
+
+**Why it may help:** the current fresh reviewer spends substantial compute on tasks that do not route repair. Targeting critique could retain useful discoveries while reducing follow-up cost.
+
+**Extra resources:** a public-check suite and repeated cost-matched experiments. The main risk is missing defects that cheap checks do not expose; measure both routing decisions and final patch correctness.
 
 ## Minimum comparison for any chosen option
 

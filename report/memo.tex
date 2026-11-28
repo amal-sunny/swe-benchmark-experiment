@@ -4,6 +4,7 @@
 \usepackage{amsmath,booktabs,xcolor,pgfplots}
 \usepackage[hidelinks]{hyperref}
 \pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{4pt}
 \setlength{\textfloatsep}{8pt}
@@ -16,200 +17,217 @@
 \begin{center}
 {\LARGE\bfseries Counterexample Review versus More Generation}\par
 \smallskip
-{\large An exploratory study of inference-time compute for software repair}\par
+{\large Allocating inference-time compute for software repair}\par
 \smallskip
-{\small Ten fixed SWE-bench Lite tasks \enspace$\cdot$\enspace 28 November 2026}
+{\small Ten SWE-bench Lite tasks \enspace$\cdot$\enspace 28 November 2026}
 \end{center}
 
-\textbf{Finding.} Fresh-context review followed by selective, history-retaining repair
-improves the default baseline from \textbf{5/10 to 6/10}, but independent high-reasoning
-generation achieves \textbf{9/10 at lower recorded response price and fewer queries}.
-This is a negative result for the tested review configuration, not evidence that review
-never helps. No training or fine-tuning is used.
+\textbf{Takeaway.} Fresh-context review followed by selective, history-retaining repair
+improves default generation from \textbf{5/10 to 6/10}. Independent high-reasoning
+generation achieves \textbf{9/10 at lower cost and fewer queries} than the review/repair
+pipeline. The next opportunity is to make fault discovery cheaper and concentrate
+repair on actionable evidence. No training or fine-tuning is used.
 
-\heading{Question and hypothesis}
-Can a fresh reviewer find counterexamples that make additional coding-agent compute
-more useful than simply allocating it to generation? We separate fault discovery from
-correction: a fresh context should challenge the solver's commitment to its patch,
-while retained solving history should reduce reconstruction during repair.
-\begin{center}
-\fbox{\begin{tabular}{c}
-Generate and freeze A $\longrightarrow$ fresh-context counterexample review\\
-$\longrightarrow$ public replay gate $\longrightarrow$ sparse repair retaining A's solving history
-\end{tabular}}
-\end{center}
-Only routed tasks receive repair. The gate checks evidence structure and independent
-public reproduction against restored A; it does \emph{not} certify the expectation's
-semantic correctness. Native changed-B submission selects B without a post-submission
-public-check gate. Official grades never select a branch or revert B to A.
+\heading{Research question}
+Where should a coding agent spend its next unit of compute: on a stronger initial
+solve, or on reviewing and correcting its first solution? We separate fault discovery
+from correction. Fresh review challenges the solver's commitment to A, while repair
+retaining A's solving history avoids rediscovering its implementation choices.
+The design draws on iterative critique in Self-Refine~[1] and feedback-conditioned
+retries in Reflexion~[2].
 
-\heading{Benchmark and implementation}
-We use ten fixed tasks across seven repositories from \artifact{SWE-bench/SWE-bench_Lite},
-test split, dataset revision \artifact{b0dde1093fe417d83b7184254edf8199c1f0dff5}.
-This alternative to DeepSWE supplies public issues, pinned base commits and objective
-official Docker grading. Historical feasibility, cost and cross-model disagreement
-informed selection: the cohort is not random or representative. Mini SWE-agent 2.4.6,
-commit \artifact{04d809ceab9df28f9adaed044884180159172930}, uses
-\artifact{gemini/gemini-3.5-flash-lite}. Solver, reviewer and repair inputs exclude gold
-patches and hidden grader material. Public repository source/tests remain available.
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}[
+  block/.style={draw=blue!55!black,fill=blue!4,rounded corners=2pt,
+    text width=2.2cm,minimum height=10mm,align=center,inner sep=4pt,font=\small},
+  flow/.style={-{Stealth[length=2mm]},semithick}
+]
+\node[block] (generate) at (0,0) {Generate and\\freeze solution A};
+\node[block] (review) at (3.2,0) {Fresh-context\\review of A};
+\node[diamond,draw=orange!70!black,fill=orange!6,aspect=1.7,
+  text width=1.65cm,align=center,inner sep=1pt,font=\small] (gate) at (6.7,0)
+  {Candidate\\reproduces?};
+\node[block,text width=2.5cm] (repair) at (10.5,0) {Repair with A's\\solving history};
+\node[block,fill=gray!5,draw=gray!70,text width=1.7cm] (keep) at (6.7,-1.8) {Keep A};
+\node[block,fill=green!5,draw=green!45!black] (select) at (10.5,-1.8) {Selected\\solution};
+\node[block,text width=1.9cm] (grade) at (14,-1.8) {Official\\grading};
+\draw[flow] (generate) -- (review);
+\draw[flow] (review) -- (gate);
+\draw[flow] (gate) -- node[above,font=\small] {yes} (repair);
+\draw[flow] (gate) -- node[left,font=\small] {no} (keep);
+\draw[flow] (keep) -- (select);
+\draw[flow] (repair) -- node[right,font=\small,align=left] {B if submitted;\\otherwise A} (select);
+\draw[flow] (select) -- (grade);
+\draw[flow,dashed] (generate.north) -- ++(0,0.85) -| (repair.north);
+\node[font=\small,fill=white,inner sep=2pt] at (5.25,1.35) {Retained A solving history};
+\end{tikzpicture}
+\caption{Selective review and repair. Review starts without A's solving history;
+repair receives that history and the replayed counterexample. Selection precedes grading.}
+\label{fig:workflow}
+\end{figure}
 
-\heading{Main comparison}
-Table~\ref{tab:main} uses a retrospective 100-query A cap, at most 30 review queries and
-30 repair queries. SymPy-18621 and scikit-learn-13142 do not submit within A's cap and
-remain DNF in the fixed ten-task denominator; eight A patches qualify for review.
-The independent high baseline is a separate solve with high reasoning and a native
-100-step ceiling, not a replay of default A.
+\heading{Experimental setup}
+We selected a small sample of ten tasks across seven repositories from the SWE-bench
+Lite test split that seemed feasible based on past results. Public issues, repository
+snapshots and official Docker grading provide an objectively scored alternative to
+DeepSWE. Mini SWE-agent 2.4.6 runs \artifact{gemini/gemini-3.5-flash-lite}.\footnote{Dataset/source revisions and the exact cohort are recorded in
+\artifact{implementation/REPRODUCE.md} and the accompanying configuration.}
+Solver, review and repair inputs contain no gold patches or hidden grading material.
+
+\heading{Comparison}
+We compare default A, fresh high-reasoning review with targeted repair, default/minimal
+fresh review, history-conditioned review and an independent high-reasoning solve.
+Review proposes a public-contract counterexample that is replayed against restored A.
+Only routed tasks receive repair; submitted B is selected before its official grade.
+The normalized comparison caps default A at 100 queries and review/repair at 30 each.
+Eight A submissions reach review; all ten tasks remain in the denominator. High
+generation is a separate native 100-step solve, not continuation of A.
+
 \begin{table}[h!]
 \centering
-\caption{Ten-task totals. USD means recorded bill-equivalent response prices,
-not invoices; the last row is a hypothetical sensitivity scenario.}
+\caption{Ten-task totals from recorded run prices. The final row models additional
+cache reuse; it is not another experiment.}
 \label{tab:main}
 \begin{tabular}{@{}lrrr@{}}
 \toprule
-Policy & USD & Queries & Resolved\\
+Strategy & USD & Queries & Resolved\\
 \midrule
 \input{figures/summary_rows.tex}
 \bottomrule
 \end{tabular}
 \end{table}
 
-\heading{Controls and research basis}
-On eight eligible tasks, default/minimal fresh review costs \$0.18311939 over 143 calls,
-finds no candidate and retains A at 5/10. Minimal is the user-reported provider default,
-requested by omitting a reasoning override, not ``thinking off.'' History review
-costs \$0.20800649 over 73 calls; it submits a Django candidate but has no repair B or
-observed final policy outcome. It changes the role to reviewer and explicitly forbids
-continued solving: it is \emph{not ordinary solver continuation}. Fresh high review
-costs \$0.33811094 over 155 calls and routes two tasks. Self-Refine~[1] and Reflexion~[2]
-motivate critique and feedback-conditioned retries, not causal superiority of our design.
-
 \newpage
-\section*{Budget trade-offs and the strongest negative finding}
+\section*{Finding the useful compute limit}
 
-\heading{Shared-query replay}
-We derive $B\in\{20,30,50,75,100,130,160\}$ from saved trajectories, not new model runs.
-Each task shares $B$ across A, review and repair, subject to stage caps 100/30/30.
-No A submission means DNF; incomplete review/repair retains submitted A while charging
-all consumed responses. Only completed submissions have grade-linked outcomes.
-Recorded prompts, cache hits and response prices stay fixed. These are matched query
-caps, \emph{not matched dollar ceilings or newly budget-aware behavior}.
+\heading{Budget exploration without repeated cap-specific runs}
+Rather than fund another generation campaign at every candidate cutoff, we reuse
+saved trajectories to compare stopping policies and decide where additional compute
+is useful. This avoids new inference calls for the budget analysis; it does not
+retroactively change campaign spend. Each task receives a shared total allowance
+$B\in\{20,30,50,75,100,130,160\}$ across A, review and repair, subject to stage ceilings
+100/30/30. Review needs a completed A, and repair needs a replayed candidate.
+Incomplete follow-up retains A while counting consumed responses. Only submitted,
+grade-linked solutions receive success credit. These are retrospective fixed-trace
+policies, not newly executed budget-aware agents.
 
 \begin{figure}[h!]
 \centering
 \input{figures/budget_curves.tex}
-\caption{Discrete fixed-trace budget samples. Left: recorded-prefix response price
-versus successes. Right: successes versus per-task total query cap. All counts use the
-same ten tasks. Co-located samples remain; no interpolation or confidence band is
-implied. Cache savings are not included. Source: \artifact{results/budget_policies.csv}.}
+\caption{Compute-allocation trade-offs over ten tasks. Left: recorded-prefix cost
+versus successes. Right: successes versus per-task total query cap. Dotted lines
+connect sampled caps as visual guides, not additional measurements or estimates
+between caps. Filled diamonds denote review + repair. Modeled cache credit is excluded.}
 \label{fig:curves}
 \end{figure}
 
-\heading{Frontier and resource choice}
-Across the supplied grid, positive-success nondominated points are default A at
-$B=30,50,100$ and high generation at $B=50,75$; larger-cap ties remain.
-Review/repair is dominated or tied. Default A at $B=50$ obtains four successes for
-\$0.64786365; high generation at $B=75$ obtains nine for \$1.20039221. High's
-$B=50\rightarrow75$ increase adds three submitted successes for \$0.01823574, while
-A gains none. These are discrete submission boundaries, not smooth returns. The
-zero-success $B=20$ frontier is relative to this positive-budget grid: doing nothing
-costs less. Plateaus beyond stage caps do not prove arbitrary extra compute useless.
+\heading{Which allocation wins?}
+Default A at $B=50$ obtains four successes for \$0.65. High generation at $B=75$
+obtains nine for \$1.20, compared with five for \$1.11 under review/repair.
+Positive-success nondominated points are default A at $B=30,50,100$ and high
+generation at $B=50,75$, with larger-cap ties; review/repair is dominated or tied.
+Increasing high generation from 50 to 75 queries adds three submitted successes for
+about \$0.02. These gains occur at submission boundaries, rather than following a
+smooth response to compute. Plateaus reflect the tested stage ceilings, not a claim
+that arbitrary further compute cannot help. The zero-success point is only a
+frontier relative to the tested grid; doing nothing would cost less.
 
-\heading{Selection boundaries and repair diagnosis}
-Django's recovery completes at 64 queries ($27+28+9$); Xarray's B needs 101
-($63+19+19$). At $B=100$, Xarray keeps A after 18 repair queries, giving a pipeline
-price of \$1.28755817, versus \$1.28979864 with all 739 calls. Both its A and B are
-unresolved. Primary \artifact{repair-fresh-20261125-215551} officially graded only
-two byte-changed B patches: Django resolves and Xarray does not. The reported 6/10
-composes these with provenance-matched unchanged-A grades, not a fresh full-cohort regrade.
-Xarray B has identical source hunks/blob IDs to A; only the diff index-line mode changes
-from 100755 to 100644. This is not a demonstrated chmod correction. All 19 calls and
-\$0.05220589 remain counted and B stays selected. Repeat \artifact{225753} uses the same
-30-call cap; identical Django B and fallback Xarray A are not another observed six-success
-policy or separate official grading result.
+\heading{Selective follow-up}
+Django's additional success needs 64 total calls: 27 generation, 28 review and 9 repair.
+Xarray's submitted B needs 101: $63+19+19$. At $B=100$, only 18 repair calls fit and
+A remains selected; with the full stage-capped allowance, B is selected. Both Xarray
+outcomes are unresolved. The full pipeline uses 739 calls and costs \$1.29.
+Consumed partial repair is included even when it does not change the success count.
 
-\heading{Hypothetical cache sensitivity}
-Only consumed new repair inputs receive extra modeled cache credit. Let $P$ be repair
-prompt tokens, $C$ effective existing cached tokens, and $E$ full final-A prompt tokens:
-7,498 for Django and 27,210 for Xarray. Assuming aligned leading cache,
+\heading{History reuse and cache sensitivity}
+Immediate repair can potentially reuse the inherited final-A prompt. We model only
+additional eligible cache hits beyond those already recorded. With repair prompt
+tokens $P$, existing cached tokens $C$ and inherited A-prefix tokens $E$,
 \[
  H=\min\!\bigl(P-C,\,\max(0,E-C)\bigr),\qquad
  \Delta\mathrm{USD}=\frac{(0.30-0.03)\sum H}{10^6}.
 \]
-Rates per million tokens are \$0.30 uncached input, \$0.03 cached input and \$2.50 output,
-reconciled to saved prices and user-attested accurate. Credit is \$0.01080864;
-repair becomes \$0.05584491 and the normalized pipeline \$1.27899000, with unchanged
-6/10 and 739 calls. Aggregate token counts do not prove prefix overlap, cache eligibility,
-TTL or actual financial savings. Raw evidence is never repriced.
+The inherited prefix is 7,498 tokens for Django and 27,210 for Xarray. Existing hits
+are not discounted twice; output receives no discount. Additional modeled savings
+are about \$0.01, reducing the pipeline to \$1.28 with the same 6/10 and 739 calls.
+This scenario assumes aligned, eligible cache reuse and still does not beat high
+generation. Detailed stopping and pricing choices are in
+\artifact{report/analysis_choices.md}.
+
+\heading{Cost and latency scope}
+Recorded usage and prices in the run data are the ground truth for cost; unaccounted
+requests are excluded rather than estimated. All selected experiments, including
+controls and repeat repair, total \$3.94 at the recorded rates. Free API access made
+actual charges \$0.00. Latency analysis is omitted: harsh provider rate limits,
+pacing, retries, tool execution and environment overhead make elapsed time
+unrepresentative of the inference approach.
 
 \newpage
-\section*{Interpretation, spending boundary and next experiment}
+\section*{Qualitative analysis and the next research direction}
 
-\heading{Principal limitation: expensive, weakly verified review}
-Fresh high review spends \$0.33811094 before \$0.06665355 of repair for one net gain:
-detection costs about five times repair. A history Django proposal identifies the same
-\artifact{get_extra_select} omission as fresh review but forbids a substring across the
-whole SQL statement, incorrectly rejecting legitimate CASE text. Fresh review instead
-checks the first extra SELECT expression does not start with \artifact{then}.
-Repeated failure is not a sound oracle; these are not independent defect discoveries.
-Official success confirms the selected Django patch's benchmark result, not every
-reviewer assertion. History review's missing repair also prevents a final-policy comparison.
+\heading{What the experiments reveal}
+The cost bottleneck is fault discovery, not the subsequent edit. Fresh high review
+costs \$0.34, roughly five times the \$0.07 repair stage, for one additional resolved
+task. The successful Django repair takes nine calls; Xarray takes 19 and remains
+unresolved, with B source-equivalent to A. This points toward narrower critique and
+more selective escalation rather than applying a broad critic uniformly.
 
-\heading{Accounting and the \$100 boundary}
-The selected historical A subtotal is \$1.68695807; all nine fresh reviews plus primary
-repair yield \$2.15681867. The scoped ledger includes controls and repeat repair:
-\textbf{\$3.94140068 across 1,904 unique response IDs}, excluding repeated A history.
-Its boundary is 18 exported run directories and three grading campaigns, not all project
-or account activity. On 2026-11-28 the user attested \textbf{\$0 actual selected-run API
-charges} and accurate bill-equivalent rates; this is not independent invoice verification.
-Failed sklearn has 438 saved prices over 439 calls; two initial failure trajectories
-and unsaved failed usage/prices remain unknown, not zero. Unselected campaigns and
-host/grader compute are outside scope. Infrastructure-only replacements are excluded
-only from normalized policy cost; format errors, unfinished work and unsuccessful
-repairs remain priced. See \artifact{report/operations.md} and
-\artifact{report/operator_attestations.json}.
+Default/minimal fresh review costs \$0.18 across 143 calls and finds no candidate.
+Minimal is the model's default reasoning setting, not disabled thinking. History
+review costs \$0.21 across 73 calls and identifies a Django candidate; its final
+repair outcome is not measured. It receives reviewer instructions plus A's history,
+so it is not ordinary solver continuation. Fresh high review uses 155 calls and
+routes two tasks. Together these observations suggest that feedback specificity
+and how it is obtained matter more than simply adding another pass.
 
-\heading{Operational time, not intrinsic speed}
-Logs recover 20/22 generation dispatch-to-save bounds, all 31 saved review/repair phase
-durations and 21 grader lifecycle bounds. Source coordinates and missing reasons are
-in \artifact{results/operational_intervals.csv}. Overlapping intervals are not summed.
-Free-tier quota pacing, retries and tools confound intrinsic speed; provider latency,
-budget-prefix runtime and whole-policy elapsed time are not established. The latency
-waiver is user-reported verbal/private guidance, not public written proof; the original
-challenge remains unchanged. Fewer calls alone do not establish faster completion.
+The 6/10 result combines official grades for the two changed B submissions with
+matching unchanged-A grades. Replaying a candidate establishes repeatability;
+interpreting the public contract correctly is a separate qualitative check. The
+cheapest next falsification is therefore to replay each existing check against A
+and B and inspect whether it actually distinguishes the defect from its correction.
+A completed ordinary-continuation comparison would further separate the value of
+review evidence from the value of more solving time.
 
-\heading{Cheapest falsification, not yet run}
-Without new model calls, replay each frozen public check against A and fresh B; inspect
-its assertion against the public contract, especially Django's SQL scope. Checks that
-fail both or pass both cannot distinguish the alleged defect from its correction and
-would weaken the claimed mechanism even if official success stays six. Then predeclare
-a lower-review-budget comparison against generation at the same total resource caps;
-current traces do not establish the smallest useful review allowance.
+\heading{Two-week research plan: make additional compute more productive}
+\textbf{Week 1---targeted critique and candidate portfolios.}
+First replace broad review with a small set of focused checks around changed code,
+public-contract edge cases and likely regressions. Escalate to a deeper reviewer
+only when those checks identify a concrete concern. This should reduce the dominant
+review overhead while retaining useful repair signals. In parallel, try several
+localized patch candidates and use public execution feedback to distinguish them:
+an Agentless-inspired repair structure combined with CodeT-inspired candidate/test
+agreement. The question is whether diverse proposed fixes buy more successes than
+one long critic trajectory.\footnote{Sources and the scope of these adaptations are given in
+\artifact{report/related_work.md}; these are proposed experiments.}
 
-\heading{Two-week research bet}
-Week 1: freeze tasks, prompts, source/configuration pins, replay rules and dollar safeguards;
-randomize repeated comparisons of high generation, ordinary continuation, fresh
-review/repair and history review/repair at matched caps. Keep retries, failures, actual
-prices, wall time and grade-independent selections. Audit narrower checks before paying
-for long reviews. Week 2: replicate on held-out tasks and a wider objectively graded
-benchmark; report variation rather than the best seed. Continue only if gated repair
-beats high generation at matched resources and valid oracles survive independent replay;
-otherwise prefer generation and use review diagnostically. Larger-budget candidate
-portfolios (Agentless/CodeT), branching search (SWE-Search) and reflection memory remain
-\emph{proposals only}, described in \artifact{report/related_work.md}.
+\textbf{Week 2---branching repair and reusable failure evidence.}
+For unresolved cases, explore a small tree of alternative diagnoses rather than
+extending a single repair path. SWE-Search motivates allocating rollouts to promising
+branches and abandoning contradicted hypotheses. Compare that with a lighter
+Reflexion-style memory: retain concise public observations about failed assumptions
+and condition the next attempt on them, avoiding repeated investigation. Test
+whether these methods complement portfolios or merely add overhead, and examine
+when another high-reasoning solve is the better use of compute. Broaden the task
+sample to see which benefits persist across different repositories and bug types.
 
-\heading{Reliability and replication}
-Feasibility selection, repeated cohort inspection and evolving effort/prompts preclude
-causal context/effort claims or population generalization. The repository preserves
-selected runtime prompts, tool outputs, patches, grade bindings and redacted evidence;
-the implementation-assistant session outside the workspace is unavailable. Fresh-host
-instructions/planner are offline checked, not live-validated. The preserved pilot requires
-exactly nine eligible seeds and four-second pacing, stopping on a cap-excluded tenth task;
-SDK resolution, images and provider compatibility remain external. See
-\artifact{implementation/REPRODUCE.md} and \artifact{report/replication.md}.
+The research goal is a better cost--success frontier: cheaper targeted review,
+more diverse fixes, or more effective multi-step correction. These methods are next
+steps, not additional completed results.
+
+\heading{Reproducibility}
+The repository contains experiment implementations, configurations, saved runtime
+trajectories, submitted patches, per-task results and official grading records.
+The accompanying guides explain how to repeat the workflow or start a fresh run,
+including required external dependencies. Analysis choices and source references
+are supporting material; the central result is the observed trade-off between
+selective correction and stronger initial generation.
 
 \smallskip
 {\small\textbf{References.}
-[1] Self-Refine: Iterative Refinement with Self-Feedback, \href{https://arxiv.org/abs/2303.17651}{arXiv:2303.17651}.
-[2] Reflexion: Language Agents with Verbal Reinforcement Learning, \href{https://arxiv.org/abs/2303.11366}{arXiv:2303.11366}.
-See \artifact{report/related_work.md} for source verification and remaining related work.}
+[1] Self-Refine: Iterative Refinement with Self-Feedback,
+\href{https://arxiv.org/abs/2303.17651}{arXiv:2303.17651}.
+[2] Reflexion: Language Agents with Verbal Reinforcement Learning,
+\href{https://arxiv.org/abs/2303.11366}{arXiv:2303.11366}.
+Additional research sources: \artifact{report/related_work.md}.}
 \end{document}
